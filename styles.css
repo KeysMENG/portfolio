@@ -6,3 +6,6 @@
 .reading-categories{margin-bottom:3rem}.reading-categories h2{font-size:clamp(1.75rem,4vw,2.6rem);font-weight:400;margin:0}.reading-topic{max-width:75ch;border-top:1px solid var(--rule);padding:.8rem 0}.reading-topic summary{cursor:pointer;font-weight:650;min-height:44px;display:list-item;padding:.45rem 0}.reading-topic p{margin:.35rem 0 .4rem 1.05rem}
 
 @media(max-width:670px){.site-header details{position:static}.site-header details div{left:1rem;right:1rem;top:100%;min-width:0}}
+
+/* Keep dark SVG cards legible in forced-colors mode; HTML controls retain system colors. */
+.map-scroll svg{forced-color-adjust:none;color-scheme:dark}.map-bar{min-width:0}.map-bar label{max-width:100%;flex-wrap:wrap}.map-bar select{max-width:100%}

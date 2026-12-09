@@ -2,6 +2,7 @@
 from html import escape
 from pathlib import Path
 import json
+import re
 
 root = Path(__file__).resolve().parent
 data = json.loads((root / 'content.json').read_text(encoding='utf-8'))
@@ -16,6 +17,30 @@ def link(k, active):
 def links(active):
     first=''.join(link(k,active) for k in main_nav)
     return first + '<details><summary>More</summary><div>' + ''.join(link(k,active) for k in extra) + '</div></details>'
+
+def contact_form(active):
+    if active != 'contact-8':
+        return ''
+    config = json.loads((root / 'contact-form.json').read_text(encoding='utf-8'))
+    form_id = config['formspree_id']
+    if form_id is None:
+        return ''
+    if not isinstance(form_id, str) or not re.fullmatch(r'[a-zA-Z0-9]{6,32}', form_id):
+        raise ValueError('Set formspree_id to the public ID only, not a URL, email address or secret')
+    return f"""<section id="send-message" class="inner contact-section" aria-labelledby="contact-form-title">
+<h2 id="contact-form-title">Send a message</h2>
+<p>Use this form for research or collaboration enquiries. Formspree processes the details you provide to deliver your message. Please do not send sensitive information. <a href="https://formspree.io/legal/privacy-policy/">Formspree privacy policy</a>.</p>
+<form class="contact-form" action="https://formspree.io/f/{form_id}" method="post">
+<label for="contact-name">Name <span>(optional)</span></label>
+<input type="text" id="contact-name" name="name" autocomplete="name" maxlength="100">
+<label for="contact-email">Your email</label>
+<input type="email" id="contact-email" name="email" autocomplete="email" maxlength="254" required>
+<label for="contact-message">Your message</label>
+<textarea id="contact-message" name="message" rows="7" maxlength="4000" required></textarea>
+<div hidden><label>Leave empty <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+<button class="cta" type="submit">Send message</button>
+</form></section>"""
+
 
 def reading_index(active):
     if active not in ('blog-1','blog'):
@@ -59,11 +84,11 @@ def research_map(active):
 <h2 id="map-title">Research and skills map</h2>
 <p>Explore how my institutions, projects, and skills connect. Select a project or filter by skill. The bands show relationships, not years, effort, or proficiency.</p>
 <div class="map-frame" data-map-ui hidden>
-<div class="map-bar"><label>Research skill <select><option value="">All skills</option></select></label><button type="button" data-map-clear>Clear selection</button><span data-map-summary role="status"></span></div>
+<div class="map-bar"><label>Research skill <select data-map-filter><option value="">All skills</option></select></label><label>Project <select data-map-project><option value="">All projects</option></select></label><button type="button" data-map-clear>Clear selection</button><span data-map-summary role="status"></span></div>
 <div class="map-scroll" tabindex="0" aria-label="Scrollable research diagram"><svg viewBox="0 0 1070 {max(380,100+53*(len(entries)-1))}" aria-label="Institutions connect to projects and research skills" role="group"></svg></div>
-<p class="map-note">Scroll across to see all three columns. Project details are listed below.</p></div>
+<p class="map-note">Scroll across to see all three columns. Use the Project menu or select a box to show its details below.</p></div>
 <div class="map-cards" data-map-notes>{''.join(cards)}</div>
-<script type="application/json">{payload}</script><script src="research-map.js?v=1" defer></script></section>"""
+<script type="application/json">{payload}</script><script src="research-map.js?v=2" defer></script></section>"""
 
 for k, page in data.items():
     title = escape(page['title'])
@@ -76,20 +101,22 @@ for k, page in data.items():
         heading=f'<section class="page-title inner"><h1>{title}</h1><p>{lead}</p></section>'
         portrait='<img class="portrait" src="assets/portrait.jpg" width="296" height="345" alt="Hu Meng">' if k=='profile' and (root/'assets'/'portrait.jpg').is_file() else ''
         work=f'<section class="inner page-blocks {"with-portrait" if portrait else ""}">{portrait}<div>{blocks}</div></section>'
+    contact_markup=contact_form(k)
+    contact_style='<link rel="stylesheet" href="contact-form.css?v=1">' if contact_markup else ''
     doc=f"""<!doctype html>
 <html lang="en">
 <head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Hu Meng’s academic and research portfolio.">
 <title>{title} | Hu Meng</title>
-<link rel="stylesheet" href="styles.css?v=5">
-</head>
+<link rel="stylesheet" href="styles.css?v=6">
+{contact_style}</head>
 <body><a class="skip" href="#main">Skip to content</a>
 <header class="site-header"><div class="inner header-inner">
 <a href="index.html" class="brand">(Keys tiger) Hu MENG</a>
 <nav aria-label="Portfolio">{links(k)}</nav>
 </div></header>
-<main id="main">{heading}{work}{reading_index(k)}{research_map(k)}</main>
+<main id="main">{heading}{work}{contact_markup}{reading_index(k)}{research_map(k)}</main>
 <footer class="footer"><div class="inner"><strong>(Keys tiger) Hu MENG</strong><span>Researcher</span><a href="contact-8.html">Contact</a><a href="https://keystigerhumeng.wixsite.com/snug">Original Wix site ↗</a><a href="https://orcid.org/0000-0001-8370-3411">ORCID</a></div></footer>
 </body></html>
 """

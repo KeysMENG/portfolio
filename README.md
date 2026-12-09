@@ -14,3 +14,7 @@ Wix served as the visual reference. The static site does not copy the Wix banner
 Edit `research-map.json` to update the institution, project, research skill, evidence type, and public reference for each path. Run `python build.py` afterward. The color bands indicate links, not numeric weights or proficiency. The map appears under Profile and is linked from Training and Research.
 
 For Wix-to-GitHub differences and page mapping, see [WIX_MIGRATION.md](WIX_MIGRATION.md). Run `python check_site.py` before publishing.
+
+## Contact form setup
+
+The form stays off until `contact-form.json` contains a verified public Formspree form ID instead of `null`. Set the Gmail recipient in the Formspree dashboard; never put the address or a deploy/API key in this repository. Rebuild and run the site checks, then verify delivery by sending one harmless test from the live Contact page and checking the recipient inbox.
