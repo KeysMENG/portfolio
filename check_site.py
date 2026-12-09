@@ -50,7 +50,7 @@ assert 'Laboratory animal techniques' not in profile
 assert profile.count('class="map-card-detail"')==len(projects)
 assert all(len(e['methods'])<=2 for e in projects)
 assert 'map-background' in profile
-for title in ('Engineered mucosal film','Review of microfluidic protein formulation'):
+for title in ('Engineered mucosal film','Microfluidics for protein formulations'):
     entry=next(e for e in graph if e['project']==title)
     assert entry['institution']=='The Chinese University of Hong Kong'
     assert entry['unit']=='Institute for Tissue Engineering and Regenerative Medicine'
@@ -78,3 +78,7 @@ for page in root.glob('*.html'):
 expertise=(root/'expertise.html').read_text(encoding='utf-8')
 assert expertise.count('href="profile.html#project-')==10
 assert 'href="expertise.html">Research skills by area</a>' in profile
+
+review=next(e for e in graph if e['project']=='Microfluidics for protein formulations')
+assert review['families']==['Literature review'] and review['evidence']=='Publication'
+assert 'id="project-review-of-microfluidic-protein-formulation"' in profile

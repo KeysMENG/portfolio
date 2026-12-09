@@ -236,23 +236,24 @@
   },
   {
     "institution": "The Chinese University of Hong Kong",
-    "project": "Review of microfluidic protein formulation",
+    "project": "Microfluidics for protein formulations",
     "area": "Microfluidics",
     "status": "Literature review",
-    "detail": "I co-first-authored a literature review on microfluidic approaches to protein formulation.",
+    "detail": "I co-first-authored a review on how microfluidic systems can shape protein formulations.",
     "period": "2018 publication",
     "link": "https://doi.org/10.2147/BTT.S126725",
     "evidence": "Publication",
     "methods": [
-      "Literature synthesis"
+      "Review of published studies"
     ],
     "source": "Article and equal-contribution statement; author affiliation also lists the School of Biomedical Sciences",
     "section": "research",
     "unit": "Institute for Tissue Engineering and Regenerative Medicine",
     "role": "Co-first author of review",
     "families": [
-      "Literature synthesis"
-    ]
+      "Literature review"
+    ],
+    "anchor": "project-review-of-microfluidic-protein-formulation"
   },
   {
     "institution": "Peking University",
