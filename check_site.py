@@ -40,13 +40,15 @@ research=[e for e in projects if e['section']=='research']
 assert all(e.get('status') and e.get('detail') for e in projects)
 assert all(e.get('period') and e.get('institution') for e in research)
 assert all(e['evidence'] in ('Project work','Supervised or team work','Publication') for e in research)
-assert {e['section'] for e in projects}=={'research','training','authorization','cv'}
+assert {e['section'] for e in projects}=={'research','training','authorization'}
 assert profile.count('data-map-card=')==len(research)
 payload=profile.split('<script type="application/json">',1)[1].split('</script>',1)[0]
 graph=json.loads(payload)
 assert len(graph)==len(research) and {e['project'] for e in graph}=={e['project'] for e in research}
 assert 'Research methods across projects' not in profile
-assert 'Laboratory animal techniques' not in payload and 'Laboratory animal techniques' in profile
+assert 'Laboratory animal techniques' not in profile
+assert profile.count('class="map-card-detail"')==len(projects)
+assert all(len(e['methods'])<=2 for e in projects)
 assert 'map-background' in profile
 for title in ('Engineered mucosal film','Review of microfluidic protein formulation'):
     entry=next(e for e in graph if e['project']==title)

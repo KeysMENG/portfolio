@@ -4,12 +4,12 @@
     "project": "Hydroxyapatite and naringin study",
     "area": "Biomaterials",
     "status": "Peer-reviewed coauthorship",
-    "detail": "Second author on the study that grew from my MSc work. I contributed particle-sizing and thermogravimetric characterization data.",
+    "detail": "I contributed materials characterization data as second author.",
     "period": "2026 publication",
     "evidence": "Publication",
     "methods": [
-      "Particle-size data",
-      "Thermogravimetric characterization data"
+      "Particle characterization",
+      "Thermal characterization"
     ],
     "source": "Journal article and documented author contribution",
     "section": "research",
@@ -23,12 +23,11 @@
     "project": "AI and organoid course",
     "area": "Cell-based models",
     "status": "Course completion",
-    "detail": "Completed a short course on AI and organoids in nonclinical drug research. This records training, not independent organoid or AI development.",
+    "detail": "I completed a course covering AI and organoid research.",
     "period": "2026",
     "evidence": "Training",
     "methods": [
-      "Organoids in nonclinical drug research",
-      "AI applications in research"
+      "Organoid research training"
     ],
     "source": "Course completion certificate",
     "link": "qualifications.html",
@@ -39,13 +38,12 @@
     "project": "Clinical research collaboration",
     "area": "Clinical research",
     "status": "Peer-reviewed coauthorship",
-    "detail": "I contributed experimental work and manuscript revisions to a clinical study of secondary hemophagocytic lymphohistiocytosis. I did not develop its statistical model.",
+    "detail": "I contributed research and manuscript revisions to a clinical study.",
     "period": "2024 publication",
     "link": "https://doi.org/10.12968/hmed.2024.0794",
     "evidence": "Publication",
     "methods": [
-      "Experimental contribution",
-      "Manuscript revisions"
+      "Research contribution"
     ],
     "source": "Journal author-contribution statement",
     "section": "research",
@@ -60,12 +58,11 @@
     "project": "Dermal fibroblast imaging",
     "area": "Histology & microscopy",
     "status": "Research placement",
-    "detail": "During a short supervised placement, I worked with fluorescence images from a dermal fibroblast proliferation assay for skin-tissue research.",
+    "detail": "I worked with fluorescence images during a supervised skin-tissue research placement.",
     "period": "May 2023",
     "evidence": "Supervised or team work",
     "methods": [
-      "Fluorescence image review",
-      "Fibroblast proliferation assay"
+      "Fluorescence image review"
     ],
     "source": "Placement slides and project records",
     "section": "research",
@@ -81,13 +78,12 @@
     "project": "RayDrop droplet stability",
     "area": "Microfluidics",
     "status": "Team contribution",
-    "detail": "I helped specify and coordinate the RayDrop equipment setup and contributed to testing the stability of single-emulsion droplets.",
+    "detail": "I helped set up the droplet system and contributed to stability testing.",
     "link": "microfluidics.html",
     "period": "2022",
     "evidence": "Supervised or team work",
     "methods": [
-      "RayDrop configuration",
-      "Single-emulsion stability testing"
+      "Droplet stability testing"
     ],
     "source": "Project and equipment records",
     "section": "research",
@@ -103,13 +99,12 @@
     "project": "Two-photon polymerization poster",
     "area": "Additive manufacturing",
     "status": "Conference contribution",
-    "detail": "I was first author on a conference poster about multi-material two-photon polymerization. This is a conference contribution, not evidence of a validated prototype.",
+    "detail": "I contributed a conference poster on multi-material two-photon polymerization.",
     "link": "additive-manufacturing.html",
     "period": "2022",
     "evidence": "Publication",
     "methods": [
-      "Holographic two-photon polymerization",
-      "Multi-material additive manufacturing"
+      "Additive manufacturing research"
     ],
     "source": "Conference contribution and associated preprint",
     "section": "research",
@@ -124,15 +119,13 @@
     "project": "Transwell barrier study",
     "area": "Cell-based models",
     "status": "Hands-on",
-    "detail": "Cultured mouse glomerular endothelial cells and podocytes and acquired fluorescence images.",
+    "detail": "I cultured cells and acquired fluorescence images for a kidney-barrier study.",
     "link": "organ-reconstruction.html",
     "period": "2020–2021",
     "evidence": "Project work",
     "methods": [
-      "Glomerular endothelial cell culture",
-      "Podocyte culture",
-      "Fluorescence image acquisition",
-      "Transwell barrier study"
+      "Endothelial cell and podocyte culture",
+      "Fluorescence imaging"
     ],
     "source": "Project summary and collaborator confirmation",
     "section": "research",
@@ -148,13 +141,12 @@
     "project": "Barrier and flow pilot",
     "area": "Cell-based models",
     "status": "Pilot work",
-    "detail": "I checked an EVOM2 reference electrode and contributed to a podocyte-flow pilot. This was platform testing, not validation of a complete kidney-on-chip.",
+    "detail": "I contributed to a cell-flow pilot and checked an instrument used in the study.",
     "period": "2020–2021",
     "link": "organ-reconstruction.html",
     "evidence": "Project work",
     "methods": [
-      "Instrument reference-electrode check",
-      "Podocyte flow pilot"
+      "Flow and instrument checks"
     ],
     "source": "Project and instrument records",
     "section": "research",
@@ -170,13 +162,13 @@
     "project": "Cell encapsulation by droplet microfluidics",
     "area": "Microfluidics",
     "status": "Hands-on",
-    "detail": "I helped set up a double-emulsion microfluidic platform for cell encapsulation with the tissue-engineering team. My contribution was device setup and testing.",
+    "detail": "I helped set up and test a droplet device for cell encapsulation.",
     "link": "microfluidics.html",
     "period": "2018–2020",
     "evidence": "Project work",
     "methods": [
       "Double-emulsion device setup",
-      "Cell encapsulation platform testing"
+      "Cell encapsulation testing"
     ],
     "source": "Project summary and contemporaneous correspondence",
     "section": "research",
@@ -192,14 +184,11 @@
     "project": "Rodent liver research authorization",
     "area": "Preclinical and animal research",
     "status": "Historical project authorization",
-    "detail": "I held project-specific Hong Kong Department of Health licences for rodent liver research at The Chinese University of Hong Kong. The authorized scopes included partial hepatectomy, hepatocyte isolation, and liver microtissue studies. These historical licences expired in 2020. The licence scope does not establish which procedures I personally performed.",
+    "detail": "I previously held project-specific authorization for rodent liver research. It expired in 2020 and does not establish independent experience with specific procedures.",
     "period": "2018–2020",
     "evidence": "Historical authorization",
     "methods": [
-      "Rodent liver research",
-      "Partial hepatectomy",
-      "Primary hepatocyte isolation",
-      "Liver microtissue studies"
+      "Historical authorization"
     ],
     "source": "Expired Hong Kong Department of Health project licences",
     "link": "qualifications.html",
@@ -210,13 +199,12 @@
     "project": "Engineered mucosal film",
     "area": "Cell-based models",
     "status": "Team contribution",
-    "detail": "I contributed to the published team study of a cell-laden hydrogel mucosal film.",
+    "detail": "I contributed to the research team that studied engineered hydrogel mucosa.",
     "link": "https://doi.org/10.1073/pnas.1802361115",
     "period": "2018 publication",
     "evidence": "Publication",
     "methods": [
-      "Cell-laden hydrogel film",
-      "Team experimental contribution"
+      "Hydrogel tissue models"
     ],
     "source": "Article and contributor statement; author affiliation also lists the School of Biomedical Sciences",
     "section": "research",
@@ -231,12 +219,12 @@
     "project": "Review of microfluidic protein formulation",
     "area": "Microfluidics",
     "status": "Literature review",
-    "detail": "I co-first-authored a review of microfluidic approaches to protein formulations. It was a literature review, not an experimental manufacturing study.",
+    "detail": "I co-first-authored a literature review on microfluidic approaches to protein formulation.",
     "period": "2018 publication",
     "link": "https://doi.org/10.2147/BTT.S126725",
     "evidence": "Publication",
     "methods": [
-      "Microfluidic formulation literature review"
+      "Literature synthesis"
     ],
     "source": "Article and equal-contribution statement; author affiliation also lists the School of Biomedical Sciences",
     "section": "research",
@@ -251,14 +239,12 @@
     "project": "Pathology core lab",
     "area": "Histology & microscopy",
     "status": "Hands-on",
-    "detail": "I prepared, sectioned and stained liver biopsy material and supported experimental pathology training and core-lab operations.",
+    "detail": "I led an experimental pathology core lab, supporting liver-tissue analysis and training.",
     "period": "2016–2017",
     "evidence": "Project work",
     "methods": [
-      "Liver biopsy processing",
-      "Paraffin embedding and sectioning",
-      "Histological staining",
-      "Core-lab operations and teaching"
+      "Histology and tissue processing",
+      "Core-lab teaching"
     ],
     "source": "Project summary and CV",
     "section": "research",
@@ -274,12 +260,12 @@
     "project": "Hydroxyapatite formulation",
     "area": "Biomaterials",
     "status": "MSc research",
-    "detail": "My biomedical engineering thesis examined strontium-substituted hydroxyapatite formulations and particle-size data. The later journal article is listed separately.",
+    "detail": "My MSc research investigated mineral-based biomaterials.",
     "period": "2014–2016",
     "evidence": "Project work",
     "methods": [
       "Biomaterial formulation",
-      "Particle-size data analysis"
+      "Particle-size analysis"
     ],
     "source": "Master’s project summary and data contribution",
     "section": "research",
@@ -295,12 +281,11 @@
     "project": "Rodent ovariectomy model training",
     "area": "Preclinical and animal research",
     "status": "Model training",
-    "detail": "During my master’s training I learned the ovariectomy (OVX) model of osteoporosis in rodents, separately from my biomaterials formulation and characterization work.",
+    "detail": "I trained in a rodent osteoporosis model as a separate part of my MSc training.",
     "period": "2014–2016",
     "evidence": "Training",
     "methods": [
-      "Rodent osteoporosis model",
-      "Ovariectomy model training"
+      "Preclinical model training"
     ],
     "source": "Master’s project summary",
     "section": "training"
@@ -310,12 +295,11 @@
     "project": "In vivo epithelial stem-cell research",
     "area": "Preclinical and animal research",
     "status": "Research placement",
-    "detail": "During my dermatology research placement, the team studied epithelial stem cells in a mouse model using confocal imaging and histology. I was part of the research placement; the project methods are not all claimed as procedures I performed.",
+    "detail": "I joined a dermatology team studying epithelial stem cells in vivo.",
     "period": "2014–2015",
     "evidence": "Supervised or team work",
     "methods": [
-      "Mouse epithelial stem-cell study",
-      "Confocal imaging and histology in the project"
+      "In vivo imaging and histology (team methods)"
     ],
     "source": "Placement and project summary",
     "section": "research",
@@ -330,12 +314,11 @@
     "project": "Polymeric biomaterials thesis",
     "area": "Biomaterials",
     "status": "Undergraduate thesis",
-    "detail": "My undergraduate thesis work included in-vitro evaluation of biodegradable cationic polymeric nanoparticles.",
+    "detail": "My undergraduate research included in-vitro evaluation of polymeric biomaterials.",
     "period": "2013–2014",
     "evidence": "Project work",
     "methods": [
-      "In-vitro polymer evaluation",
-      "Cationic polymeric nanoparticles"
+      "In-vitro evaluation"
     ],
     "source": "CV and undergraduate project summary",
     "section": "research",
@@ -350,13 +333,11 @@
     "project": "Fluorescent polymer internship",
     "area": "Polymer chemistry",
     "status": "Undergraduate training",
-    "detail": "I trained in polymer chemistry in a group developing fluorescent initiators for controlled radical polymerization.",
+    "detail": "I trained in polymer chemistry with a group studying fluorescent materials.",
     "period": "Undergraduate internship",
     "evidence": "Training",
     "methods": [
-      "Fluorescent polymer initiators",
-      "Controlled radical polymerization",
-      "Organic purification and chromatography training"
+      "Polymer chemistry training"
     ],
     "source": "Undergraduate project summary",
     "section": "training"
@@ -366,30 +347,14 @@
     "project": "Optical tweezers training",
     "area": "Laboratory instrumentation",
     "status": "Instrument user training",
-    "detail": "Completed JPK NanoTracker force-sensing optical tweezers operation training. This records instrument training, not an independent project.",
+    "detail": "I completed training in optical tweezers operation.",
     "period": "2014 training",
     "evidence": "Training",
     "methods": [
-      "Force-sensing optical tweezers",
-      "JPK NanoTracker operation"
+      "Optical instrumentation"
     ],
     "source": "Instrument training certificate",
     "link": "qualifications.html",
     "section": "training"
-  },
-  {
-    "project": "Laboratory animal techniques",
-    "area": "Preclinical and animal research",
-    "status": "CV-listed methods",
-    "detail": "These techniques are listed on my CV. The supporting material does not verify individual procedures or tie each technique to a specific project, so they are not included in the diagram.",
-    "evidence": "CV-listed methods",
-    "methods": [
-      "Blood sampling and animal handling",
-      "Vascular cannulation and injections",
-      "Partial hepatectomy",
-      "Hepatocyte transplantation"
-    ],
-    "source": "CV skills list only",
-    "section": "cv"
   }
 ]

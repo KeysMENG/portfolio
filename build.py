@@ -87,12 +87,11 @@ def research_map(active):
         setting = ''
         if n is not None:
             setting = f'<p class="map-setting"><strong>Unit:</strong> {escape(item["unit"])} <strong>Role:</strong> {escape(item["role"])}</p>'
-        return f'<article class="map-card"{attr}><p class="map-meta">{meta}</p><h4>{title}</h4>{setting}<p><span class="map-tag">{status}</span> <span class="map-tag">{evidence}</span></p><p>{detail}{link}</p><ul class="map-methods" aria-label="Methods relevant to this entry">{methods}</ul><p class="map-source"><strong>Evidence:</strong> {source}</p></article>'
+        return f'<article class="map-card"{attr}><p class="map-meta">{meta}</p><h4>{title}</h4><p>{detail}{link}</p><details class="map-card-detail"><summary>Methods and contribution</summary>{setting}<p><span class="map-tag">{status}</span> <span class="map-tag">{evidence}</span></p><ul class="map-methods" aria-label="Selected methods or training">{methods}</ul><p class="map-source"><strong>Evidence:</strong> {source}</p></details></article>'
     cards = ''.join(map_card(item, n) for n, item in enumerate(research))
     groups = [
         ('training', 'Training and courses'),
         ('authorization', 'Historical animal research authorization'),
-        ('cv', 'Additional techniques listed on my CV'),
     ]
     additional = ''
     for section, heading in groups:
@@ -100,7 +99,7 @@ def research_map(active):
         additional += f'<details class="map-extra"><summary>{heading}</summary><div class="map-cards">{section_cards}</div></details>'
     return f"""<section class="research-map inner" id="research-map" data-research-map aria-labelledby="map-title">
 <h2 id="map-title">Research and skills map</h2>
-<p>Follow my research from institution and department to the project or publication, its methods and its research area. Dates and roles are in the project details. Select a node to trace the related paths. Line width does not indicate time, importance or proficiency.</p><p><a href="#map-projects">Project and publication details</a> · <a href="#map-background">Training, authorization and CV skills</a></p>
+<p>Select a node to trace a research path, or open a project below for selected methods and evidence. The connecting lines do not represent skill or time.</p><p><a href="#map-projects">Project and publication details</a> · <a href="#map-background">Training and credentials</a></p>
 <div class="map-frame" data-map-ui hidden>
 <div class="map-bar"><label>Research area <select data-map-filter><option value="">All areas</option></select></label><label>Contribution <select data-map-project><option value="">All contributions</option></select></label><label>Evidence <select data-map-evidence><option value="">All evidence types</option></select></label><button type="button" data-map-clear>Clear selection</button><span data-map-summary role="status"></span></div>
 <div class="map-views" role="group" aria-label="Map view"><button type="button" data-map-view="diagram" aria-controls="map-flow">Flow diagram</button><button type="button" data-map-view="paths" aria-controls="map-paths">Project paths</button> <a href="#map-card-results">Read the matching evidence</a></div>
@@ -109,23 +108,23 @@ def research_map(active):
 <div id="map-paths" class="map-paths" data-map-paths aria-label="Research contribution paths"></div></div>
 <h3 id="map-projects" class="map-section-title">Project and publication details</h3>
 <div class="map-cards" id="map-card-results" tabindex="-1" data-map-notes>{cards}</div>
-<section class="map-background" id="map-background" aria-labelledby="map-background-title"><h3 id="map-background-title" class="map-section-title">Training, authorization and CV skills</h3><p>These entries provide context. They are separate from the map so they are not mistaken for project work or independently verified procedures.</p>{additional}</section>
-<script type="application/json">{payload}</script><script src="research-map.js?v=8" defer></script></section>"""
+<section class="map-background" id="map-background" aria-labelledby="map-background-title"><h3 id="map-background-title" class="map-section-title">Training and credentials</h3><p>Selected training and historical authorization are listed separately from project work. <a href="qualifications.html">View qualifications</a>.</p>{additional}</section>
+<script type="application/json">{payload}</script><script src="research-map.js?v=9" defer></script></section>"""
 
 for k, page in data.items():
     title = escape(page['title'])
     lead = escape(page['lead'])
     blocks = ''.join(f'<article><h2>{escape(h)}</h2><div class="copy">{v if v.startswith("<ul>") else "<p>"+v+"</p>"}</div></article>' for h,v in page['blocks'])
     if k=='index':
-        heading='<section class="welcome-hero"><div class="welcome-card"><h1>WELCOME</h1><p>'+lead+'</p><a class="cta" href="profile.html">Start Now</a> <a class="wix-link" href="https://keystigerhumeng.wixsite.com/snug">Original Wix site ↗</a></div></section>'
-        work='<section class="about">'+blocks+wave()+'</section><section class="institutions inner"><h2>Training Supportive Units</h2><ul><li>Beijing University of Chemical Technology</li><li>National Taiwan University</li><li>The Chinese University of Hong Kong</li><li>University Hospital Leipzig</li><li>TU Dresden</li><li>University of Bern</li></ul><a href="experience.html">View training and experience</a></section>'
+        heading='<section class="welcome-hero"><div class="welcome-card"><h1>WELCOME</h1><p>'+lead+'</p><a class="cta" href="profile.html">Explore my research</a> <a class="wix-link" href="https://keystigerhumeng.wixsite.com/snug">Original Wix site ↗</a></div></section>'
+        work='<section class="about">'+blocks+wave()+'</section><section class="institutions inner"><h2>Selected institutions</h2><ul><li>Beijing University of Chemical Technology</li><li>National Taiwan University</li><li>The Chinese University of Hong Kong</li><li>University Hospital Leipzig</li><li>TU Dresden</li><li>University of Bern</li></ul><a href="experience.html">View training and experience</a></section>'
     else:
         heading=f'<section class="page-title inner"><h1>{title}</h1><p>{lead}</p></section>'
         portrait='<img class="portrait" src="assets/portrait.jpg" width="296" height="345" alt="Hu Meng">' if k=='profile' and (root/'assets'/'portrait.jpg').is_file() else ''
         work=f'<section class="inner page-blocks {"with-portrait" if portrait else ""}">{portrait}<div>{blocks}</div></section>'
     contact_markup=contact_form(k)
     contact_style='<link rel="stylesheet" href="contact-form.css?v=1">' if contact_markup else ''
-    map_style='<link rel="stylesheet" href="research-map.css?v=4">\n' if k=='profile' else ''
+    map_style='<link rel="stylesheet" href="research-map.css?v=5">\n' if k=='profile' else ''
     doc=f"""<!doctype html>
 <html lang="en">
 <head><meta charset="utf-8">

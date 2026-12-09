@@ -1,11 +1,11 @@
 {
   "index": {
     "title": "Welcome",
-    "lead": "Welcome to my Snug, a place dedicated to discussing and learning about science and technology.",
+    "lead": "Selected research in biomaterials, microfluidics, and engineered tissues.",
     "blocks": [
       [
-        "Hey! I’m (Keys tiger) Hu MENG",
-        "I am a biomedical research engineer with an MSc in Biomedical Engineering. My work connects biomaterial formulation, droplet microfluidics, and cell-based assays. <a href=\"profile.html\">Read my profile</a> or <a href=\"profile.html#research-map\">explore the research map</a>."
+        "Hu Meng",
+        "Biomedical research engineer with an MSc in Biomedical Engineering. <a href=\"profile.html\">Read my profile</a> or <a href=\"profile.html#research-map\">explore selected projects</a>."
       ]
     ]
   },
@@ -14,16 +14,16 @@
     "lead": "Biomedical research engineer",
     "blocks": [
       [
-        "Research profile",
-        "I am a biomedical research engineer with an MSc in Biomedical Engineering. My work connects biomaterial formulation, droplet microfluidics, and cell-based assays. I have contributed to experimental work in Taiwan, Hong Kong, Germany and Switzerland, as well as core-lab work in Beijing."
+        "Research overview",
+        "I work across biomaterials, microfluidics, and cell-based models. My research asks how materials and small-scale devices can help us recreate and study tissue environments."
       ],
       [
-        "What I have done",
-        "<ul><li><strong>Droplet microfluidics:</strong> helped set up a double-emulsion system for cell encapsulation at CUHK and contributed to single-emulsion droplet stability testing at TU Dresden.</li><li><strong>Biomaterials:</strong> investigated strontium-substituted hydroxyapatite formulations during my MSc and contributed particle-sizing and thermal-characterization data to the follow-on study.</li><li><strong>Cell and tissue readouts:</strong> cultured endothelial cells and podocytes and acquired fluorescence images for a Transwell barrier study; prepared and stained liver tissue in an experimental pathology core lab.</li></ul>"
+        "Selected work",
+        "<ul><li><strong>Microfluidics:</strong> I helped set up a droplet system for cell encapsulation and later contributed to droplet-stability testing.</li><li><strong>Biomaterials:</strong> My MSc research studied mineral-based formulations and how to characterize their particles.</li><li><strong>Tissue models:</strong> I contributed cell culture and imaging to a kidney-barrier study, building on experience in tissue pathology.</li></ul>"
       ],
       [
-        "Current research interests",
-        "Organ-on-chip systems, biomaterial microenvironments, and tissue-engineered models for studying cell behavior. These are research interests, not claims of completed model development."
+        "Research interests",
+        "Organ-on-chip systems, biomaterial microenvironments, and engineered tissue models."
       ],
       [
         "Public research profiles",
@@ -37,35 +37,35 @@
     "blocks": [
       [
         "May 2023 · University of Bern",
-        "A short, supervised placement working with fluorescence images from a dermal fibroblast proliferation assay, not an independent skin-model project."
+        "Worked with fluorescence images in a supervised skin-tissue research placement."
       ],
       [
         "2022 · TU Dresden",
-        "Helped coordinate configuration and procurement of a RayDrop setup and contributed to droplet-stability testing. Co-authored a separate conference contribution on multi-material two-photon polymerization."
+        "Helped set up and test a droplet system and contributed to research on two-photon polymerization."
       ],
       [
         "2020–2021 · University Hospital Leipzig",
-        "I cultured mouse glomerular endothelial cells and podocytes and acquired fluorescence images for a Transwell study. I also checked a reference electrode and contributed to a separate podocyte-flow pilot."
+        "Cultured cells and acquired fluorescence images for a kidney-barrier study. I also contributed to a separate flow pilot."
       ],
       [
         "2018–2020 · The Chinese University of Hong Kong",
-        "Helped establish and troubleshoot a double-emulsion setup for cell encapsulation with the tissue engineering team. I also held project-specific licences for rodent liver research during this period. See <a href=\"qualifications.html\">Qualifications</a> for the historical scope."
+        "Helped set up a droplet microfluidics platform for cell encapsulation with the tissue-engineering team."
       ],
       [
         "2016–2017 · Peking University Health Science Center",
-        "Led the experimental pathology core lab. My work included processing, sectioning, and staining liver biopsies, as well as supporting laboratory workflows and training."
+        "Led an experimental pathology core lab, supporting liver-tissue analysis and laboratory training."
       ],
       [
         "2014–2016 · National Taiwan University",
-        "MSc in Biomedical Engineering. My experimental thesis focused on strontium-substituted hydroxyapatite formulations and particle characterization. Separately, I trained in the rodent ovariectomy (OVX) model of osteoporosis."
+        "MSc in Biomedical Engineering, with research on mineral-based biomaterials."
       ],
       [
         "2014–2015 · National Taiwan University Hospital",
-        "Dermatology research placement in a team studying epithelial stem cells in a mouse model using confocal imaging and histology. This placement was separate from my MSc thesis."
+        "Joined a dermatology research team studying epithelial stem cells in vivo."
       ],
       [
         "2010–2014 · Beijing University of Chemical Technology",
-        "BEng in Biofunctional Materials. My thesis work included in-vitro evaluation of cationic polymeric nanoparticles. I also trained in polymer chemistry in a group developing fluorescent initiators."
+        "BEng in Biofunctional Materials, with research on polymer-based biomaterials."
       ]
     ]
   },
@@ -75,15 +75,11 @@
     "blocks": [
       [
         "Peer-reviewed articles and review",
-        "<ul><li><strong>2026</strong> · Strontium-doped hydroxyapatite with naringin · Second author; contributed particle-sizing and thermogravimetric characterization data.</li><li><strong>2024</strong> · <a href=\"https://doi.org/10.12968/hmed.2024.0794\">Clinical study of adult secondary hemophagocytic lymphohistiocytosis</a> · Second author, indexed as Meng Hu; contributed experimental work and manuscript revisions.</li><li><strong>2018</strong> · <a href=\"https://doi.org/10.1073/pnas.1802361115\">Cell-laden hydrogel mucosal film</a> · PNAS article; contributed research as part of the team.</li><li><strong>2018</strong> · <a href=\"https://doi.org/10.2147/BTT.S126725\">Microfluidics in protein formulations</a> · Review; co-first author (equal contribution).</li></ul>"
+        "<ul><li><strong>2026</strong> · Strontium-doped hydroxyapatite with naringin · Second author; contributed materials characterization data.</li><li><strong>2024</strong> · <a href=\"https://doi.org/10.12968/hmed.2024.0794\">Clinical study of adult secondary hemophagocytic lymphohistiocytosis</a> · Second author; contributed to the research and manuscript.</li><li><strong>2018</strong> · <a href=\"https://doi.org/10.1073/pnas.1802361115\">Cell-laden hydrogel mucosal film</a> · PNAS article; contributed research as part of the team.</li><li><strong>2018</strong> · <a href=\"https://doi.org/10.2147/BTT.S126725\">Microfluidics in protein formulations</a> · Review; co-first author (equal contribution).</li></ul>"
       ],
       [
         "Conference contribution and preprint",
         "<ul><li><a href=\"https://doi.org/10.6084/m9.figshare.21316407\">Holographic two-photon polymerization for multi-material additive manufacturing</a> · Conference contribution.</li><li><a href=\"https://doi.org/10.6084/m9.figshare.20521869\">High-throughput volumetric two-photon polymerization</a> · Preprint. Neither record is presented here as peer-reviewed prototype-performance evidence.</li></ul>"
-      ],
-      [
-        "Research grants and project context",
-        "The <a href=\"https://keystigerhumeng.wixsite.com/snug/publications\">original Wix research page</a> records lab and collaborative project funding. These entries describe project context, not personal funding awards."
       ],
       [
         "Research topics",
@@ -113,23 +109,19 @@
       ],
       [
         "Technology transfer training",
-        "Completed the <strong>2026 Huairou Science City Junior Technology Manager programme</strong>, October–November 2026. The certificate records course completion."
+        "Completed the 2026 Huairou Science City Junior Technology Manager programme."
       ],
       [
         "Historical animal research licences",
-        "Hong Kong Department of Health project-specific animal-experiment licences for rodent liver research at The Chinese University of Hong Kong, <strong>2018–2020</strong>. The licences expired in 2020 and do not indicate current authorization."
+        "Previously held project-specific authorization for rodent liver research at The Chinese University of Hong Kong. This authorization expired in 2020."
       ],
       [
         "Additional laboratory training",
-        "AI and organoids in nonclinical drug research (2026 course completion); JPK NanoTracker force-sensing optical tweezers operation (2014 instrument training)."
+        "Selected training in organoid research and optical instrumentation."
       ],
       [
         "Selected awards",
         "<ul><li><strong>People’s Scholarship (人民奖学金)</strong>, Beijing University of Chemical Technology · 2010–2011, 2012–2013 and 2013–2014 academic years.</li><li><strong>Third prize, Chemistry Experiment Competition</strong>, Beijing University of Chemical Technology · 2012.</li></ul>"
-      ],
-      [
-        "Interdisciplinary training",
-        "Undergraduate training in biofunctional materials and polymer chemistry, followed by an MSc research project in biomedical engineering and bioceramic formulation."
       ],
       [
         "Related projects",
@@ -158,20 +150,8 @@
         "<a href=\"organ-reconstruction.html\">Tissue engineering and cell-based models</a>"
       ],
       [
-        "Laboratory expertise",
-        "I have hands-on experience setting up droplet microfluidics, evaluating biomaterial formulations, culturing cells for Transwell studies, acquiring fluorescence images, and processing and staining liver tissue. The <a href=\"profile.html#map-projects\">project cards</a> distinguish hands-on work from collaboration, placements and published reviews."
-      ],
-      [
-        "Preclinical and animal research",
-        "My preclinical background includes rodent ovariectomy model training, an in vivo epithelial stem-cell placement, and historical Hong Kong licences for specified rodent liver research. The <a href=\"profile.html#map-projects\">map</a> separates those records from CV-listed methods."
-      ],
-      [
-        "Data visualization",
-        "The <a href=\"profile.html#research-map\">interactive research and skills map</a> links 20 projects, publications and training entries to specific techniques. Filter by research area, project or evidence type."
-      ],
-      [
-        "Language",
-        "English-language and Chinese-language research communication. This section does not list test scores or certificates."
+        "Experimental background",
+        "Cell culture, fluorescence imaging, histology, and preclinical research training. The <a href=\"profile.html#research-map\">research map</a> separates project work from training and publication contributions."
       ]
     ]
   },
@@ -181,11 +161,11 @@
     "blocks": [
       [
         "Cell encapsulation at CUHK",
-        "I helped set up a double-emulsion microfluidic system for cell encapsulation. This contribution is setup and testing alongside a research team."
+        "I helped set up and test a double-emulsion system for cell encapsulation."
       ],
       [
         "Droplet-system testing at TU Dresden",
-        "I helped coordinate the RayDrop setup and contributed to evaluating single-emulsion droplet stability."
+        "I helped prepare the droplet system and contributed to stability testing."
       ],
       [
         "Related review",
@@ -220,12 +200,12 @@
     "lead": "Biomaterials and particle characterization",
     "blocks": [
       [
-        "Strontium-substituted hydroxyapatite",
-        "My MSc research examined strontium-substituted hydroxyapatite formulations and particle-size data. I later contributed particle-sizing and thermogravimetric characterization data as second author of the 2026 hydroxyapatite–naringin study."
+        "Mineral-based biomaterials",
+        "My MSc research focused on hydroxyapatite formulations. I later contributed materials characterization data to a related publication."
       ],
       [
         "Polymeric biomaterials",
-        "My undergraduate thesis work included in-vitro evaluation of biodegradable cationic polymeric nanoparticles. See <a href=\"experience.html\">Training</a> for the separate polymer chemistry internship."
+        "My undergraduate research included in-vitro evaluation of polymeric biomaterials."
       ],
       [
         "Related projects",
@@ -243,15 +223,15 @@
       ],
       [
         "Barrier models",
-        "At University Hospital Leipzig, I cultured endothelial cells and podocytes and acquired fluorescence images for a Transwell barrier study. I also contributed to preliminary flow and instrument checks; this was not a validated kidney-on-chip model."
+        "At University Hospital Leipzig, I contributed cell culture and fluorescence imaging to a kidney-barrier study, and helped with a separate flow pilot."
       ],
       [
-        "Supervised skin-tissue research placement",
-        "At Vetsuisse, University of Bern, I worked with fluorescence images for a fibroblast proliferation assay during a short supervised placement."
+        "Skin research placement",
+        "At the University of Bern, I worked with fluorescence images in a supervised skin-tissue research placement."
       ],
       [
         "Epithelial stem-cell research training",
-        "At National Taiwan University Hospital I joined a dermatology research group that studied epithelial stem cells in vivo using confocal imaging and histology. See <a href=\"experience.html\">Training</a> for how this placement fits into my research background."
+        "I joined a National Taiwan University Hospital team using imaging to study epithelial stem cells in vivo."
       ],
       [
         "Related projects",
