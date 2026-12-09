@@ -1,0 +1,200 @@
+{
+  "index": {
+    "title": "Welcome",
+    "lead": "Welcome to my Snug, a place dedicated to discussing and learning about science and technology.",
+    "blocks": [
+      [
+        "Hey! I’m (Keys tiger) Hu MENG",
+        "I work across biomaterials, droplet microfluidics, and tissue engineering. My research interests include cell encapsulation, engineered tissue models, and the development of materials that help us study biological systems."
+      ]
+    ]
+  },
+  "profile": {
+    "title": "Profile",
+    "lead": "(Keys tiger) Hu MENG",
+    "blocks": [
+      [
+        "Researcher",
+        "My training spans biomedical engineering and biofunctional materials, with project experience in biomaterial formulation, droplet microfluidics, and fluorescence imaging."
+      ],
+      [
+        "Research profiles",
+        "<a href=\"https://scholar.google.com/citations?user=ObaZgjgAAAAJ\">Google Scholar</a> · <a href=\"https://orcid.org/0000-0001-8370-3411\">ORCID</a>"
+      ]
+    ]
+  },
+  "experience": {
+    "title": "Training",
+    "lead": "Scientific career",
+    "blocks": [
+      [
+        "University of Bern · May 2023",
+        "Short research placement involving fluorescence images from a dermal-fibroblast proliferation assay."
+      ],
+      [
+        "TU Dresden",
+        "Contributed to droplet-system procurement coordination and stability testing. Co-authored a poster on multi-material two-photon polymerization."
+      ],
+      [
+        "University Hospital Leipzig",
+        "Cultured mouse glomerular endothelial cells and podocytes and acquired fluorescence images for a Transwell barrier study."
+      ],
+      [
+        "The Chinese University of Hong Kong",
+        "Helped set up a droplet microfluidic system for cell encapsulation."
+      ],
+      [
+        "Peking University Health Science Center",
+        "Worked in the experimental pathology core lab."
+      ],
+      [
+        "National Taiwan University",
+        "MSc training in biomedical engineering, with experimental work on strontium-substituted hydroxyapatite."
+      ],
+      [
+        "Beijing University of Chemical Technology",
+        "Undergraduate training in biofunctional materials."
+      ]
+    ]
+  },
+  "publications": {
+    "title": "Research",
+    "lead": "Publications and research topics",
+    "blocks": [
+      [
+        "Publications",
+        "<ul><li><a href=\"https://doi.org/10.1002/jbm.b.70059\">Strontium-substituted hydroxyapatite research</a></li><li><a href=\"https://doi.org/10.1073/pnas.1802361115\">Folding artificial mucosa with cell-laden hydrogels guided by mechanics models</a></li><li><a href=\"https://doi.org/10.2147/BTT.S126725\">The role of microfluidics in protein formulations with pre-programmed functional characteristics</a></li><li><a href=\"https://doi.org/10.6084/m9.figshare.20521869\">High-throughput volumetric two-photon polymerization</a> (poster)</li></ul>"
+      ],
+      [
+        "Research topics",
+        "Explore <a href=\"microfluidics.html\">microfluidics</a>, <a href=\"additive-manufacturing.html\">additive manufacturing</a>, <a href=\"nanotechnology.html\">nanotechnology</a>, and <a href=\"organ-reconstruction.html\">regenerative medicine</a>."
+      ]
+    ]
+  },
+  "qualifications": {
+    "title": "Qualification",
+    "lead": "Education and training",
+    "blocks": [
+      [
+        "MSc · Biomedical Engineering",
+        "National Taiwan University"
+      ],
+      [
+        "BEng · Biofunctional Materials",
+        "Beijing University of Chemical Technology"
+      ],
+      [
+        "Research training",
+        "See the <a href=\"experience.html\">scientific career</a> page for selected placements and projects."
+      ]
+    ]
+  },
+  "expertise": {
+    "title": "Expertise",
+    "lead": "Research areas",
+    "blocks": [
+      [
+        "Microfluidics",
+        "<a href=\"microfluidics.html\">Droplet systems and cell encapsulation</a>"
+      ],
+      [
+        "Additive Manufacturing & 3D Printing",
+        "<a href=\"additive-manufacturing.html\">Multi-material two-photon polymerization research</a>"
+      ],
+      [
+        "Nanotechnology",
+        "<a href=\"nanotechnology.html\">Biomaterial formulations and particle characterization</a>"
+      ],
+      [
+        "Regenerative Medicine",
+        "<a href=\"organ-reconstruction.html\">Tissue engineering and cell-based models</a>"
+      ]
+    ]
+  },
+  "microfluidics": {
+    "title": "Microfluidics",
+    "lead": "Droplet systems for cell encapsulation",
+    "blocks": [
+      [
+        "Cell encapsulation at CUHK",
+        "I helped set up a droplet microfluidic system for cell encapsulation."
+      ],
+      [
+        "Droplet-system testing at TU Dresden",
+        "I contributed to equipment coordination and droplet stability testing."
+      ],
+      [
+        "Related review",
+        "<a href=\"https://doi.org/10.2147/BTT.S126725\">The role of microfluidics in protein formulations with pre-programmed functional characteristics</a>."
+      ]
+    ]
+  },
+  "additive-manufacturing": {
+    "title": "Additive Manufacturing & 3D Printing",
+    "lead": "Multi-material two-photon polymerization",
+    "blocks": [
+      [
+        "Research poster",
+        "A poster explored high-throughput volumetric two-photon polymerization for multi-material additive manufacturing. <a href=\"https://doi.org/10.6084/m9.figshare.20521869\">View the poster</a>."
+      ]
+    ]
+  },
+  "nanotechnology": {
+    "title": "Nanotechnology",
+    "lead": "Biomaterials and particle characterization",
+    "blocks": [
+      [
+        "Strontium-substituted hydroxyapatite",
+        "My master’s work investigated biomaterial formulations and particle characterization. <a href=\"https://doi.org/10.1002/jbm.b.70059\">Related article</a>."
+      ]
+    ]
+  },
+  "organ-reconstruction": {
+    "title": "Regenerative Medicine",
+    "lead": "Engineered tissues and cell-based models",
+    "blocks": [
+      [
+        "Tissue engineering",
+        "I contributed to a team study of an engineered mucosal film. <a href=\"https://doi.org/10.1073/pnas.1802361115\">Read the study</a>."
+      ],
+      [
+        "Barrier models",
+        "At University Hospital Leipzig, I cultured cells and acquired fluorescence images for a Transwell barrier study."
+      ]
+    ]
+  },
+  "blog": {
+    "title": "News",
+    "lead": "Research updates",
+    "blocks": [
+      [
+        "Recent research outputs",
+        "For articles and posters, see <a href=\"publications.html\">Research</a> or <a href=\"https://orcid.org/0000-0001-8370-3411\">ORCID</a>."
+      ]
+    ]
+  },
+  "blog-1": {
+    "title": "Collections",
+    "lead": "Research reading and outputs",
+    "blocks": [
+      [
+        "Publications and posters",
+        "<a href=\"publications.html\">Browse selected research outputs</a>."
+      ],
+      [
+        "Research profiles",
+        "<a href=\"https://scholar.google.com/citations?user=ObaZgjgAAAAJ\">Google Scholar</a> · <a href=\"https://orcid.org/0000-0001-8370-3411\">ORCID</a>"
+      ]
+    ]
+  },
+  "contact-8": {
+    "title": "Contact",
+    "lead": "Interested in research collaboration?",
+    "blocks": [
+      [
+        "Find me online",
+        "<a href=\"https://orcid.org/0000-0001-8370-3411\">ORCID</a> · <a href=\"https://scholar.google.com/citations?user=ObaZgjgAAAAJ\">Google Scholar</a> · <a href=\"https://github.com/KeysMENG\">GitHub</a>"
+      ]
+    ]
+  }
+}
