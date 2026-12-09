@@ -83,7 +83,8 @@ def research_map(active):
         evidence = escape(item['evidence'])
         source = escape(item['source'])
         methods = ''.join(f'<li>{escape(m)}</li>' for m in item['methods'])
-        attr = f' data-map-card="{n}"' if n is not None else ""
+        slug = 'project-' + re.sub(r'[^a-z0-9]+','-',item['project'].lower()).strip('-')
+        attr = f' id="{slug}" data-map-card="{n}"' if n is not None else ""
         setting = ''
         if n is not None:
             setting = f'<p class="map-setting"><strong>Unit:</strong> {escape(item["unit"])} <strong>Role:</strong> {escape(item["role"])}</p>'
@@ -99,7 +100,7 @@ def research_map(active):
         additional += f'<details class="map-extra"><summary>{heading}</summary><div class="map-cards">{section_cards}</div></details>'
     return f"""<section class="research-map inner" id="research-map" data-research-map aria-labelledby="map-title">
 <h2 id="map-title">Research and skills map</h2>
-<p>Select a node to trace a research path, or open a project below for selected methods and evidence. The connecting lines show research relationships.</p><p><a href="#map-projects">Project and publication details</a> · <a href="#map-background">Training and credentials</a></p>
+<p>Select a node to trace a research path, or open a project below for selected methods and evidence. The connecting lines show research relationships.</p><p><a href="expertise.html">Research skills by area</a> &middot; <a href="#map-projects">Project and publication details</a> · <a href="#map-background">Training and credentials</a></p>
 <div class="map-frame" data-map-ui hidden>
 <div class="map-bar"><label>Research area <select data-map-filter><option value="">All areas</option></select></label><label>Contribution <select data-map-project><option value="">All contributions</option></select></label><label>Evidence <select data-map-evidence><option value="">All evidence types</option></select></label><button type="button" data-map-clear>Clear selection</button><span data-map-summary role="status"></span></div>
 <div class="map-views" role="group" aria-label="Map view"><button type="button" data-map-view="diagram" aria-controls="map-flow">Flow diagram</button><button type="button" data-map-view="paths" aria-controls="map-paths">Project paths</button> <a href="#map-card-results">Read the matching evidence</a></div>
@@ -124,7 +125,7 @@ for k, page in data.items():
         work=f'<section class="inner page-blocks {"with-portrait" if portrait else ""}">{portrait}<div>{blocks}</div></section>'
     contact_markup=contact_form(k)
     contact_style='<link rel="stylesheet" href="contact-form.css?v=1">' if contact_markup else ''
-    map_style='<link rel="stylesheet" href="research-map.css?v=5">\n' if k=='profile' else ''
+    map_style='<link rel="stylesheet" href="research-map.css?v=6">\n' if k=='profile' else ''
     doc=f"""<!doctype html>
 <html lang="en">
 <head><meta charset="utf-8">

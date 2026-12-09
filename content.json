@@ -131,27 +131,31 @@
   },
   "expertise": {
     "title": "Expertise",
-    "lead": "Research areas",
+    "lead": "Selected research skills and where I used them",
     "blocks": [
       [
-        "Microfluidics",
-        "<a href=\"microfluidics.html\">Droplet systems and cell encapsulation</a>"
+        "Microfluidics and device testing",
+        "Droplet-platform setup, cell encapsulation, and stability testing. See <a href=\"profile.html#project-cell-encapsulation-by-droplet-microfluidics\">cell encapsulation at CUHK</a> and <a href=\"profile.html#project-raydrop-droplet-stability\">droplet testing at TU Dresden</a>."
       ],
       [
-        "Additive Manufacturing & 3D Printing",
-        "<a href=\"additive-manufacturing.html\">Multi-material two-photon polymerization research</a>"
+        "Biomaterials and characterization",
+        "Mineral-based formulation, particle characterization, and in-vitro evaluation of polymeric biomaterials. See <a href=\"profile.html#project-hydroxyapatite-formulation\">hydroxyapatite formulation</a> and <a href=\"profile.html#project-polymeric-biomaterials-thesis\">polymeric biomaterials</a>."
       ],
       [
-        "Nanotechnology",
-        "<a href=\"nanotechnology.html\">Biomaterial formulations and particle characterization</a>"
+        "Cell culture and tissue models",
+        "Cell culture and fluorescence imaging for a <a href=\"profile.html#project-transwell-barrier-study\">kidney-barrier study</a>, and team research on an <a href=\"profile.html#project-engineered-mucosal-film\">engineered mucosal film</a>."
       ],
       [
-        "Regenerative Medicine",
-        "<a href=\"organ-reconstruction.html\">Tissue engineering and cell-based models</a>"
+        "Histology, microscopy, and lab training",
+        "Liver biopsy sectioning and histology teaching in the <a href=\"profile.html#project-pathology-core-lab\">pathology core lab</a>, plus supervised <a href=\"profile.html#project-dermal-fibroblast-imaging\">skin-tissue image review</a>."
       ],
       [
-        "Experimental background",
-        "My hands-on work includes liver biopsy histology, rodent surgery and primary hepatocyte isolation, alongside cell culture and fluorescence imaging. <a href=\"profile.html#research-map\">Explore the research map</a>."
+        "Preclinical research",
+        "Rodent surgical work and primary hepatocyte isolation in <a href=\"profile.html#project-rodent-liver-research-and-cell-isolation\">liver research at CUHK</a>. Training and historical authorization are listed under <a href=\"qualifications.html\">Qualifications</a>."
+      ],
+      [
+        "Research outputs",
+        "<a href=\"additive-manufacturing.html\">Two-photon polymerization research</a> and a co-first-author <a href=\"profile.html#project-review-of-microfluidic-protein-formulation\">review of microfluidic protein formulation</a>."
       ]
     ]
   },

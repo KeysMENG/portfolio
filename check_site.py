@@ -74,3 +74,7 @@ assert any(e['section']=='authorization' and '2018 to 2020' in e['detail'] for e
 for page in root.glob('*.html'):
     html=page.read_text(encoding='utf8').lower()
     assert not any(phrase in html for phrase in ('does not establish independent', 'neither record is presented', 'not a validated')), page
+
+expertise=(root/'expertise.html').read_text(encoding='utf-8')
+assert expertise.count('href="profile.html#project-')==10
+assert 'href="expertise.html">Research skills by area</a>' in profile
