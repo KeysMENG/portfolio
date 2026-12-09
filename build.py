@@ -112,7 +112,7 @@ def research_map(active):
 <h3 id="map-projects" class="map-section-title">Project and publication details</h3>
 <div class="map-cards" id="map-card-results" tabindex="-1" data-map-notes>{cards}</div>
 <section class="map-background" id="map-background" aria-labelledby="map-background-title"><h3 id="map-background-title" class="map-section-title">Training and credentials</h3><p>Selected training and historical authorization are listed separately from project work. <a href="qualifications.html">View qualifications</a>.</p>{additional}</section>
-<script type="application/json">{payload}</script><script src="research-map.js?v=12" defer></script></section>"""
+<script type="application/json">{payload}</script><script src="research-map.js?v=13" defer></script></section>"""
 
 for k, page in data.items():
     title = escape(page['title'])

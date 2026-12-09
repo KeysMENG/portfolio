@@ -116,10 +116,10 @@
   },
   {
     "institution": "University Hospital Leipzig",
-    "project": "Transwell barrier study",
+    "project": "Kidney glomerular barrier study",
     "area": "Cell-based models",
     "status": "Hands-on",
-    "detail": "I cultured cells and acquired fluorescence images for a kidney-barrier study.",
+    "detail": "I cultured glomerular endothelial cells and podocytes and acquired fluorescence images for a Transwell study of the kidney filtration barrier.",
     "link": "organ-reconstruction.html",
     "period": "2020–2021",
     "evidence": "Project work",
@@ -134,7 +134,8 @@
     "families": [
       "Cell culture and barrier assays",
       "Fluorescence microscopy"
-    ]
+    ],
+    "anchor": "project-transwell-barrier-study"
   },
   {
     "institution": "University Hospital Leipzig",
@@ -278,10 +279,10 @@
   },
   {
     "institution": "National Taiwan University",
-    "project": "Hydroxyapatite formulation",
+    "project": "Hydroxyapatite for bone biomaterials",
     "area": "Biomaterials",
     "status": "MSc research",
-    "detail": "My MSc research investigated mineral-based biomaterials.",
+    "detail": "My MSc research investigated hydroxyapatite formulations as bone-related biomaterials.",
     "period": "2014–2016",
     "evidence": "Project work",
     "methods": [
@@ -295,7 +296,8 @@
     "families": [
       "Biomaterials formulation",
       "Materials characterization"
-    ]
+    ],
+    "anchor": "project-hydroxyapatite-formulation"
   },
   {
     "institution": "National Taiwan University",

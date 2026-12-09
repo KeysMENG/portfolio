@@ -23,7 +23,7 @@
       ],
       [
         "Research interests",
-        "Organ-on-chip systems, biomaterial microenvironments, and engineered tissue models."
+        "Organ-on-chip systems, biomaterial microenvironments, and engineered tissue models. <a href=\"organ-reconstruction.html\">Explore my research across skin, liver, kidney, bone and mucosa</a>."
       ],
       [
         "Public research profiles",
@@ -143,7 +143,7 @@
       ],
       [
         "Cell culture and tissue models",
-        "Cell culture and fluorescence imaging for a <a href=\"profile.html#project-transwell-barrier-study\">kidney-barrier study</a>, and team research on an <a href=\"profile.html#project-engineered-mucosal-film\">engineered mucosal film</a>."
+        "Cell culture and fluorescence imaging for a <a href=\"profile.html#project-transwell-barrier-study\">kidney glomerular barrier study</a>, and team research on an <a href=\"profile.html#project-engineered-mucosal-film\">engineered mucosal film</a>. <a href=\"organ-reconstruction.html\">Browse the work by tissue or organ</a>."
       ],
       [
         "Histology, microscopy, and lab training",
@@ -219,27 +219,31 @@
   },
   "organ-reconstruction": {
     "title": "Regenerative Medicine",
-    "lead": "Engineered tissues and cell-based models",
+    "lead": "Research across skin, liver, kidney, bone and mucosa",
     "blocks": [
       [
-        "Tissue engineering",
-        "I contributed to a team study of an engineered mucosal film. <a href=\"https://dspace.mit.edu/handle/1721.1/120544\">Read the study</a>."
+        "Skin: fibroblast imaging and epithelial stem cells",
+        "At the University of Bern, I reviewed fluorescence images for a <a href=\"profile.html#project-dermal-fibroblast-imaging\">dermal fibroblast study</a> during a supervised placement. At National Taiwan University Hospital, I joined an <a href=\"profile.html#project-in-vivo-epithelial-stem-cell-research\">epithelial stem-cell research team</a>."
       ],
       [
-        "Barrier models",
-        "At University Hospital Leipzig, I contributed cell culture and fluorescence imaging to a kidney-barrier study, and helped with a separate flow pilot."
+        "Liver: preclinical tissue and cell research",
+        "At The Chinese University of Hong Kong, my <a href=\"profile.html#project-rodent-liver-research-and-cell-isolation\">rodent liver work</a> included surgical procedures and primary hepatocyte isolation. My earlier <a href=\"profile.html#project-pathology-core-lab\">liver biopsy histology</a> work was at Peking University."
       ],
       [
-        "Skin research placement",
-        "At the University of Bern, I worked with fluorescence images in a supervised skin-tissue research placement."
+        "Kidney: glomerular barrier and flow studies",
+        "At University Hospital Leipzig, I cultured glomerular endothelial cells and podocytes and acquired fluorescence images for a <a href=\"profile.html#project-transwell-barrier-study\">Transwell barrier study</a>. I also contributed to a separate <a href=\"profile.html#project-barrier-and-flow-pilot\">podocyte-flow pilot</a>."
       ],
       [
-        "Epithelial stem-cell research training",
-        "I joined a National Taiwan University Hospital team using imaging to study epithelial stem cells in vivo."
+        "Bone: biomaterials and osteoporosis research",
+        "At National Taiwan University, I investigated <a href=\"profile.html#project-hydroxyapatite-formulation\">hydroxyapatite formulations</a> for bone-related biomaterials. I also trained in a rodent osteoporosis model as a separate part of my MSc training."
       ],
       [
-        "Related projects",
-        "<a href=\"profile.html#research-map\">Explore this work in the interactive research map</a>."
+        "Mucosa: engineered tissue",
+        "I contributed to a published <a href=\"profile.html#project-engineered-mucosal-film\">team study of a cell-laden hydrogel film</a> that models mucosal folds."
+      ],
+      [
+        "Research direction",
+        "These projects inform my interest in microphysiological systems, including organ-on-chip models. <a href=\"profile.html#research-map\">Explore the research map</a>."
       ]
     ]
   },

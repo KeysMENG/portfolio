@@ -89,3 +89,7 @@ assert 'https://dspace.mit.edu/handle/1721.1/120544' in profile
 for f in [*pages,*aliases]:
     html=f.read_text(encoding='utf-8')
     assert chr(65533) not in html and 'Original Wix site ?' not in html, f
+
+organs=(root/'organ-reconstruction.html').read_text(encoding='utf8')
+assert all(heading in organs for heading in ('Skin: fibroblast','Liver: preclinical','Kidney: glomerular','Bone: biomaterials','Mucosa: engineered'))
+assert 'id="project-transwell-barrier-study"' in profile and 'id="project-hydroxyapatite-formulation"' in profile
