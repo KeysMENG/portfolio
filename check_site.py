@@ -33,7 +33,13 @@ for f in [*pages,*aliases]:
             if u.fragment and target.suffix==".html":
                 q=Page();q.feed(target.read_text(encoding="utf-8"))
                 assert u.fragment in q.ids,(f,link)
-assert 'data-research-map' in (root/'profile.html').read_text(encoding='utf-8')
+profile=(root/'profile.html').read_text(encoding='utf-8')
+projects=json.loads((root/'research-map.json').read_text(encoding='utf-8'))
+assert len({entry['project'] for entry in projects})==len(projects)
+assert all(entry.get('period') and entry.get('status') and entry.get('detail') for entry in projects)
+assert profile.count('data-map-card=')==len(projects)
+assert 'data-research-map' in profile and 'data-map-project' in profile
+assert '2026 publication' in profile
 assert len([p for p in data if p.startswith('reading-')])==4
 assert (root/'blog-1.html').read_text(encoding='utf-8').count('<details class="reading-topic">')==4
 assert 'Paper digests and research themes' in (root/'blog-1.html').read_text(encoding='utf-8')

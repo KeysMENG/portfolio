@@ -82,12 +82,12 @@ def research_map(active):
         cards.append(f'<article class="map-card" data-map-card="{n}"><p class="map-meta">{meta}</p><h3>{title}</h3><p><span class="map-tag">{status}</span></p><p>{detail}{link}</p></article>')
     return f"""<section class="research-map inner" id="research-map" data-research-map aria-labelledby="map-title">
 <h2 id="map-title">Research and skills map</h2>
-<p>Explore how my institutions, projects, and skills connect. Select a project or filter by skill. The bands show relationships, not years, effort, or proficiency.</p>
+<p>Explore my research and training from undergraduate work through my 2026 publication. Each project card shows what I personally contributed, what I did with a team, or what I studied. The bands show relationships, not duration or proficiency.</p><p><a href="#map-projects">Jump to project details</a></p>
 <div class="map-frame" data-map-ui hidden>
 <div class="map-bar"><label>Research skill <select data-map-filter><option value="">All skills</option></select></label><label>Project <select data-map-project><option value="">All projects</option></select></label><button type="button" data-map-clear>Clear selection</button><span data-map-summary role="status"></span></div>
 <div class="map-scroll" tabindex="0" aria-label="Scrollable research diagram"><svg viewBox="0 0 1070 {max(380,100+53*(len(entries)-1))}" aria-label="Institutions connect to projects and research skills" role="group"></svg></div>
 <p class="map-note">Scroll across to see all three columns. Use the Project menu or select a box to show its details below.</p></div>
-<div class="map-cards" data-map-notes>{''.join(cards)}</div>
+<div class="map-cards" id="map-projects" data-map-notes>{''.join(cards)}</div>
 <script type="application/json">{payload}</script><script src="research-map.js?v=2" defer></script></section>"""
 
 for k, page in data.items():

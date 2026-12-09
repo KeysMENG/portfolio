@@ -1,29 +1,47 @@
 [
   {
-    "institution": "Peking University",
-    "project": "Pathology core lab",
-    "area": "Histology & microscopy",
-    "status": "Hands-on",
-    "detail": "Tissue processing and staining in the experimental pathology core lab.",
-    "period": "2016–2017"
-  },
-  {
     "institution": "National Taiwan University",
-    "project": "Hydroxyapatite formulation",
+    "project": "Hydroxyapatite–naringin paper",
     "area": "Biomaterials",
-    "status": "Hands-on",
-    "detail": "Experimental formulation and particle-size analysis in my biomedical engineering MSc.",
-    "link": "https://doi.org/10.1002/jbm.b.70059",
-    "period": "2014–2016"
+    "status": "Peer-reviewed coauthorship",
+    "detail": "Second author on the study that grew from my MSc work. I contributed particle-sizing and thermogravimetric characterization data.",
+    "period": "2026 publication",
+    "link": "https://doi.org/10.1002/jbm.b.70059"
   },
   {
-    "institution": "CUHK",
-    "project": "Droplet cell encapsulation",
+    "institution": "Peking University",
+    "project": "Clinical research collaboration",
+    "area": "Clinical research",
+    "status": "Peer-reviewed coauthorship",
+    "detail": "I contributed experimental work and manuscript revisions to a clinical study of secondary hemophagocytic lymphohistiocytosis. I did not develop its statistical model.",
+    "period": "2024 publication",
+    "link": "https://doi.org/10.12968/hmed.2024.0794"
+  },
+  {
+    "institution": "University of Bern",
+    "project": "Dermal fibroblast imaging",
+    "area": "Histology & microscopy",
+    "status": "Research placement",
+    "detail": "During a short supervised placement, I worked with fluorescence images from a dermal fibroblast proliferation assay for skin-tissue research.",
+    "period": "May 2023"
+  },
+  {
+    "institution": "TU Dresden",
+    "project": "RayDrop droplet stability",
     "area": "Microfluidics",
-    "status": "Hands-on",
-    "detail": "Helped set up a double-emulsion microfluidic system for cell encapsulation.",
+    "status": "Team contribution",
+    "detail": "I helped specify and coordinate the RayDrop equipment setup and contributed to testing the stability of single-emulsion droplets.",
     "link": "microfluidics.html",
-    "period": "2018–2020"
+    "period": "2022"
+  },
+  {
+    "institution": "TU Dresden",
+    "project": "Two-photon polymerization",
+    "area": "Additive manufacturing",
+    "status": "Conference contribution",
+    "detail": "I co-authored a conference contribution on multi-material two-photon polymerization. It describes conference research, not a validated prototype.",
+    "link": "https://doi.org/10.6084/m9.figshare.21316407",
+    "period": "2022"
   },
   {
     "institution": "University Hospital Leipzig",
@@ -35,38 +53,79 @@
     "period": "2020–2021"
   },
   {
-    "institution": "TU Dresden",
-    "project": "RayDrop droplet stability",
+    "institution": "University Hospital Leipzig",
+    "project": "Barrier and flow pilot",
+    "area": "Cell-based models",
+    "status": "Pilot work",
+    "detail": "I checked an EVOM2 reference electrode and contributed to a podocyte-flow pilot. This was platform testing, not validation of a complete kidney-on-chip.",
+    "period": "2020–2021",
+    "link": "organ-reconstruction.html"
+  },
+  {
+    "institution": "CUHK",
+    "project": "Droplet cell encapsulation",
     "area": "Microfluidics",
-    "status": "Team contribution",
-    "detail": "Coordinated equipment procurement and contributed to droplet stability testing.",
+    "status": "Hands-on",
+    "detail": "Helped set up a double-emulsion microfluidic system for cell encapsulation.",
     "link": "microfluidics.html",
-    "period": "2022"
-  },
-  {
-    "institution": "TU Dresden",
-    "project": "Two-photon polymerization",
-    "area": "Additive manufacturing",
-    "status": "Conference contribution",
-    "detail": "Co-authored a conference contribution on multi-material two-photon polymerization. This entry describes a research output, not a validated prototype.",
-    "link": "https://doi.org/10.6084/m9.figshare.21316407",
-    "period": "2022"
-  },
-  {
-    "institution": "University of Bern",
-    "project": "Dermal fibroblast imaging",
-    "area": "Histology & microscopy",
-    "status": "Research placement",
-    "detail": "Worked with fluorescence images from a fibroblast proliferation experiment during a short placement.",
-    "period": "May 2023"
+    "period": "2018–2020"
   },
   {
     "institution": "Collaborative publication",
     "project": "Engineered mucosal film",
     "area": "Cell-based models",
     "status": "Team contribution",
-    "detail": "Contributed to a published team study of a cell-laden hydrogel film.",
+    "detail": "I contributed to the published team study of a cell-laden hydrogel mucosal film.",
     "link": "https://doi.org/10.1073/pnas.1802361115",
-    "period": "2018"
+    "period": "2018 publication"
+  },
+  {
+    "institution": "Collaborative publication",
+    "project": "Protein formulation review",
+    "area": "Microfluidics",
+    "status": "Peer-reviewed review",
+    "detail": "I co-first-authored a review of microfluidic approaches to protein formulations. It was a literature review, not an experimental manufacturing study.",
+    "period": "2018 publication",
+    "link": "https://doi.org/10.2147/BTT.S126725"
+  },
+  {
+    "institution": "Peking University",
+    "project": "Pathology core lab",
+    "area": "Histology & microscopy",
+    "status": "Hands-on",
+    "detail": "I prepared, sectioned and stained liver biopsy material and supported experimental pathology training and core-lab operations.",
+    "period": "2016–2017"
+  },
+  {
+    "institution": "National Taiwan University",
+    "project": "Hydroxyapatite formulation",
+    "area": "Biomaterials",
+    "status": "MSc research",
+    "detail": "My biomedical engineering thesis examined strontium-substituted hydroxyapatite formulations and particle-size data. The later journal article is listed separately.",
+    "period": "2014–2016"
+  },
+  {
+    "institution": "NTU Hospital",
+    "project": "Epithelial stem-cell placement",
+    "area": "Cell-based models",
+    "status": "Research training",
+    "detail": "I trained in a National Taiwan University Hospital dermatology research lab studying epithelial stem cells. This was separate from my biomaterials thesis.",
+    "period": "2014–2015"
+  },
+  {
+    "institution": "BUCT / NCNST",
+    "project": "Polymeric biomaterials thesis",
+    "area": "Biomaterials",
+    "status": "Undergraduate thesis",
+    "detail": "My undergraduate thesis work included in-vitro evaluation of biodegradable cationic polymeric nanoparticles.",
+    "period": "2013–2014"
+  },
+  {
+    "institution": "BUCT",
+    "project": "Fluorescent polymer internship",
+    "area": "Polymer chemistry",
+    "status": "Undergraduate training",
+    "detail": "I trained in polymer chemistry in a group developing fluorescent initiators for controlled radical polymerization.",
+    "period": "Undergraduate internship"
   }
 ]
