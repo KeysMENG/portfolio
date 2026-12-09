@@ -82,3 +82,10 @@ assert 'href="expertise.html">Research skills by area</a>' in profile
 review=next(e for e in graph if e['project']=='Microfluidics for protein formulations')
 assert review['families']==['Literature review'] and review['evidence']=='Publication'
 assert 'id="project-review-of-microfluidic-protein-formulation"' in profile
+
+clinical=next(e for e in graph if e['project']=='Clinical research collaboration')
+assert clinical['unit']=='Core Lab of Experimental Pathology' and clinical['role']=='Second author'
+assert 'https://dspace.mit.edu/handle/1721.1/120544' in profile
+for f in [*pages,*aliases]:
+    html=f.read_text(encoding='utf-8')
+    assert chr(65533) not in html and 'Original Wix site ?' not in html, f

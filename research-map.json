@@ -38,17 +38,17 @@
     "project": "Clinical research collaboration",
     "area": "Clinical research",
     "status": "Peer-reviewed coauthorship",
-    "detail": "I contributed research and manuscript revisions to a clinical study.",
+    "detail": "I contributed experimental work and manuscript revisions to a clinical study of secondary hemophagocytic lymphohistiocytosis.",
     "period": "2024 publication",
     "link": "https://doi.org/10.12968/hmed.2024.0794",
     "evidence": "Publication",
     "methods": [
       "Research contribution"
     ],
-    "source": "Journal author-contribution statement",
+    "source": "Published author affiliation and contribution statement",
     "section": "research",
-    "unit": "Clinical study collaboration",
-    "role": "Coauthor",
+    "unit": "Core Lab of Experimental Pathology",
+    "role": "Second author",
     "families": [
       "Research and manuscript contribution"
     ]
@@ -220,7 +220,7 @@
     "area": "Cell-based models",
     "status": "Team contribution",
     "detail": "I contributed to the research team that studied engineered hydrogel mucosa.",
-    "link": "https://doi.org/10.1073/pnas.1802361115",
+    "link": "https://dspace.mit.edu/handle/1721.1/120544",
     "period": "2018 publication",
     "evidence": "Publication",
     "methods": [
@@ -269,7 +269,7 @@
     ],
     "source": "Project summary and CV",
     "section": "research",
-    "unit": "Peking University Health Science Center",
+    "unit": "Core Lab of Experimental Pathology",
     "role": "Experimental pathology core lab lead",
     "families": [
       "Histology and tissue processing",

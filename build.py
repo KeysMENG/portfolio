@@ -77,7 +77,7 @@ def research_map(active):
         status = escape(item['status'])
         detail = escape(item['detail'])
         url = item.get('link', '')
-        if url and not (url.startswith(('https://doi.org/', 'https://pubmed.ncbi.nlm.nih.gov/')) or url in ('microfluidics.html', 'organ-reconstruction.html', 'additive-manufacturing.html', 'qualifications.html')):
+        if url and not (url.startswith(('https://doi.org/', 'https://pubmed.ncbi.nlm.nih.gov/')) or url in ('https://dspace.mit.edu/handle/1721.1/120544', 'microfluidics.html', 'organ-reconstruction.html', 'additive-manufacturing.html', 'qualifications.html')):
             raise ValueError('Unexpected link in research map')
         link = f' <a href="{escape(url, quote=True)}">Related work</a>' if url else ''
         evidence = escape(item['evidence'])
@@ -112,7 +112,7 @@ def research_map(active):
 <h3 id="map-projects" class="map-section-title">Project and publication details</h3>
 <div class="map-cards" id="map-card-results" tabindex="-1" data-map-notes>{cards}</div>
 <section class="map-background" id="map-background" aria-labelledby="map-background-title"><h3 id="map-background-title" class="map-section-title">Training and credentials</h3><p>Selected training and historical authorization are listed separately from project work. <a href="qualifications.html">View qualifications</a>.</p>{additional}</section>
-<script type="application/json">{payload}</script><script src="research-map.js?v=11" defer></script></section>"""
+<script type="application/json">{payload}</script><script src="research-map.js?v=12" defer></script></section>"""
 
 for k, page in data.items():
     title = escape(page['title'])
