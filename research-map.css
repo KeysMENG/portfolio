@@ -1,0 +1,11 @@
+/* Only the paths are SVG. Map labels are ordinary, wrapping HTML text. */
+.map-plot{position:relative;width:100%;min-width:1060px}
+.map-scroll .map-plot svg{position:absolute;inset:0;width:100%;height:100%;min-width:0;pointer-events:none}
+.map-labels{position:absolute;inset:0;pointer-events:none}
+.map-column-title{position:absolute;top:.55rem;font-size:.89rem;font-weight:750;color:#f2f7ff}
+.map-labels .map-node{position:absolute;display:flex;align-items:center;margin:0;padding:4px 10px;pointer-events:auto;text-align:left;border:1px solid #576e8c;border-left:4px solid var(--edge-color);border-radius:5px;background:#233248;color:#f2f7ff;font:650 .91rem/1.12 "Segoe UI",Arial,sans-serif;letter-spacing:normal}
+.map-label-text{display:block;width:100%;overflow-wrap:anywhere}
+.map-labels .map-node.muted{opacity:1;border-color:#526078;background:#1c2738}
+.map-labels button.map-node{cursor:pointer}
+.map-labels button.map-node:hover,.map-labels button.map-node:focus-visible,.map-labels button.map-node[aria-pressed=true]{outline:2px solid #ffe3a2;outline-offset:1px}
+@media(forced-colors:active){.map-labels .map-node{color:CanvasText;background:Canvas;border-color:CanvasText}.map-column-title{color:CanvasText}.map-labels button.map-node:focus-visible,.map-labels button.map-node[aria-pressed=true]{outline-color:Highlight}}

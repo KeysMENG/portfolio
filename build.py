@@ -76,7 +76,7 @@ def research_map(active):
         status = escape(item['status'])
         detail = escape(item['detail'])
         url = item.get('link', '')
-        if url and not (url.startswith(('https://doi.org/', 'https://pubmed.ncbi.nlm.nih.gov/')) or url in ('microfluidics.html', 'organ-reconstruction.html')):
+        if url and not (url.startswith(('https://doi.org/', 'https://pubmed.ncbi.nlm.nih.gov/')) or url in ('microfluidics.html', 'organ-reconstruction.html', 'additive-manufacturing.html')):
             raise ValueError('Unexpected link in research map')
         link = f' <a href="{escape(url, quote=True)}">Related work</a>' if url else ''
         cards.append(f'<article class="map-card" data-map-card="{n}"><p class="map-meta">{meta}</p><h3>{title}</h3><p><span class="map-tag">{status}</span></p><p>{detail}{link}</p></article>')
@@ -85,10 +85,10 @@ def research_map(active):
 <p>Explore my research and training from undergraduate work through my 2026 publication. Each project card shows what I personally contributed, what I did with a team, or what I studied. The bands show relationships, not duration or proficiency.</p><p><a href="#map-projects">Jump to project details</a></p>
 <div class="map-frame" data-map-ui hidden>
 <div class="map-bar"><label>Research skill <select data-map-filter><option value="">All skills</option></select></label><label>Project <select data-map-project><option value="">All projects</option></select></label><button type="button" data-map-clear>Clear selection</button><span data-map-summary role="status"></span></div>
-<div class="map-scroll" tabindex="0" aria-label="Scrollable research diagram"><svg viewBox="0 0 1070 {max(380,100+53*(len(entries)-1))}" aria-label="Institutions connect to projects and research skills" role="group"></svg></div>
+<div class="map-scroll" tabindex="0" aria-label="Scrollable research diagram"><div class="map-plot" role="group" aria-label="Institutions and collaborations connect to projects and research areas"><svg aria-hidden="true" preserveAspectRatio="none"></svg><div class="map-labels" translate="no"></div></div></div>
 <p class="map-note">Scroll across to see all three columns. Use the Project menu or select a box to show its details below.</p></div>
 <div class="map-cards" id="map-projects" data-map-notes>{''.join(cards)}</div>
-<script type="application/json">{payload}</script><script src="research-map.js?v=2" defer></script></section>"""
+<script type="application/json">{payload}</script><script src="research-map.js?v=3" defer></script></section>"""
 
 for k, page in data.items():
     title = escape(page['title'])
@@ -103,6 +103,7 @@ for k, page in data.items():
         work=f'<section class="inner page-blocks {"with-portrait" if portrait else ""}">{portrait}<div>{blocks}</div></section>'
     contact_markup=contact_form(k)
     contact_style='<link rel="stylesheet" href="contact-form.css?v=1">' if contact_markup else ''
+    map_style='<link rel="stylesheet" href="research-map.css?v=1">\n' if k=='profile' else ''
     doc=f"""<!doctype html>
 <html lang="en">
 <head><meta charset="utf-8">
@@ -110,7 +111,7 @@ for k, page in data.items():
 <meta name="description" content="Hu Meng’s academic and research portfolio.">
 <title>{title} | Hu Meng</title>
 <link rel="stylesheet" href="styles.css?v=6">
-{contact_style}</head>
+{contact_style}{map_style}</head>
 <body><a class="skip" href="#main">Skip to content</a>
 <header class="site-header"><div class="inner header-inner">
 <a href="index.html" class="brand">(Keys tiger) Hu MENG</a>

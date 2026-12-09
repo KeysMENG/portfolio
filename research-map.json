@@ -1,12 +1,11 @@
 [
   {
     "institution": "National Taiwan University",
-    "project": "Hydroxyapatite–naringin paper",
+    "project": "Hydroxyapatite and naringin study",
     "area": "Biomaterials",
     "status": "Peer-reviewed coauthorship",
     "detail": "Second author on the study that grew from my MSc work. I contributed particle-sizing and thermogravimetric characterization data.",
-    "period": "2026 publication",
-    "link": "https://doi.org/10.1002/jbm.b.70059"
+    "period": "2026 publication"
   },
   {
     "institution": "Peking University",
@@ -26,7 +25,7 @@
     "period": "May 2023"
   },
   {
-    "institution": "TU Dresden",
+    "institution": "Dresden University of Technology",
     "project": "RayDrop droplet stability",
     "area": "Microfluidics",
     "status": "Team contribution",
@@ -35,12 +34,12 @@
     "period": "2022"
   },
   {
-    "institution": "TU Dresden",
+    "institution": "Dresden University of Technology",
     "project": "Two-photon polymerization",
     "area": "Additive manufacturing",
     "status": "Conference contribution",
     "detail": "I co-authored a conference contribution on multi-material two-photon polymerization. It describes conference research, not a validated prototype.",
-    "link": "https://doi.org/10.6084/m9.figshare.21316407",
+    "link": "additive-manufacturing.html",
     "period": "2022"
   },
   {
@@ -62,16 +61,16 @@
     "link": "organ-reconstruction.html"
   },
   {
-    "institution": "CUHK",
-    "project": "Droplet cell encapsulation",
+    "institution": "The Chinese University of Hong Kong",
+    "project": "Cell encapsulation by droplet microfluidics",
     "area": "Microfluidics",
     "status": "Hands-on",
-    "detail": "Helped set up a double-emulsion microfluidic system for cell encapsulation.",
+    "detail": "I helped set up a double-emulsion microfluidic platform for cell encapsulation with the tissue-engineering team. My contribution was device setup and testing.",
     "link": "microfluidics.html",
     "period": "2018–2020"
   },
   {
-    "institution": "Collaborative publication",
+    "institution": "Multi-institution research collaboration",
     "project": "Engineered mucosal film",
     "area": "Cell-based models",
     "status": "Team contribution",
@@ -80,7 +79,7 @@
     "period": "2018 publication"
   },
   {
-    "institution": "Collaborative publication",
+    "institution": "Multi-institution research collaboration",
     "project": "Protein formulation review",
     "area": "Microfluidics",
     "status": "Peer-reviewed review",
@@ -105,7 +104,7 @@
     "period": "2014–2016"
   },
   {
-    "institution": "NTU Hospital",
+    "institution": "National Taiwan University Hospital",
     "project": "Epithelial stem-cell placement",
     "area": "Cell-based models",
     "status": "Research training",
@@ -113,7 +112,7 @@
     "period": "2014–2015"
   },
   {
-    "institution": "BUCT / NCNST",
+    "institution": "Beijing University of Chemical Technology and National Center for Nanoscience and Technology",
     "project": "Polymeric biomaterials thesis",
     "area": "Biomaterials",
     "status": "Undergraduate thesis",
@@ -121,7 +120,7 @@
     "period": "2013–2014"
   },
   {
-    "institution": "BUCT",
+    "institution": "Beijing University of Chemical Technology",
     "project": "Fluorescent polymer internship",
     "area": "Polymer chemistry",
     "status": "Undergraduate training",
