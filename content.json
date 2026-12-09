@@ -33,7 +33,7 @@
   },
   "experience": {
     "title": "Training",
-    "lead": "Scientific career",
+    "lead": "Research roles and experimental training",
     "blocks": [
       [
         "May 2023 · University of Bern",
@@ -45,7 +45,7 @@
       ],
       [
         "2020–2021 · University Hospital Leipzig",
-        "Cultured mouse glomerular endothelial cells and podocytes and acquired fluorescence images for a Transwell barrier study."
+        "I cultured mouse glomerular endothelial cells and podocytes and acquired fluorescence images for a Transwell study. I also checked a reference electrode and contributed to a separate podocyte-flow pilot."
       ],
       [
         "2018–2020 · The Chinese University of Hong Kong",
@@ -60,8 +60,12 @@
         "MSc in Biomedical Engineering. My experimental thesis focused on strontium-substituted hydroxyapatite formulations and particle characterization."
       ],
       [
+        "2014–2015 · National Taiwan University Hospital",
+        "Research placement in dermatology, in a group studying epithelial stem cells. This was separate from my MSc biomaterials thesis."
+      ],
+      [
         "2010–2014 · Beijing University of Chemical Technology",
-        "BEng, major in Biofunctional Materials."
+        "BEng in Biofunctional Materials. My thesis work included in-vitro evaluation of cationic polymeric nanoparticles. I also trained in polymer chemistry in a group developing fluorescent initiators."
       ]
     ]
   },
@@ -71,7 +75,7 @@
     "blocks": [
       [
         "Peer-reviewed articles and review",
-        "<ul><li><a href=\"https://doi.org/10.1002/jbm.b.70059\">Strontium-Doped Hydroxyapatite Incorporated With Naringin for Osteoporosis Treatment</a> · Journal article, second author. Contributions include data for particle sizing and thermal characterization.</li><li><a href=\"https://doi.org/10.1073/pnas.1802361115\">Folding artificial mucosa with cell-laden hydrogels guided by mechanics models</a> · PNAS journal article, research team co-author.</li><li><a href=\"https://doi.org/10.2147/BTT.S126725\">The role of microfluidics in protein formulations with pre-programmed functional characteristics</a> · Review, co-first author (equal contribution).</li><li><a href=\"https://doi.org/10.12968/hmed.2024.0794\">COX regression analysis and mortality risk prediction in adult secondary hemophagocytic lymphohistiocytosis</a> · Clinical study, second author, indexed as Meng Hu; experimental contribution and manuscript revisions.</li></ul>"
+        "<ul><li><strong>2026</strong> · <a href=\"https://doi.org/10.1002/jbm.b.70059\">Strontium-doped hydroxyapatite with naringin</a> · Second author; contributed particle-sizing and thermogravimetric characterization data.</li><li><strong>2024</strong> · <a href=\"https://doi.org/10.12968/hmed.2024.0794\">Clinical study of adult secondary hemophagocytic lymphohistiocytosis</a> · Second author, indexed as Meng Hu; contributed experimental work and manuscript revisions.</li><li><strong>2018</strong> · <a href=\"https://doi.org/10.1073/pnas.1802361115\">Cell-laden hydrogel mucosal film</a> · PNAS article; contributed research as part of the team.</li><li><strong>2018</strong> · <a href=\"https://doi.org/10.2147/BTT.S126725\">Microfluidics in protein formulations</a> · Review; co-first author (equal contribution).</li></ul>"
       ],
       [
         "Conference contribution and preprint",
@@ -101,7 +105,7 @@
       ],
       [
         "Research training",
-        "See the <a href=\"experience.html\">scientific career</a> page for selected placements and projects."
+        "Placements at National Taiwan University Hospital and the University of Bern, and experimental training in biomaterials, microscopy, and microfluidics. See <a href=\"experience.html\">Training</a> for the scope of each role."
       ],
       [
         "Teaching, management and service",
@@ -113,7 +117,11 @@
       ],
       [
         "Interdisciplinary training",
-        "Biomedical engineering, materials science and laboratory research."
+        "Undergraduate training in biofunctional materials and polymer chemistry, followed by an MSc research project in biomedical engineering and bioceramic formulation."
+      ],
+      [
+        "Related projects",
+        "<a href=\"profile.html#research-map\">Explore this work in the interactive research map</a>."
       ]
     ]
   },
@@ -139,11 +147,11 @@
       ],
       [
         "Laboratory expertise",
-        "Experimental biomaterial formulation and characterization, droplet microfluidics setup, cell culture for barrier models, and fluorescence image acquisition."
+        "I have hands-on experience setting up droplet microfluidics, evaluating biomaterial formulations, culturing cells for Transwell studies, acquiring fluorescence images, and processing and staining liver tissue. The <a href=\"profile.html#map-projects\">project cards</a> distinguish hands-on work from collaboration, placements and published reviews."
       ],
       [
         "Data visualization",
-        "The <a href=\"profile.html#research-map\">research and skills map</a> connects institutions to documented projects and skills."
+        "The <a href=\"profile.html#research-map\">interactive research and skills map</a> connects 15 research and training entries to institutions and methods. Use its Project or Research skill menu to explore."
       ],
       [
         "Language",
@@ -165,7 +173,11 @@
       ],
       [
         "Related review",
-        "<a href=\"https://doi.org/10.2147/BTT.S126725\">The role of microfluidics in protein formulations with pre-programmed functional characteristics</a>."
+        "I co-first-authored a <a href=\"https://doi.org/10.2147/BTT.S126725\">review of microfluidics in protein formulations</a>. This complements, but is separate from, my experimental droplet work."
+      ],
+      [
+        "Related projects",
+        "<a href=\"profile.html#research-map\">Explore this work in the interactive research map</a>."
       ]
     ]
   },
@@ -176,6 +188,14 @@
       [
         "Conference contribution and preprint",
         "<ul><li><a href=\"https://doi.org/10.6084/m9.figshare.21316407\">Holographic two-photon polymerization for multi-material additive manufacturing</a> · Conference contribution.</li><li><a href=\"https://doi.org/10.6084/m9.figshare.20521869\">High-throughput volumetric two-photon polymerization</a> · Preprint. Neither record is presented here as peer-reviewed prototype-performance evidence.</li></ul>"
+      ],
+      [
+        "Scope of contribution",
+        "I co-authored the 2022 conference contribution on multi-material two-photon polymerization. See <a href=\"publications.html\">Research</a> for the distinction between conference, preprint, and journal outputs."
+      ],
+      [
+        "Related projects",
+        "<a href=\"profile.html#research-map\">Explore this work in the interactive research map</a>."
       ]
     ]
   },
@@ -185,7 +205,15 @@
     "blocks": [
       [
         "Strontium-substituted hydroxyapatite",
-        "My MSc thesis examined strontium-substituted hydroxyapatite formulations. I contributed particle-sizing and thermal-characterization data to the follow-on <a href=\"https://doi.org/10.1002/jbm.b.70059\">journal article</a>."
+        "My MSc thesis examined strontium-substituted hydroxyapatite formulations and particle-size data. I later contributed particle-sizing and thermogravimetric characterization data as second author of the <a href=\"https://doi.org/10.1002/jbm.b.70059\">2026 hydroxyapatite–naringin study</a>."
+      ],
+      [
+        "Polymeric biomaterials",
+        "My undergraduate thesis work included in-vitro evaluation of biodegradable cationic polymeric nanoparticles. See <a href=\"experience.html\">Training</a> for the separate polymer chemistry internship."
+      ],
+      [
+        "Related projects",
+        "<a href=\"profile.html#research-map\">Explore this work in the interactive research map</a>."
       ]
     ]
   },
@@ -199,11 +227,19 @@
       ],
       [
         "Barrier models",
-        "At University Hospital Leipzig, I cultured cells and acquired fluorescence images for a Transwell barrier study."
+        "At University Hospital Leipzig, I cultured endothelial cells and podocytes and acquired fluorescence images for a Transwell barrier study. I also contributed to preliminary flow and instrument checks; this was not a validated kidney-on-chip model."
       ],
       [
         "Supervised skin-tissue research placement",
         "At Vetsuisse, University of Bern, I worked with fluorescence images for a fibroblast proliferation assay during a short supervised placement."
+      ],
+      [
+        "Epithelial stem-cell research training",
+        "I trained in a dermatology research lab at National Taiwan University Hospital that studied epithelial stem cells. See <a href=\"experience.html\">Training</a> for the placement."
+      ],
+      [
+        "Related projects",
+        "<a href=\"profile.html#research-map\">Explore this work in the interactive research map</a>."
       ]
     ]
   },
