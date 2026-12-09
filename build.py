@@ -21,6 +21,35 @@ def wave():
     curves=''.join(f'<path d="M{i*18-120} 86q96 -7 151 -53q108 -88 190 24q28 43 64 40" />' for i in range(65))
     return '<svg aria-hidden="true" class="wave" viewBox="0 0 1130 100" preserveAspectRatio="none"><g fill="none" stroke="white" stroke-width="4">'+curves+'</g></svg>'
 
+
+def research_map(active):
+    if active in ('publications', 'experience'):
+        return '<p class="inner"><a href="profile.html#research-map">Explore the interactive research and skills map</a></p>'
+    if active != 'profile':
+        return ''
+    entries = json.loads((root / 'research-map.json').read_text(encoding='utf-8'))
+    payload = json.dumps(entries, ensure_ascii=True).replace('<', r'\u003c')
+    cards = []
+    for n, item in enumerate(entries):
+        title = escape(item['project'])
+        meta = escape(item['institution'] + ' · ' + item['area'])
+        status = escape(item['status'])
+        detail = escape(item['detail'])
+        url = item.get('link', '')
+        if url and not (url.startswith(('https://doi.org/', 'https://pubmed.ncbi.nlm.nih.gov/')) or url in ('microfluidics.html', 'organ-reconstruction.html')):
+            raise ValueError('Unexpected link in research map')
+        link = f' <a href="{escape(url, quote=True)}">Related work</a>' if url else ''
+        cards.append(f'<article class="map-card" data-map-card="{n}"><p class="map-meta">{meta}</p><h3>{title}</h3><p><span class="map-tag">{status}</span></p><p>{detail}{link}</p></article>')
+    return f"""<section class="research-map inner" id="research-map" data-research-map aria-labelledby="map-title">
+<h2 id="map-title">Research and skills map</h2>
+<p>Explore how my institutions, projects, and skills connect. Select a project or filter by skill. The bands show relationships, not years, effort, or proficiency.</p>
+<div class="map-frame" data-map-ui hidden>
+<div class="map-bar"><label>Research skill <select><option value="">All skills</option></select></label><button type="button" data-map-clear>Clear selection</button><span data-map-summary role="status"></span></div>
+<div class="map-scroll" tabindex="0" aria-label="Scrollable research diagram"><svg viewBox="0 0 1070 {max(380,100+53*(len(entries)-1))}" aria-label="Institutions connect to projects and research skills" role="group"></svg></div>
+<p class="map-note">Scroll across to see all three columns. Project details are listed below.</p></div>
+<div class="map-cards" data-map-notes>{''.join(cards)}</div>
+<script type="application/json">{payload}</script><script src="research-map.js?v=1" defer></script></section>"""
+
 for k, page in data.items():
     title = escape(page['title'])
     lead = escape(page['lead'])
@@ -38,14 +67,14 @@ for k, page in data.items():
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Hu Meng’s academic and research portfolio.">
 <title>{title} | Hu Meng</title>
-<link rel="stylesheet" href="styles.css?v=2">
+<link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body><a class="skip" href="#main">Skip to content</a>
 <header class="site-header"><div class="inner header-inner">
 <a href="index.html" class="brand">(Keys tiger) Hu MENG</a>
 <nav aria-label="Portfolio">{links(k)}</nav>
 </div></header>
-<main id="main">{heading}{work}</main>
+<main id="main">{heading}{work}{research_map(k)}</main>
 <footer class="footer"><div class="inner"><strong>(Keys tiger) Hu MENG</strong><span>Researcher</span><a href="contact-8.html">Contact</a><a href="https://orcid.org/0000-0001-8370-3411">ORCID</a></div></footer>
 </body></html>
 """

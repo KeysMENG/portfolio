@@ -8,3 +8,7 @@ Published on GitHub Pages, with a locally editable Windows checkout in D:\GitHub
 - After reviewing, commit the source and generated files and push to the **main** branch. GitHub Pages then deploys from that branch. Do not add credentials or private files to this public repository.
 
 Wix served as the visual reference. The static site does not copy the Wix banner, contact-form backend, unpublished data, or chart code.
+
+## Research map
+
+Edit `research-map.json` to update the institution, project, research skill, evidence type, and public reference for each path. Run `python build.py` afterward. The color bands indicate links, not numeric weights or proficiency. The map appears under Profile and is linked from Training and Research.
