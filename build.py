@@ -68,11 +68,14 @@ def research_map(active):
     if active != 'profile':
         return ''
     entries = json.loads((root / 'research-map.json').read_text(encoding='utf-8'))
-    payload = json.dumps(entries, ensure_ascii=True).replace('<', r'\u003c')
-    cards = []
-    for n, item in enumerate(entries):
+    research = [item for item in entries if item['section'] == 'research']
+    # Keep branches together. Preserve source order within each area.
+    areas = list(dict.fromkeys(item['area'] for item in research))
+    research.sort(key=lambda item: areas.index(item['area']))
+    payload = json.dumps(research, ensure_ascii=True).replace('<', r'\u003c')
+    def map_card(item, n=None):
         title = escape(item['project'])
-        meta = escape(' · '.join(v for v in (item['institution'], item.get('period'), item['area']) if v))
+        meta = escape(' · '.join(v for v in (item.get('institution'), item.get('period'), item['area']) if v))
         status = escape(item['status'])
         detail = escape(item['detail'])
         url = item.get('link', '')
@@ -82,16 +85,29 @@ def research_map(active):
         evidence = escape(item['evidence'])
         source = escape(item['source'])
         methods = ''.join(f'<li>{escape(m)}</li>' for m in item['methods'])
-        cards.append(f'<article class="map-card" data-map-card="{n}"><p class="map-meta">{meta}</p><h3>{title}</h3><p><span class="map-tag">{status}</span> <span class="map-tag">{evidence}</span></p><p>{detail}{link}</p><ul class="map-methods" aria-label="Associated methods">{methods}</ul><p class="map-source"><strong>Evidence:</strong> {source}</p></article>')
+        attr = f' data-map-card="{n}"' if n is not None else ""
+        return f'<article class="map-card"{attr}><p class="map-meta">{meta}</p><h3>{title}</h3><p><span class="map-tag">{status}</span> <span class="map-tag">{evidence}</span></p><p>{detail}{link}</p><ul class="map-methods" aria-label="Associated methods">{methods}</ul><p class="map-source"><strong>Evidence:</strong> {source}</p></article>'
+    cards = ''.join(map_card(item, n) for n, item in enumerate(research))
+    groups = [
+        ('training', 'Training and courses'),
+        ('authorization', 'Historical animal research authorization'),
+        ('cv', 'Additional techniques listed on my CV'),
+    ]
+    additional = ''
+    for section, heading in groups:
+        section_cards = ''.join(map_card(item) for item in entries if item['section'] == section)
+        additional += f'<details class="map-extra"><summary>{heading}</summary><div class="map-cards">{section_cards}</div></details>'
     return f"""<section class="research-map inner" id="research-map" data-research-map aria-labelledby="map-title">
 <h2 id="map-title">Research and skills map</h2>
-<p>Explore my research and training from undergraduate work through my 2026 publication. Each project card shows what I personally contributed, what I did with a team, or what I studied. The bands show relationships, not duration or proficiency.</p><p><a href="#map-projects">Jump to project details</a></p>
+<p>Trace each research contribution from its institution or collaboration to the project or publication and its primary research area. Cards explain my role and the supporting evidence. Lines show connections, not proficiency or duration.</p><p><a href="#map-projects">Project and publication details</a> · <a href="#map-background">Training, authorization and CV skills</a></p>
 <div class="map-frame" data-map-ui hidden>
-<div class="map-bar"><label>Research skill <select data-map-filter><option value="">All skills</option></select></label><label>Project <select data-map-project><option value="">All projects</option></select></label><label>Evidence <select data-map-evidence><option value="">All evidence types</option></select></label><button type="button" data-map-clear>Clear selection</button><span data-map-summary role="status"></span></div>
-<div class="map-scroll" tabindex="0" aria-label="Scrollable research diagram"><div class="map-plot" role="group" aria-label="Institutions and collaborations connect to projects and research areas"><svg aria-hidden="true" preserveAspectRatio="none"></svg><div class="map-labels" translate="no"></div></div></div>
-<p class="map-note">Scroll across to see all three columns. Use the filters or select a box to see its methods and evidence below.</p></div>
-<div class="map-cards" id="map-projects" data-map-notes>{''.join(cards)}</div>
-<script type="application/json">{payload}</script><script src="research-map.js?v=4" defer></script></section>"""
+<div class="map-bar"><label>Research area <select data-map-filter><option value="">All areas</option></select></label><label>Contribution <select data-map-project><option value="">All contributions</option></select></label><label>Evidence <select data-map-evidence><option value="">All evidence types</option></select></label><button type="button" data-map-clear>Clear selection</button><span data-map-summary role="status"></span></div>
+<div class="map-scroll" tabindex="0" aria-label="Scrollable research diagram"><div class="map-plot" role="group" aria-label="Institutions and collaborations connect to projects or publications and primary research areas"><svg aria-hidden="true" preserveAspectRatio="none"></svg><div class="map-labels" translate="no"></div></div></div>
+<p class="map-note">Scroll across to see all three columns. Use the filters or select a project or publication to highlight its connections and show its evidence below.</p></div>
+<h3 id="map-projects" class="map-section-title">Project and publication details</h3>
+<div class="map-cards" id="map-card-results" data-map-notes>{cards}</div>
+<section class="map-background" id="map-background" aria-labelledby="map-background-title"><h3 id="map-background-title" class="map-section-title">Training, authorization and CV skills</h3><p>These entries provide context. They are separate from the map so they are not mistaken for project work or independently verified procedures.</p>{additional}</section>
+<script type="application/json">{payload}</script><script src="research-map.js?v=5" defer></script></section>"""
 
 for k, page in data.items():
     title = escape(page['title'])
@@ -106,7 +122,7 @@ for k, page in data.items():
         work=f'<section class="inner page-blocks {"with-portrait" if portrait else ""}">{portrait}<div>{blocks}</div></section>'
     contact_markup=contact_form(k)
     contact_style='<link rel="stylesheet" href="contact-form.css?v=1">' if contact_markup else ''
-    map_style='<link rel="stylesheet" href="research-map.css?v=2">\n' if k=='profile' else ''
+    map_style='<link rel="stylesheet" href="research-map.css?v=3">\n' if k=='profile' else ''
     doc=f"""<!doctype html>
 <html lang="en">
 <head><meta charset="utf-8">

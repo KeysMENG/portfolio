@@ -20,7 +20,7 @@
   const groups = key => [...new Set(records.map(r => r[key]))];
   const areas = groups('area');
   const inst = groups('institution');
-  const evidence = ['Project work','Supervised or team work','Publication','Training','Historical authorization','CV-listed methods'];
+  const evidence = ['Project work','Supervised or team work','Publication'].filter(type => groups('evidence').includes(type));
   const y = n => offset + n * step;
   const make = (tag, attrs, txt) => {
     const el = document.createElementNS(ns,tag);
@@ -29,7 +29,7 @@
     return el;
   };
   const pct = n => 100*n/plotWidth+'%';
-  ['Institution / collaboration','Project','Research area'].forEach((title,i)=>{
+  ['Institution / collaboration','Project / publication','Primary research area'].forEach((title,i)=>{
     const h=document.createElement('div');
     h.className='map-column-title';
     h.style.left=pct(col[i]);
@@ -62,7 +62,7 @@
       box.type='button';
       box.dataset.project=opt.project;
       box.setAttribute('aria-pressed','false');
-      box.setAttribute('aria-controls','map-projects');
+      box.setAttribute('aria-controls','map-card-results');
     }
     const text=document.createElement('span');
     text.className='map-label-text';
@@ -89,7 +89,7 @@
     cards.forEach((n,i)=>n.hidden=!visible[i]);
     projectSelect.value=picked===null?'':String(picked);
     const count=visible.filter(Boolean).length;
-    label.textContent=picked===null? count+' of '+records.length+' projects shown.':records[picked].project+' selected.';
+    label.textContent=picked===null? count+' of '+records.length+' contributions shown.':records[picked].project+' selected.';
     root.querySelector('[data-map-clear]').disabled=!filter.value&&!evidenceFilter.value&&picked===null;
   }
   function alignFilters(i){

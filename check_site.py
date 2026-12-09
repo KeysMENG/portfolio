@@ -36,8 +36,18 @@ for f in [*pages,*aliases]:
 profile=(root/'profile.html').read_text(encoding='utf-8')
 projects=json.loads((root/'research-map.json').read_text(encoding='utf-8'))
 assert len({entry['project'] for entry in projects})==len(projects)
-assert all(entry.get('period') and entry.get('status') and entry.get('detail') for entry in projects)
-assert profile.count('data-map-card=')==len(projects)
+research=[e for e in projects if e['section']=='research']
+assert all(e.get('status') and e.get('detail') for e in projects)
+assert all(e.get('period') and e.get('institution') for e in research)
+assert all(e['evidence'] in ('Project work','Supervised or team work','Publication') for e in research)
+assert {e['section'] for e in projects}=={'research','training','authorization','cv'}
+assert profile.count('data-map-card=')==len(research)
+payload=profile.split('<script type="application/json">',1)[1].split('</script>',1)[0]
+graph=json.loads(payload)
+assert len(graph)==len(research) and {e['project'] for e in graph}=={e['project'] for e in research}
+assert 'Research methods across projects' not in profile
+assert 'Laboratory animal techniques' not in payload and 'Laboratory animal techniques' in profile
+assert 'map-background' in profile
 assert 'data-research-map' in profile and 'data-map-project' in profile
 assert '2026 publication' in profile and 'data-map-evidence' in profile
 assert all(e.get('source') and e.get('evidence') and e.get('methods') for e in projects)

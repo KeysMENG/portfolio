@@ -11,3 +11,5 @@
 @media(forced-colors:active){.map-labels .map-node{color:CanvasText;background:Canvas;border-color:CanvasText}.map-column-title{color:CanvasText}.map-labels button.map-node:focus-visible,.map-labels button.map-node[aria-pressed=true]{outline-color:Highlight}}
 
 .map-methods{list-style:none;padding:0;margin:.45rem 0;display:flex;flex-wrap:wrap;gap:.3rem}.map-methods li{border-radius:4px;background:#eef1f8;color:#182153;padding:.15rem .45rem;font-size:.86rem}.map-source{font-size:.86rem;color:#495374}
+
+.map-section-title{margin:1.5rem 0 .35rem}.map-background{margin:1.5rem 0 0;border-top:1px solid var(--rule)}.map-extra{margin:.55rem 0;border:1px solid var(--rule);border-radius:6px;padding:.6rem .8rem}.map-extra summary{cursor:pointer;font-weight:650}.map-extra .map-cards{margin-top:.6rem}
