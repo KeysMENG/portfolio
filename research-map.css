@@ -9,3 +9,5 @@
 .map-labels button.map-node{cursor:pointer}
 .map-labels button.map-node:hover,.map-labels button.map-node:focus-visible,.map-labels button.map-node[aria-pressed=true]{outline:2px solid #ffe3a2;outline-offset:1px}
 @media(forced-colors:active){.map-labels .map-node{color:CanvasText;background:Canvas;border-color:CanvasText}.map-column-title{color:CanvasText}.map-labels button.map-node:focus-visible,.map-labels button.map-node[aria-pressed=true]{outline-color:Highlight}}
+
+.map-methods{list-style:none;padding:0;margin:.45rem 0;display:flex;flex-wrap:wrap;gap:.3rem}.map-methods li{border-radius:4px;background:#eef1f8;color:#182153;padding:.15rem .45rem;font-size:.86rem}.map-source{font-size:.86rem;color:#495374}

@@ -5,7 +5,28 @@
     "area": "Biomaterials",
     "status": "Peer-reviewed coauthorship",
     "detail": "Second author on the study that grew from my MSc work. I contributed particle-sizing and thermogravimetric characterization data.",
-    "period": "2026 publication"
+    "period": "2026 publication",
+    "evidence": "Publication",
+    "methods": [
+      "Particle-size data",
+      "Thermogravimetric characterization data"
+    ],
+    "source": "Journal article and documented author contribution"
+  },
+  {
+    "institution": "Professional training programme",
+    "project": "AI and organoid course",
+    "area": "Cell-based models",
+    "status": "Course completion",
+    "detail": "Completed a short course on AI and organoids in nonclinical drug research. This records training, not independent organoid or AI development.",
+    "period": "2026",
+    "evidence": "Training",
+    "methods": [
+      "Organoids in nonclinical drug research",
+      "AI applications in research"
+    ],
+    "source": "Course completion certificate",
+    "link": "qualifications.html"
   },
   {
     "institution": "Peking University",
@@ -14,7 +35,13 @@
     "status": "Peer-reviewed coauthorship",
     "detail": "I contributed experimental work and manuscript revisions to a clinical study of secondary hemophagocytic lymphohistiocytosis. I did not develop its statistical model.",
     "period": "2024 publication",
-    "link": "https://doi.org/10.12968/hmed.2024.0794"
+    "link": "https://doi.org/10.12968/hmed.2024.0794",
+    "evidence": "Publication",
+    "methods": [
+      "Experimental contribution",
+      "Manuscript revisions"
+    ],
+    "source": "Journal author-contribution statement"
   },
   {
     "institution": "University of Bern",
@@ -22,7 +49,13 @@
     "area": "Histology & microscopy",
     "status": "Research placement",
     "detail": "During a short supervised placement, I worked with fluorescence images from a dermal fibroblast proliferation assay for skin-tissue research.",
-    "period": "May 2023"
+    "period": "May 2023",
+    "evidence": "Supervised or team work",
+    "methods": [
+      "Fluorescence image review",
+      "Fibroblast proliferation assay"
+    ],
+    "source": "Placement slides and project records"
   },
   {
     "institution": "Dresden University of Technology",
@@ -31,7 +64,13 @@
     "status": "Team contribution",
     "detail": "I helped specify and coordinate the RayDrop equipment setup and contributed to testing the stability of single-emulsion droplets.",
     "link": "microfluidics.html",
-    "period": "2022"
+    "period": "2022",
+    "evidence": "Supervised or team work",
+    "methods": [
+      "RayDrop configuration",
+      "Single-emulsion stability testing"
+    ],
+    "source": "Project and equipment records"
   },
   {
     "institution": "Dresden University of Technology",
@@ -40,7 +79,13 @@
     "status": "Conference contribution",
     "detail": "I co-authored a conference contribution on multi-material two-photon polymerization. It describes conference research, not a validated prototype.",
     "link": "additive-manufacturing.html",
-    "period": "2022"
+    "period": "2022",
+    "evidence": "Publication",
+    "methods": [
+      "Holographic two-photon polymerization",
+      "Multi-material additive manufacturing"
+    ],
+    "source": "Conference contribution and associated preprint"
   },
   {
     "institution": "University Hospital Leipzig",
@@ -49,7 +94,15 @@
     "status": "Hands-on",
     "detail": "Cultured mouse glomerular endothelial cells and podocytes and acquired fluorescence images.",
     "link": "organ-reconstruction.html",
-    "period": "2020–2021"
+    "period": "2020–2021",
+    "evidence": "Project work",
+    "methods": [
+      "Glomerular endothelial cell culture",
+      "Podocyte culture",
+      "Fluorescence image acquisition",
+      "Transwell barrier study"
+    ],
+    "source": "Project summary and collaborator confirmation"
   },
   {
     "institution": "University Hospital Leipzig",
@@ -58,7 +111,13 @@
     "status": "Pilot work",
     "detail": "I checked an EVOM2 reference electrode and contributed to a podocyte-flow pilot. This was platform testing, not validation of a complete kidney-on-chip.",
     "period": "2020–2021",
-    "link": "organ-reconstruction.html"
+    "link": "organ-reconstruction.html",
+    "evidence": "Project work",
+    "methods": [
+      "Instrument reference-electrode check",
+      "Podocyte flow pilot"
+    ],
+    "source": "Project and instrument records"
   },
   {
     "institution": "The Chinese University of Hong Kong",
@@ -67,7 +126,30 @@
     "status": "Hands-on",
     "detail": "I helped set up a double-emulsion microfluidic platform for cell encapsulation with the tissue-engineering team. My contribution was device setup and testing.",
     "link": "microfluidics.html",
-    "period": "2018–2020"
+    "period": "2018–2020",
+    "evidence": "Project work",
+    "methods": [
+      "Double-emulsion device setup",
+      "Cell encapsulation platform testing"
+    ],
+    "source": "Project summary and contemporaneous correspondence"
+  },
+  {
+    "institution": "The Chinese University of Hong Kong",
+    "project": "Licensed rodent liver research",
+    "area": "Preclinical and animal research",
+    "status": "Historical project authorization",
+    "detail": "I held project-specific Hong Kong Department of Health licences for rodent liver research at The Chinese University of Hong Kong. The authorized scopes included partial hepatectomy, hepatocyte isolation, and liver microtissue studies. These historical licences expired in 2020.",
+    "period": "2018–2020",
+    "evidence": "Historical authorization",
+    "methods": [
+      "Rodent liver research",
+      "Partial hepatectomy",
+      "Primary hepatocyte isolation",
+      "Liver microtissue studies"
+    ],
+    "source": "Expired Hong Kong Department of Health project licences",
+    "link": "qualifications.html"
   },
   {
     "institution": "Multi-institution research collaboration",
@@ -76,7 +158,13 @@
     "status": "Team contribution",
     "detail": "I contributed to the published team study of a cell-laden hydrogel mucosal film.",
     "link": "https://doi.org/10.1073/pnas.1802361115",
-    "period": "2018 publication"
+    "period": "2018 publication",
+    "evidence": "Publication",
+    "methods": [
+      "Cell-laden hydrogel film",
+      "Team experimental contribution"
+    ],
+    "source": "Article and contributor statement"
   },
   {
     "institution": "Multi-institution research collaboration",
@@ -85,7 +173,12 @@
     "status": "Peer-reviewed review",
     "detail": "I co-first-authored a review of microfluidic approaches to protein formulations. It was a literature review, not an experimental manufacturing study.",
     "period": "2018 publication",
-    "link": "https://doi.org/10.2147/BTT.S126725"
+    "link": "https://doi.org/10.2147/BTT.S126725",
+    "evidence": "Publication",
+    "methods": [
+      "Microfluidic formulation literature review"
+    ],
+    "source": "Article and equal-contribution statement"
   },
   {
     "institution": "Peking University",
@@ -93,7 +186,15 @@
     "area": "Histology & microscopy",
     "status": "Hands-on",
     "detail": "I prepared, sectioned and stained liver biopsy material and supported experimental pathology training and core-lab operations.",
-    "period": "2016–2017"
+    "period": "2016–2017",
+    "evidence": "Project work",
+    "methods": [
+      "Liver biopsy processing",
+      "Paraffin embedding and sectioning",
+      "Histological staining",
+      "Core-lab operations and teaching"
+    ],
+    "source": "Project summary and CV"
   },
   {
     "institution": "National Taiwan University",
@@ -101,7 +202,13 @@
     "area": "Biomaterials",
     "status": "MSc research",
     "detail": "My biomedical engineering thesis examined strontium-substituted hydroxyapatite formulations and particle-size data. The later journal article is listed separately.",
-    "period": "2014–2016"
+    "period": "2014–2016",
+    "evidence": "Project work",
+    "methods": [
+      "Biomaterial formulation",
+      "Particle-size data analysis"
+    ],
+    "source": "Master’s project summary and data contribution"
   },
   {
     "institution": "National Taiwan University",
@@ -109,7 +216,13 @@
     "area": "Preclinical and animal research",
     "status": "Model training",
     "detail": "During my master’s training I learned the ovariectomy (OVX) model of osteoporosis in rodents, separately from my biomaterials formulation and characterization work.",
-    "period": "2014–2016"
+    "period": "2014–2016",
+    "evidence": "Training",
+    "methods": [
+      "Rodent osteoporosis model",
+      "Ovariectomy model training"
+    ],
+    "source": "Master’s project summary"
   },
   {
     "institution": "National Taiwan University Hospital",
@@ -117,7 +230,13 @@
     "area": "Preclinical and animal research",
     "status": "Research placement",
     "detail": "During my dermatology research placement, the team studied epithelial stem cells in a mouse model using confocal imaging and histology. I was part of the research placement; the project methods are not all claimed as procedures I performed.",
-    "period": "2014–2015"
+    "period": "2014–2015",
+    "evidence": "Supervised or team work",
+    "methods": [
+      "Mouse epithelial stem-cell study",
+      "Confocal imaging and histology in the project"
+    ],
+    "source": "Placement and project summary"
   },
   {
     "institution": "Beijing University of Chemical Technology and National Center for Nanoscience and Technology",
@@ -125,7 +244,13 @@
     "area": "Biomaterials",
     "status": "Undergraduate thesis",
     "detail": "My undergraduate thesis work included in-vitro evaluation of biodegradable cationic polymeric nanoparticles.",
-    "period": "2013–2014"
+    "period": "2013–2014",
+    "evidence": "Project work",
+    "methods": [
+      "In-vitro polymer evaluation",
+      "Cationic polymeric nanoparticles"
+    ],
+    "source": "CV and undergraduate project summary"
   },
   {
     "institution": "Beijing University of Chemical Technology",
@@ -133,14 +258,44 @@
     "area": "Polymer chemistry",
     "status": "Undergraduate training",
     "detail": "I trained in polymer chemistry in a group developing fluorescent initiators for controlled radical polymerization.",
-    "period": "Undergraduate internship"
+    "period": "Undergraduate internship",
+    "evidence": "Training",
+    "methods": [
+      "Fluorescent polymer initiators",
+      "Controlled radical polymerization",
+      "Organic purification and chromatography training"
+    ],
+    "source": "Undergraduate project summary"
+  },
+  {
+    "institution": "JPK Instruments",
+    "project": "Optical tweezers training",
+    "area": "Laboratory instrumentation",
+    "status": "Instrument user training",
+    "detail": "Completed JPK NanoTracker force-sensing optical tweezers operation training. This records instrument training, not an independent project.",
+    "period": "2014 training",
+    "evidence": "Training",
+    "methods": [
+      "Force-sensing optical tweezers",
+      "JPK NanoTracker operation"
+    ],
+    "source": "Instrument training certificate",
+    "link": "qualifications.html"
   },
   {
     "institution": "Research methods across projects",
     "project": "Laboratory animal techniques",
     "area": "Preclinical and animal research",
     "status": "CV-listed methods",
-    "detail": "My CV lists animal handling, blood sampling, vascular cannulation, injections, partial hepatectomy and hepatocyte transplantation. This records the techniques listed in the CV, without claiming independent surgical practice or current certification.",
-    "period": "Research training and experience"
+    "detail": "My CV lists mouse handling, blood sampling, vascular cannulation, injections, partial hepatectomy and hepatocyte transplantation. See the separate licensed liver-research entry for documented project authorization.",
+    "period": "Research training and experience",
+    "evidence": "CV-listed methods",
+    "methods": [
+      "Blood sampling and animal handling",
+      "Vascular cannulation and injections",
+      "Partial hepatectomy",
+      "Hepatocyte transplantation"
+    ],
+    "source": "CV skills list; individual procedure records not verified"
   }
 ]

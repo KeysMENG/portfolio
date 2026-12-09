@@ -39,7 +39,9 @@ assert len({entry['project'] for entry in projects})==len(projects)
 assert all(entry.get('period') and entry.get('status') and entry.get('detail') for entry in projects)
 assert profile.count('data-map-card=')==len(projects)
 assert 'data-research-map' in profile and 'data-map-project' in profile
-assert '2026 publication' in profile
+assert '2026 publication' in profile and 'data-map-evidence' in profile
+assert all(e.get('source') and e.get('evidence') and e.get('methods') for e in projects)
+assert profile.count('class="map-methods"')==len(projects)
 assert len([p for p in data if p.startswith('reading-')])==4
 assert (root/'blog-1.html').read_text(encoding='utf-8').count('<details class="reading-topic">')==4
 assert 'Paper digests and research themes' in (root/'blog-1.html').read_text(encoding='utf-8')

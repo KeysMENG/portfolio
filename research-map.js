@@ -8,6 +8,7 @@
   const drawing = plot.querySelector('svg');
   const labels = plot.querySelector('.map-labels');
   const filter = root.querySelector('[data-map-filter]');
+  const evidenceFilter = root.querySelector('[data-map-evidence]');
   const projectSelect = root.querySelector('[data-map-project]');
   const notes = root.querySelector('[data-map-notes]');
   const label = root.querySelector('[data-map-summary]');
@@ -19,6 +20,7 @@
   const groups = key => [...new Set(records.map(r => r[key]))];
   const areas = groups('area');
   const inst = groups('institution');
+  const evidence = ['Project work','Supervised or team work','Publication','Training','Historical authorization','CV-listed methods'];
   const y = n => offset + n * step;
   const make = (tag, attrs, txt) => {
     const el = document.createElementNS(ns,tag);
@@ -76,32 +78,39 @@
   records.forEach((r,i)=>{
     const option=document.createElement('option');option.value=String(i);option.textContent=r.project;projectSelect.append(option);
   });
+  evidence.forEach(a=>{const option=document.createElement('option');option.value=a;option.textContent=a;evidenceFilter.append(option);});
   const edges=[...drawing.querySelectorAll('[data-edge]')];
   const cards=[...root.querySelectorAll('[data-map-card]')];
   let picked=null;
   function render() {
-    const visible=records.map((r,i)=>(!filter.value||r.area===filter.value)&&(picked===null||picked===i));
+    const visible=records.map((r,i)=>(!filter.value||r.area===filter.value)&&(!evidenceFilter.value||r.evidence===evidenceFilter.value)&&(picked===null||picked===i));
     edges.forEach(p=>p.classList.toggle('muted',!visible[Number(p.dataset.edge)]));
     projectNodes.forEach((n,i)=>{n.classList.toggle('muted',!visible[i]);n.setAttribute('aria-pressed',String(picked===i));});
     cards.forEach((n,i)=>n.hidden=!visible[i]);
     projectSelect.value=picked===null?'':String(picked);
     const count=visible.filter(Boolean).length;
     label.textContent=picked===null? count+' of '+records.length+' projects shown.':records[picked].project+' selected.';
-    root.querySelector('[data-map-clear]').disabled=!filter.value&&picked===null;
+    root.querySelector('[data-map-clear]').disabled=!filter.value&&!evidenceFilter.value&&picked===null;
+  }
+  function alignFilters(i){
+    if(i===null)return;
+    if(filter.value&&filter.value!==records[i].area)filter.value='';
+    if(evidenceFilter.value&&evidenceFilter.value!==records[i].evidence)evidenceFilter.value='';
   }
   projectNodes.forEach((n,i)=>{
-    const select=()=>{if(filter.value&&filter.value!==records[i].area)filter.value='';picked=picked===i?null:i;render();};
+    const select=()=>{alignFilters(i);picked=picked===i?null:i;render();};
     n.addEventListener('click',select);
     n.addEventListener('pointerenter',()=>edges.forEach(p=>p.classList.toggle('hover',Number(p.dataset.edge)===i)));
     n.addEventListener('pointerleave',()=>edges.forEach(p=>p.classList.remove('hover')));
   });
   projectSelect.addEventListener('change',()=>{
     picked=projectSelect.value===''?null:Number(projectSelect.value);
-    if(picked!==null&&filter.value&&filter.value!==records[picked].area)filter.value='';
+    alignFilters(picked);
     render();
   });
   filter.addEventListener('change',()=>{picked=null;render();});
-  root.querySelector('[data-map-clear]').addEventListener('click',()=>{filter.value='';picked=null;render();});
+  evidenceFilter.addEventListener('change',()=>{picked=null;render();});
+  root.querySelector('[data-map-clear]').addEventListener('click',()=>{filter.value='';evidenceFilter.value='';picked=null;render();});
   notes.hidden=false;
   root.querySelector('[data-map-ui]').hidden=false;
   render();
