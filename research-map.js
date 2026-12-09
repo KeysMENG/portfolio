@@ -9,7 +9,7 @@
   const focus = $('[data-map-focus]'), clear = $('[data-map-clear]'), summary = $('[data-map-summary]');
   const project = $('[data-map-project]'), area = $('[data-map-filter]'), evidence = $('[data-map-evidence]');
   const cols = [
-    ['Institution / collaboration', 'institution'], ['Department / unit', 'unit'],
+    ['Institution', 'institution'], ['Department / unit', 'unit'],
     ['Project / publication', 'project'], ['Method families', 'families'],
     ['Research area', 'area']
   ];

@@ -36,7 +36,7 @@ Wix's public category sitemap also lists Medicine, Regenerative Medicine, Nanote
 
 ## Research flow and evidence
 
-The original Sankey source connects time, university, department, status and position, research activity, skills, and keywords. The GitHub map preserves that progression with five visible lanes: institution/collaboration, department/unit, project/publication, method families, and research area. Dates and roles remain in the project details. The project cards supply specific methods and evidence rather than importing the old numerical weights or broad CV skill links. Training, historical authorization and CV-only techniques stay separate from the research diagram. The compact Project paths view shows the same data without horizontal scrolling.
+The original Sankey source connects time, university, department, status and position, research activity, skills, and keywords. The GitHub map preserves that progression with five visible lanes: institution, department/unit, project/publication, method families, and research area. Dates and roles remain in the project details. For publications, use the verified author affiliation for the institution and unit. Keep topics in the project column and do not imply affiliation with any coauthor institution. The project cards supply specific methods and evidence rather than importing the old numerical weights or broad CV skill links. Training, historical authorization and CV-only techniques stay separate from the research diagram. The compact Project paths view shows the same data without horizontal scrolling.
 
 ## Working locally
 

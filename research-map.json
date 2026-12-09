@@ -206,7 +206,7 @@
     "section": "authorization"
   },
   {
-    "institution": "Artificial mucosa collaboration",
+    "institution": "The Chinese University of Hong Kong",
     "project": "Engineered mucosal film",
     "area": "Cell-based models",
     "status": "Team contribution",
@@ -218,16 +218,16 @@
       "Cell-laden hydrogel film",
       "Team experimental contribution"
     ],
-    "source": "Article and contributor statement",
+    "source": "Article and contributor statement; author affiliation also lists the School of Biomedical Sciences",
     "section": "research",
-    "unit": "Published research team",
+    "unit": "Institute for Tissue Engineering and Regenerative Medicine",
     "role": "Experimental team contributor",
     "families": [
       "Hydrogel-based tissue models"
     ]
   },
   {
-    "institution": "Microfluidic formulation review collaboration",
+    "institution": "The Chinese University of Hong Kong",
     "project": "Review of microfluidic protein formulation",
     "area": "Microfluidics",
     "status": "Literature review",
@@ -238,9 +238,9 @@
     "methods": [
       "Microfluidic formulation literature review"
     ],
-    "source": "Article and equal-contribution statement",
+    "source": "Article and equal-contribution statement; author affiliation also lists the School of Biomedical Sciences",
     "section": "research",
-    "unit": "Published review team",
+    "unit": "Institute for Tissue Engineering and Regenerative Medicine",
     "role": "Co-first author of review",
     "families": [
       "Literature synthesis"

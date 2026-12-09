@@ -48,6 +48,11 @@ assert len(graph)==len(research) and {e['project'] for e in graph}=={e['project'
 assert 'Research methods across projects' not in profile
 assert 'Laboratory animal techniques' not in payload and 'Laboratory animal techniques' in profile
 assert 'map-background' in profile
+for title in ('Engineered mucosal film','Review of microfluidic protein formulation'):
+    entry=next(e for e in graph if e['project']==title)
+    assert entry['institution']=='The Chinese University of Hong Kong'
+    assert entry['unit']=='Institute for Tissue Engineering and Regenerative Medicine'
+assert not any(label in profile for label in ('Artificial mucosa collaboration','Microfluidic formulation review collaboration'))
 assert 'data-map-diagram' in profile and 'data-map-paths' in profile
 assert 'five-layer research diagram' in profile and 'seven-layer research diagram' not in profile
 assert '<strong>Role:</strong>' in profile
