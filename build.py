@@ -17,6 +17,21 @@ def links(active):
     first=''.join(link(k,active) for k in main_nav)
     return first + '<details><summary>More</summary><div>' + ''.join(link(k,active) for k in extra) + '</div></details>'
 
+def reading_index(active):
+    if active not in ('blog-1','blog'):
+        return ''
+    panels=[]
+    for k, page in data.items():
+        if not k.startswith('reading-'):
+            continue
+        panels.append(f'<details class="reading-topic"><summary>{escape(page["title"])}</summary>'
+                      f'<p>{escape(page["lead"])}. <a href="{k}.html">Open reading page</a>.</p></details>')
+    return ('<section id="reading-categories" class="inner reading-categories" aria-labelledby="reading-title">'
+            '<h2 id="reading-title">Reading categories</h2>'
+            '<p>Explore verified public research links by topic. These pages are reading guides, not copies of the Wix blog archive.</p>'
+            + ''.join(panels) + '</section>')
+
+
 def wave():
     curves=''.join(f'<path d="M{i*18-120} 86q96 -7 151 -53q108 -88 190 24q28 43 64 40" />' for i in range(65))
     return '<svg aria-hidden="true" class="wave" viewBox="0 0 1130 100" preserveAspectRatio="none"><g fill="none" stroke="white" stroke-width="4">'+curves+'</g></svg>'
@@ -67,14 +82,14 @@ for k, page in data.items():
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Hu Meng’s academic and research portfolio.">
 <title>{title} | Hu Meng</title>
-<link rel="stylesheet" href="styles.css?v=4">
+<link rel="stylesheet" href="styles.css?v=5">
 </head>
 <body><a class="skip" href="#main">Skip to content</a>
 <header class="site-header"><div class="inner header-inner">
 <a href="index.html" class="brand">(Keys tiger) Hu MENG</a>
 <nav aria-label="Portfolio">{links(k)}</nav>
 </div></header>
-<main id="main">{heading}{work}{research_map(k)}</main>
+<main id="main">{heading}{work}{reading_index(k)}{research_map(k)}</main>
 <footer class="footer"><div class="inner"><strong>(Keys tiger) Hu MENG</strong><span>Researcher</span><a href="contact-8.html">Contact</a><a href="https://keystigerhumeng.wixsite.com/snug">Original Wix site ↗</a><a href="https://orcid.org/0000-0001-8370-3411">ORCID</a></div></footer>
 </body></html>
 """
@@ -82,10 +97,12 @@ for k, page in data.items():
 print(f'Built {len(data)} static pages.')
 
 # Directory aliases preserve the Wix-style extensionless paths and a plain link fallback.
-for slug, target in {'startsite': 'index', **{k: k for k in data if k != 'index'}}.items():
-    target_file = '../' + target + '.html'
+aliases = {'startsite': 'index', **{k: k for k in data if k != 'index' and not k.startswith('reading-')}}
+aliases.update({'blog/categories/'+k.removeprefix('reading-'): k for k in data if k.startswith('reading-')})
+for slug, target in aliases.items():
+    target_file = '../' * len(slug.split('/')) + target + '.html'
     alias = root / slug
-    alias.mkdir(exist_ok=True)
+    alias.mkdir(parents=True, exist_ok=True)
     alias_html = f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -96,4 +113,4 @@ for slug, target in {'startsite': 'index', **{k: k for k in data if k != 'index'
 """
     (alias / 'index.html').write_text(alias_html, encoding='utf-8', newline='\n')
 
-print('Built 13 matching route aliases.')
+print(f'Built {len(aliases)} matching route aliases.')

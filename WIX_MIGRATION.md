@@ -14,14 +14,18 @@ Static site: https://keysmeng.github.io/portfolio/
 | /qualifications | qualifications.html | Credentials, teaching/service, training, and link to Wix's archived honours |
 | /expertise | expertise.html | Research areas, verified laboratory experience, visualization and language section |
 | /blog-1 | blog-1.html | News index and original paper-digest theme categories |
-| /blog | blog.html | GitHub collection index; Wix returned 403 for its blog route during audit |
+| /blog | blog.html | GitHub collection index; Wix's main blog returned a generic page in the public route recheck |
 | /microfluidics | microfluidics.html | Droplet projects and review |
 | /additive-manufacturing | additive-manufacturing.html | Poster and topic page |
 | /nanotechnology | nanotechnology.html | Biomaterial formulation and particle characterization |
 | /organ-reconstruction | organ-reconstruction.html | Tissue engineering and barrier work |
 | /contact-8 | contact-8.html | Public research profiles and original Wix link, no form backend |
 
-The 13 Wix-style extensionless paths have generated directory redirects plus a visible fallback link. The original public Wix site is linked from the welcome panel and each page footer; the private editor is not linked.
+The 17 Wix-style extensionless paths have generated directory redirects plus a visible fallback link. The original public Wix site is linked from the welcome panel and each page footer; the private editor is not linked.
+
+## Published category routes
+
+Wix's public category sitemap also lists Medicine, Regenerative Medicine, Nanotechnology, and Additive Manufacturing & 3D Printing. Their legacy routes now lead to separate GitHub reading pages. News and Collections use keyboard-operable topic disclosures to reach those pages. The reading pages link to verified publications or project summaries; they do not recreate unseen Wix posts.
 
 ## Source code notes
 

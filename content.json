@@ -244,5 +244,61 @@
         "<a href=\"https://orcid.org/0000-0001-8370-3411\">ORCID</a> · <a href=\"https://scholar.google.com/citations?user=ObaZgjgAAAAJ\">Google Scholar</a> · <a href=\"https://github.com/KeysMENG\">GitHub</a>"
       ]
     ]
+  },
+  "reading-medicine": {
+    "title": "Medicine",
+    "lead": "Clinical and translational research",
+    "blocks": [
+      [
+        "Clinical research",
+        "Read the <a href=\"https://doi.org/10.12968/hmed.2024.0794\">published clinical study</a> or browse the <a href=\"publications.html\">full list of selected research outputs</a>."
+      ],
+      [
+        "More topics",
+        "Return to the <a href=\"blog-1.html#reading-categories\">News reading index</a>."
+      ]
+    ]
+  },
+  "reading-regenerative-medicine": {
+    "title": "Regenerative Medicine",
+    "lead": "Engineered tissues and cell-based models",
+    "blocks": [
+      [
+        "Tissue engineering and barrier models",
+        "Browse <a href=\"organ-reconstruction.html\">project summaries</a> and read the <a href=\"https://doi.org/10.1073/pnas.1802361115\">published mucosal-film study</a>."
+      ],
+      [
+        "More topics",
+        "Return to the <a href=\"blog-1.html#reading-categories\">News reading index</a>."
+      ]
+    ]
+  },
+  "reading-nanotechnology": {
+    "title": "Nanotechnology",
+    "lead": "Biomaterials and particle characterization",
+    "blocks": [
+      [
+        "Hydroxyapatite formulations",
+        "Browse the <a href=\"nanotechnology.html\">research summary</a> and read the <a href=\"https://doi.org/10.1002/jbm.b.70059\">published biomaterials study</a>."
+      ],
+      [
+        "More topics",
+        "Return to the <a href=\"blog-1.html#reading-categories\">News reading index</a>."
+      ]
+    ]
+  },
+  "reading-additive-manufacturing-3d-printin": {
+    "title": "Additive Manufacturing & 3D Printing",
+    "lead": "Multi-material two-photon polymerization",
+    "blocks": [
+      [
+        "Conference and preprint records",
+        "Browse the <a href=\"additive-manufacturing.html\">research summary and original Figshare records</a>."
+      ],
+      [
+        "More topics",
+        "Return to the <a href=\"blog-1.html#reading-categories\">News reading index</a>."
+      ]
+    ]
   }
 }
