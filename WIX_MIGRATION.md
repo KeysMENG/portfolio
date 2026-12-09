@@ -8,7 +8,7 @@ Static site: https://keysmeng.github.io/portfolio/
 | Wix route | GitHub page | What was carried over |
 | --- | --- | --- |
 | / and /startsite | index.html | Lab image, Welcome panel, name, introduction, training institutions |
-| /profile | profile.html | Portrait, Scholar and ORCID; native interactive research and skills map |
+| /profile | profile.html | Portrait, Scholar and ORCID; seven-layer research flow and compact project paths |
 | /experience | experience.html | Scientific career in dated entries |
 | /publications | publications.html | Selected publications, research topics, and reference to Wix's project funding archive |
 | /qualifications | qualifications.html | Credentials, teaching/service, training, and link to Wix's archived honours |
@@ -33,6 +33,10 @@ Wix's public category sitemap also lists Medicine, Regenerative Medicine, Nanote
 - Wix's master page file contains CSS instead of JavaScript, and the chart source assumes a Highcharts runtime. There is no dependency on that broken pair in the GitHub site. The flow chart was reimplemented in browser-native SVG from selected documented research records; band widths are not measurements or skill scores.
 - Wix contact submissions, member-only content and CMS/Blog records are not reproduced by static hosting. Private records, submission data and unverified skill/proficiency details were not migrated. To migrate more, export only the public fields from a confirmed Wix collection and review the records before publishing.
 - Photos already displayed on the public Wix portfolio are stored locally for the landing page and profile; the Wix branding wrapper is excluded.
+
+## Research flow and evidence
+
+The original Sankey source connects time, university, department, status and position, research activity, skills, and keywords. The GitHub map preserves that progression with seven lanes: period, institution/collaboration, department/unit, role, project/publication, method families, and research area. The project cards supply specific methods and evidence rather than importing the old numerical weights or broad CV skill links. Training, historical authorization and CV-only techniques stay separate from the research diagram. The compact Project paths view shows the same data without horizontal scrolling.
 
 ## Working locally
 

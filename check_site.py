@@ -48,6 +48,9 @@ assert len(graph)==len(research) and {e['project'] for e in graph}=={e['project'
 assert 'Research methods across projects' not in profile
 assert 'Laboratory animal techniques' not in payload and 'Laboratory animal techniques' in profile
 assert 'map-background' in profile
+assert 'data-map-diagram' in profile and 'data-map-paths' in profile
+assert all(e.get('unit') and e.get('role') and len(e.get('families',[])) >= 1 and all(e['families']) for e in graph)
+assert all(x not in profile for x in ('105.035714', 'Skills Repository', 'Research methods across projects'))
 assert 'data-research-map' in profile and 'data-map-project' in profile
 assert '2026 publication' in profile and 'data-map-evidence' in profile
 assert all(e.get('source') and e.get('evidence') and e.get('methods') for e in projects)

@@ -69,9 +69,7 @@ def research_map(active):
         return ''
     entries = json.loads((root / 'research-map.json').read_text(encoding='utf-8'))
     research = [item for item in entries if item['section'] == 'research']
-    # Keep branches together. Preserve source order within each area.
-    areas = list(dict.fromkeys(item['area'] for item in research))
-    research.sort(key=lambda item: areas.index(item['area']))
+    # Keep the documented source order, newest contributions first.
     payload = json.dumps(research, ensure_ascii=True).replace('<', r'\u003c')
     def map_card(item, n=None):
         title = escape(item['project'])
@@ -86,7 +84,10 @@ def research_map(active):
         source = escape(item['source'])
         methods = ''.join(f'<li>{escape(m)}</li>' for m in item['methods'])
         attr = f' data-map-card="{n}"' if n is not None else ""
-        return f'<article class="map-card"{attr}><p class="map-meta">{meta}</p><h3>{title}</h3><p><span class="map-tag">{status}</span> <span class="map-tag">{evidence}</span></p><p>{detail}{link}</p><ul class="map-methods" aria-label="Associated methods">{methods}</ul><p class="map-source"><strong>Evidence:</strong> {source}</p></article>'
+        setting = ''
+        if n is not None:
+            setting = f'<p class="map-setting"><strong>Unit:</strong> {escape(item["unit"])} <strong>Role:</strong> {escape(item["role"])}</p>'
+        return f'<article class="map-card"{attr}><p class="map-meta">{meta}</p><h4>{title}</h4>{setting}<p><span class="map-tag">{status}</span> <span class="map-tag">{evidence}</span></p><p>{detail}{link}</p><ul class="map-methods" aria-label="Methods relevant to this entry">{methods}</ul><p class="map-source"><strong>Evidence:</strong> {source}</p></article>'
     cards = ''.join(map_card(item, n) for n, item in enumerate(research))
     groups = [
         ('training', 'Training and courses'),
@@ -99,15 +100,17 @@ def research_map(active):
         additional += f'<details class="map-extra"><summary>{heading}</summary><div class="map-cards">{section_cards}</div></details>'
     return f"""<section class="research-map inner" id="research-map" data-research-map aria-labelledby="map-title">
 <h2 id="map-title">Research and skills map</h2>
-<p>Trace each research contribution from its institution or collaboration to the project or publication and its primary research area. Cards explain my role and the supporting evidence. Lines show connections, not proficiency or duration.</p><p><a href="#map-projects">Project and publication details</a> · <a href="#map-background">Training, authorization and CV skills</a></p>
+<p>Follow my research from period, institution, department and role to a project or publication, its methods and its research area. Select a node to trace the related paths. Line width does not indicate time, importance or proficiency.</p><p><a href="#map-projects">Project and publication details</a> · <a href="#map-background">Training, authorization and CV skills</a></p>
 <div class="map-frame" data-map-ui hidden>
 <div class="map-bar"><label>Research area <select data-map-filter><option value="">All areas</option></select></label><label>Contribution <select data-map-project><option value="">All contributions</option></select></label><label>Evidence <select data-map-evidence><option value="">All evidence types</option></select></label><button type="button" data-map-clear>Clear selection</button><span data-map-summary role="status"></span></div>
-<div class="map-scroll" tabindex="0" aria-label="Scrollable research diagram"><div class="map-plot" role="group" aria-label="Institutions and collaborations connect to projects or publications and primary research areas"><svg aria-hidden="true" preserveAspectRatio="none"></svg><div class="map-labels" translate="no"></div></div></div>
-<p class="map-note">Scroll across to see all three columns. Use the filters or select a project or publication to highlight its connections and show its evidence below.</p></div>
+<div class="map-views" role="group" aria-label="Map view"><button type="button" data-map-view="diagram" aria-controls="map-flow">Flow diagram</button><button type="button" data-map-view="paths" aria-controls="map-paths">Project paths</button> <a href="#map-card-results">Read the matching evidence</a></div>
+<p class="map-note" data-map-focus></p>
+<div id="map-flow" data-map-diagram><p class="map-note">Scroll across the seven layers. Every node can be selected.</p><div class="map-scroll" tabindex="0" aria-label="Scrollable seven-layer research diagram"><div class="map-plot" role="group" aria-label="Period, institution, department, role, project or publication, method families and research area"><svg aria-hidden="true" preserveAspectRatio="none"></svg><div class="map-labels" translate="no"></div></div></div></div>
+<div id="map-paths" class="map-paths" data-map-paths aria-label="Research contribution paths"></div></div>
 <h3 id="map-projects" class="map-section-title">Project and publication details</h3>
-<div class="map-cards" id="map-card-results" data-map-notes>{cards}</div>
+<div class="map-cards" id="map-card-results" tabindex="-1" data-map-notes>{cards}</div>
 <section class="map-background" id="map-background" aria-labelledby="map-background-title"><h3 id="map-background-title" class="map-section-title">Training, authorization and CV skills</h3><p>These entries provide context. They are separate from the map so they are not mistaken for project work or independently verified procedures.</p>{additional}</section>
-<script type="application/json">{payload}</script><script src="research-map.js?v=5" defer></script></section>"""
+<script type="application/json">{payload}</script><script src="research-map.js?v=6" defer></script></section>"""
 
 for k, page in data.items():
     title = escape(page['title'])
@@ -122,7 +125,7 @@ for k, page in data.items():
         work=f'<section class="inner page-blocks {"with-portrait" if portrait else ""}">{portrait}<div>{blocks}</div></section>'
     contact_markup=contact_form(k)
     contact_style='<link rel="stylesheet" href="contact-form.css?v=1">' if contact_markup else ''
-    map_style='<link rel="stylesheet" href="research-map.css?v=3">\n' if k=='profile' else ''
+    map_style='<link rel="stylesheet" href="research-map.css?v=4">\n' if k=='profile' else ''
     doc=f"""<!doctype html>
 <html lang="en">
 <head><meta charset="utf-8">

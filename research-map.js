@@ -3,115 +3,138 @@
   const root = document.querySelector('[data-research-map]');
   if (!root) return;
   const records = JSON.parse(root.querySelector('script[type="application/json"]').textContent);
+  const $ = selector => root.querySelector(selector);
+  const plot = $('.map-plot'), svg = plot.querySelector('svg'), labels = plot.querySelector('.map-labels');
+  const diagram = $('[data-map-diagram]'), pathView = $('[data-map-paths]');
+  const focus = $('[data-map-focus]'), clear = $('[data-map-clear]'), summary = $('[data-map-summary]');
+  const project = $('[data-map-project]'), area = $('[data-map-filter]'), evidence = $('[data-map-evidence]');
+  const cols = [
+    ['Period', 'period'], ['Institution / collaboration', 'institution'], ['Department / unit', 'unit'],
+    ['Role', 'role'], ['Project / publication', 'project'], ['Method families', 'families'],
+    ['Research area', 'area']
+  ];
+  const areas = [...new Set(records.map(r => r.area))];
+  const colors = ['#75c9ee','#f2ae70','#77dcca','#d1a4ed','#f0d778','#94a9ff','#f0a4b4'];
+  const nodes = cols.map(() => new Map()), edges = new Map();
+  const H = 56, STEP = 66, Y = 74, BOX = 238, GAP = 44, W = 14 + cols.length*(BOX+GAP) - GAP + 14;
+  const cardResults = [...root.querySelectorAll('[data-map-card]')];
+  const views = [...root.querySelectorAll('[data-map-view]')];
   const ns = 'http://www.w3.org/2000/svg';
-  const plot = root.querySelector('.map-plot');
-  const drawing = plot.querySelector('svg');
-  const labels = plot.querySelector('.map-labels');
-  const filter = root.querySelector('[data-map-filter]');
-  const evidenceFilter = root.querySelector('[data-map-evidence]');
-  const projectSelect = root.querySelector('[data-map-project]');
-  const notes = root.querySelector('[data-map-notes]');
-  const label = root.querySelector('[data-map-summary]');
-  const palette = ['#75c9ee','#f2ae70','#77dcca','#d1a4ed','#f0d778','#94a9ff'];
-  const plotWidth=1320, col=[20,469,918], boxWidth=382, step=69, offset=86, height=58;
-  const plotHeight=offset+Math.max(0,records.length-1)*step+height/2+14;
-  plot.style.height=plotHeight+'px';
-  drawing.setAttribute('viewBox','0 0 '+plotWidth+' '+plotHeight);
-  const groups = key => [...new Set(records.map(r => r[key]))];
-  const areas = groups('area');
-  const inst = groups('institution');
-  const evidence = ['Project work','Supervised or team work','Publication'].filter(type => groups('evidence').includes(type));
-  const y = n => offset + n * step;
-  const make = (tag, attrs, txt) => {
-    const el = document.createElementNS(ns,tag);
-    for(const [k,v] of Object.entries(attrs)) el.setAttribute(k,v);
-    if(txt) el.textContent=txt;
+  const options = (select, values) => values.forEach(([id, title]) => {
+    const option = document.createElement('option');
+    option.value = id; option.textContent = title; select.append(option);
+  });
+  const membership = records.map(r => cols.map(([,key]) => [].concat(r[key])));
+  const pct = x => (100*x/W)+'%';
+  const x = i => 14 + i*(BOX+GAP);
+  const make = (tag,className,text) => {
+    const el = document.createElement(tag);
+    if(className) el.className=className;
+    if(text) el.textContent=text;
     return el;
   };
-  const pct = n => 100*n/plotWidth+'%';
-  ['Institution / collaboration','Project / publication','Primary research area'].forEach((title,i)=>{
-    const h=document.createElement('div');
-    h.className='map-column-title';
-    h.style.left=pct(col[i]);
-    h.textContent=title;
-    labels.append(h);
-  });
-  const areaY=i=>y(i)+(records.length-areas.length)*step/2;
-  const instY=i=>y(i)+(records.length-inst.length)*step/2;
-  const band=(x1,y1,x2,y2,color,i)=>{
-    const mid=(x1+x2)/2;
-    const p=make('path',{d:'M'+x1+' '+y1+' C'+mid+' '+y1+','+mid+' '+y2+','+x2+' '+y2,stroke:color,class:'map-band','data-edge':i});
-    drawing.append(p);
-  };
-  records.forEach((r,i)=>{
-    const color=palette[areas.indexOf(r.area)%palette.length];
-    band(col[0]+boxWidth,instY(inst.indexOf(r.institution)),col[1],y(i),color,i);
-    band(col[1]+boxWidth,y(i),col[2],areaY(areas.indexOf(r.area)),color,i);
-  });
-  function node(x,cy,title,color,opt={}){
-    const isProject=opt.project!==undefined;
-    const box=document.createElement(isProject?'button':'div');
-    box.className='map-node';
-    box.style.left=pct(x);
-    box.style.top=cy-height/2+'px';
-    box.style.width=pct(boxWidth);
-    box.style.height=height+'px';
-    box.style.setProperty('--edge-color',color);
-    box.title=opt.description||title;
-    if(isProject){
-      box.type='button';
-      box.dataset.project=opt.project;
-      box.setAttribute('aria-pressed','false');
-      box.setAttribute('aria-controls','map-card-results');
+  membership.forEach((row,i) => row.forEach((titles,c) => titles.forEach(title => {
+    if(!nodes[c].has(title)) nodes[c].set(title,{title, ids:new Set()});
+    nodes[c].get(title).ids.add(i);
+  })));
+  // Order related nodes near the contributions they connect to.
+  const mean = node => [...node.ids].reduce((sum,i)=>sum+i,0)/node.ids.size;
+  const count = Math.max(...nodes.map(n=>n.size));
+  const height = Y+(count-1)*STEP+H/2+16;
+  plot.style.height=height+'px';
+  plot.style.minWidth=W+'px';
+  svg.setAttribute('viewBox','0 0 '+W+' '+height);
+  let selected=null;
+  const toOption = values => values.map(v=>[v,v]);
+  options(area,toOption(areas));
+  options(evidence,toOption([...new Set(records.map(r=>r.evidence))]));
+  options(project,records.map((r,i)=>[String(i),r.project]));
+  function selectNode(c,title) {
+    const current = selected && selected.c===c && selected.title===title;
+    selected = current ? null : {c,title};
+    if(!current){
+      // Preserve filters that still have at least one matching connection.
+      const ids = [...nodes[c].get(title).ids];
+      if(!ids.some(i=>records[i].area===area.value)) area.value='';
+      if(!ids.some(i=>(!area.value||records[i].area===area.value)&&records[i].evidence===evidence.value)) evidence.value='';
     }
-    const text=document.createElement('span');
-    text.className='map-label-text';
-    text.textContent=title;
-    box.append(text);
-    labels.append(box);
-    return box;
-  }
-  inst.forEach((s,i)=>node(col[0],instY(i),s,'#9cabc1'));
-  const projectNodes=records.map((r,i)=>node(col[1],y(i),r.project,palette[areas.indexOf(r.area)%palette.length],{project:i,description:r.project+' | '+r.institution+' | '+r.area}));
-  areas.forEach((s,i)=>node(col[2],areaY(i),s,palette[i%palette.length]));
-  areas.forEach(a=>{const option=document.createElement('option');option.value=a;option.textContent=a;filter.append(option);});
-  records.forEach((r,i)=>{
-    const option=document.createElement('option');option.value=String(i);option.textContent=r.project;projectSelect.append(option);
-  });
-  evidence.forEach(a=>{const option=document.createElement('option');option.value=a;option.textContent=a;evidenceFilter.append(option);});
-  const edges=[...drawing.querySelectorAll('[data-edge]')];
-  const cards=[...root.querySelectorAll('[data-map-card]')];
-  let picked=null;
-  function render() {
-    const visible=records.map((r,i)=>(!filter.value||r.area===filter.value)&&(!evidenceFilter.value||r.evidence===evidenceFilter.value)&&(picked===null||picked===i));
-    edges.forEach(p=>p.classList.toggle('muted',!visible[Number(p.dataset.edge)]));
-    projectNodes.forEach((n,i)=>{n.classList.toggle('muted',!visible[i]);n.setAttribute('aria-pressed',String(picked===i));});
-    cards.forEach((n,i)=>n.hidden=!visible[i]);
-    projectSelect.value=picked===null?'':String(picked);
-    const count=visible.filter(Boolean).length;
-    label.textContent=picked===null? count+' of '+records.length+' contributions shown.':records[picked].project+' selected.';
-    root.querySelector('[data-map-clear]').disabled=!filter.value&&!evidenceFilter.value&&picked===null;
-  }
-  function alignFilters(i){
-    if(i===null)return;
-    if(filter.value&&filter.value!==records[i].area)filter.value='';
-    if(evidenceFilter.value&&evidenceFilter.value!==records[i].evidence)evidenceFilter.value='';
-  }
-  projectNodes.forEach((n,i)=>{
-    const select=()=>{alignFilters(i);picked=picked===i?null:i;render();};
-    n.addEventListener('click',select);
-    n.addEventListener('pointerenter',()=>edges.forEach(p=>p.classList.toggle('hover',Number(p.dataset.edge)===i)));
-    n.addEventListener('pointerleave',()=>edges.forEach(p=>p.classList.remove('hover')));
-  });
-  projectSelect.addEventListener('change',()=>{
-    picked=projectSelect.value===''?null:Number(projectSelect.value);
-    alignFilters(picked);
     render();
+  }
+  cols.forEach(([title],c)=>{
+    const heading=make('div','map-column-title',title);
+    heading.style.left=pct(x(c)); heading.style.width=pct(BOX); labels.append(heading);
+    const ordered=[...nodes[c].values()].sort((a,b)=>mean(a)-mean(b));
+    ordered.forEach((n,i)=>{
+      n.cy=Y+(i+(count-ordered.length)/2)*STEP;
+      const b=make('button','map-node');
+      b.type='button';
+      b.title=title+': '+n.title;
+      b.setAttribute('aria-label',b.title);
+      b.setAttribute('aria-controls','map-card-results');
+      b.dataset.layer=String(c);
+      b.style.left=pct(x(c));b.style.width=pct(BOX);b.style.top=(n.cy-H/2)+'px';
+      b.style.height=H+'px';
+      b.style.setProperty('--edge-color',c===0?'#9cabc1':colors[areas.indexOf(records[[...n.ids][0]].area)]);
+      b.append(make('span','map-label-text',n.title));
+      b.addEventListener('click',()=>selectNode(c,n.title));
+      n.button=b;
+      labels.append(b);
+    });
   });
-  filter.addEventListener('change',()=>{picked=null;render();});
-  evidenceFilter.addEventListener('change',()=>{picked=null;render();});
-  root.querySelector('[data-map-clear]').addEventListener('click',()=>{filter.value='';evidenceFilter.value='';picked=null;render();});
-  notes.hidden=false;
-  root.querySelector('[data-map-ui]').hidden=false;
+  membership.forEach((row,i)=>row.slice(0,-1).forEach((titles,c)=>titles.forEach(from=>row[c+1].forEach(to=>{
+    const key=JSON.stringify([c,from,to]);
+    if(!edges.has(key)){
+      const a=nodes[c].get(from),b=nodes[c+1].get(to);
+      const start=x(c)+BOX,end=x(c+1),mid=(start+end)/2;
+      const path=document.createElementNS(ns,'path');
+      path.setAttribute('d','M'+start+' '+a.cy+' C'+mid+' '+a.cy+','+mid+' '+b.cy+','+end+' '+b.cy);
+      path.setAttribute('stroke',colors[areas.indexOf(records[i].area)]);
+      path.setAttribute('class','map-band');
+      svg.append(path); edges.set(key,{path,ids:new Set()});
+    }
+    edges.get(key).ids.add(i);
+  }))));
+  const pathCards=records.map((r,i)=>{
+    const entry=make('details','map-path');
+    entry.append(make('summary','map-path-summary',r.project));
+    const list=make('dl','map-path-list');
+    cols.forEach(([title,key],c)=>{
+      if(key==='project')return;
+      list.append(make('dt','',title),make('dd','',[].concat(r[key]).join(' / ')));
+    });
+    list.append(make('dt','','Evidence'),make('dd','',r.evidence));
+    const link=make('a','','Read role, methods and evidence');
+    link.href='#map-card-results';
+    link.addEventListener('click',()=>{if(!selected||selected.c!==4||selected.title!==r.project)selectNode(4,r.project)});
+    entry.append(list,link);pathView.append(entry);return entry;
+  });
+  function render(){
+    const ids = new Set(records.flatMap((r,i)=>(!area.value||area.value===r.area)&&(!evidence.value||evidence.value===r.evidence)&&(!selected||nodes[selected.c].get(selected.title).ids.has(i))?[i]:[]));
+    const intersects = a => [...a].some(i=>ids.has(i));
+    edges.forEach(e=>e.path.classList.toggle('muted',!intersects(e.ids)));
+    nodes.forEach((column,c)=>column.forEach(n=>{
+      n.button.classList.toggle('muted',!intersects(n.ids));
+      n.button.setAttribute('aria-pressed',String(selected?.c===c&&selected.title===n.title));
+    }));
+    cardResults.forEach((card,i)=>card.hidden=!ids.has(i));
+    pathCards.forEach((card,i)=>{card.hidden=!ids.has(i);if(ids.size===1&&ids.has(i))card.open=true;});
+    project.value=selected?.c===4?String(records.findIndex(r=>r.project===selected.title)):'';
+    summary.textContent=ids.size+' of '+records.length+' contributions shown'+(selected?': '+selected.title:'.');
+    focus.textContent=selected?'Selected '+cols[selected.c][0].toLowerCase()+': '+selected.title+'.':'Select any node to highlight its connected paths.';
+    clear.disabled=!area.value&&!evidence.value&&!selected;
+  }
+  function setView(view){
+    diagram.hidden=view!=='diagram';pathView.hidden=view!=='paths';
+    views.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mapView===view)));
+  }
+  views.forEach(b=>b.addEventListener('click',()=>setView(b.dataset.mapView)));
+  project.addEventListener('change',()=>{
+    const i=project.value;
+    if(i===''){selected=null;render();}else selectNode(4,records[Number(i)].project);
+  });
+  [area,evidence].forEach(el=>el.addEventListener('change',()=>{selected=null;render();}));
+  clear.addEventListener('click',()=>{area.value='';evidence.value='';selected=null;render();});
+  setView(matchMedia('(max-width: 700px)').matches?'paths':'diagram');
+  $('[data-map-ui]').hidden=false;
   render();
 })();
