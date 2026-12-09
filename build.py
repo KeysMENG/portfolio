@@ -99,7 +99,7 @@ def research_map(active):
         additional += f'<details class="map-extra"><summary>{heading}</summary><div class="map-cards">{section_cards}</div></details>'
     return f"""<section class="research-map inner" id="research-map" data-research-map aria-labelledby="map-title">
 <h2 id="map-title">Research and skills map</h2>
-<p>Select a node to trace a research path, or open a project below for selected methods and evidence. The connecting lines do not represent skill or time.</p><p><a href="#map-projects">Project and publication details</a> · <a href="#map-background">Training and credentials</a></p>
+<p>Select a node to trace a research path, or open a project below for selected methods and evidence. The connecting lines show research relationships.</p><p><a href="#map-projects">Project and publication details</a> · <a href="#map-background">Training and credentials</a></p>
 <div class="map-frame" data-map-ui hidden>
 <div class="map-bar"><label>Research area <select data-map-filter><option value="">All areas</option></select></label><label>Contribution <select data-map-project><option value="">All contributions</option></select></label><label>Evidence <select data-map-evidence><option value="">All evidence types</option></select></label><button type="button" data-map-clear>Clear selection</button><span data-map-summary role="status"></span></div>
 <div class="map-views" role="group" aria-label="Map view"><button type="button" data-map-view="diagram" aria-controls="map-flow">Flow diagram</button><button type="button" data-map-view="paths" aria-controls="map-paths">Project paths</button> <a href="#map-card-results">Read the matching evidence</a></div>
@@ -109,7 +109,7 @@ def research_map(active):
 <h3 id="map-projects" class="map-section-title">Project and publication details</h3>
 <div class="map-cards" id="map-card-results" tabindex="-1" data-map-notes>{cards}</div>
 <section class="map-background" id="map-background" aria-labelledby="map-background-title"><h3 id="map-background-title" class="map-section-title">Training and credentials</h3><p>Selected training and historical authorization are listed separately from project work. <a href="qualifications.html">View qualifications</a>.</p>{additional}</section>
-<script type="application/json">{payload}</script><script src="research-map.js?v=9" defer></script></section>"""
+<script type="application/json">{payload}</script><script src="research-map.js?v=10" defer></script></section>"""
 
 for k, page in data.items():
     title = escape(page['title'])

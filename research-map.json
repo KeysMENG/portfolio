@@ -181,16 +181,36 @@
   },
   {
     "institution": "The Chinese University of Hong Kong",
+    "unit": "School of Biomedical Sciences",
+    "project": "Rodent liver research and cell isolation",
+    "area": "Preclinical and animal research",
+    "role": "Research team member",
+    "status": "Hands-on research contribution",
+    "detail": "My work in rodent liver research included surgical procedures and primary hepatocyte isolation.",
+    "period": "2018-2020",
+    "evidence": "Project work",
+    "methods": [
+      "Rodent surgical work",
+      "Primary hepatocyte isolation"
+    ],
+    "families": [
+      "Preclinical tissue and cell isolation"
+    ],
+    "source": "Research project summary and CV",
+    "section": "research"
+  },
+  {
+    "institution": "The Chinese University of Hong Kong",
     "project": "Rodent liver research authorization",
     "area": "Preclinical and animal research",
     "status": "Historical project authorization",
-    "detail": "I previously held project-specific authorization for rodent liver research. It expired in 2020 and does not establish independent experience with specific procedures.",
+    "detail": "I held project-specific authorization for rodent liver research from 2018 to 2020.",
     "period": "2018–2020",
     "evidence": "Historical authorization",
     "methods": [
       "Historical authorization"
     ],
-    "source": "Expired Hong Kong Department of Health project licences",
+    "source": "Hong Kong Department of Health project authorization",
     "link": "qualifications.html",
     "section": "authorization"
   },
@@ -239,12 +259,12 @@
     "project": "Pathology core lab",
     "area": "Histology & microscopy",
     "status": "Hands-on",
-    "detail": "I led an experimental pathology core lab, supporting liver-tissue analysis and training.",
+    "detail": "I led the experimental pathology core lab, prepared sections from liver biopsies, and trained postgraduate researchers in histology.",
     "period": "2016–2017",
     "evidence": "Project work",
     "methods": [
-      "Histology and tissue processing",
-      "Core-lab teaching"
+      "Liver biopsy processing and sectioning",
+      "Histology training"
     ],
     "source": "Project summary and CV",
     "section": "research",

@@ -68,3 +68,9 @@ assert len([p for p in data if p.startswith('reading-')])==4
 assert (root/'blog-1.html').read_text(encoding='utf-8').count('<details class="reading-topic">')==4
 assert 'Paper digests and research themes' in (root/'blog-1.html').read_text(encoding='utf-8')
 print(f'Passed: {len(pages)} pages, {len(aliases)} aliases, internal links, original Wix links and chart.')
+
+assert any(e['project']=='Rodent liver research and cell isolation' and e['evidence']=='Project work' for e in graph)
+assert any(e['section']=='authorization' and '2018 to 2020' in e['detail'] for e in projects)
+for page in root.glob('*.html'):
+    html=page.read_text(encoding='utf8').lower()
+    assert not any(phrase in html for phrase in ('does not establish independent', 'neither record is presented', 'not a validated')), page
