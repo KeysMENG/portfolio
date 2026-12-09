@@ -104,11 +104,19 @@
     "period": "2014–2016"
   },
   {
+    "institution": "National Taiwan University",
+    "project": "Rodent ovariectomy model training",
+    "area": "Preclinical and animal research",
+    "status": "Model training",
+    "detail": "During my master’s training I learned the ovariectomy (OVX) model of osteoporosis in rodents, separately from my biomaterials formulation and characterization work.",
+    "period": "2014–2016"
+  },
+  {
     "institution": "National Taiwan University Hospital",
-    "project": "Epithelial stem-cell placement",
-    "area": "Cell-based models",
-    "status": "Research training",
-    "detail": "I trained in a National Taiwan University Hospital dermatology research lab studying epithelial stem cells. This was separate from my biomaterials thesis.",
+    "project": "In vivo epithelial stem-cell research",
+    "area": "Preclinical and animal research",
+    "status": "Research placement",
+    "detail": "During my dermatology research placement, the team studied epithelial stem cells in a mouse model using confocal imaging and histology. I was part of the research placement; the project methods are not all claimed as procedures I performed.",
     "period": "2014–2015"
   },
   {
@@ -126,5 +134,13 @@
     "status": "Undergraduate training",
     "detail": "I trained in polymer chemistry in a group developing fluorescent initiators for controlled radical polymerization.",
     "period": "Undergraduate internship"
+  },
+  {
+    "institution": "Research methods across projects",
+    "project": "Laboratory animal techniques",
+    "area": "Preclinical and animal research",
+    "status": "CV-listed methods",
+    "detail": "My CV lists animal handling, blood sampling, vascular cannulation, injections, partial hepatectomy and hepatocyte transplantation. This records the techniques listed in the CV, without claiming independent surgical practice or current certification.",
+    "period": "Research training and experience"
   }
 ]
