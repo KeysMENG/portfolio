@@ -100,17 +100,17 @@ def research_map(active):
         additional += f'<details class="map-extra"><summary>{heading}</summary><div class="map-cards">{section_cards}</div></details>'
     return f"""<section class="research-map inner" id="research-map" data-research-map aria-labelledby="map-title">
 <h2 id="map-title">Research and skills map</h2>
-<p>Follow my research from period, institution, department and role to a project or publication, its methods and its research area. Select a node to trace the related paths. Line width does not indicate time, importance or proficiency.</p><p><a href="#map-projects">Project and publication details</a> · <a href="#map-background">Training, authorization and CV skills</a></p>
+<p>Follow my research from institution and department to the project or publication, its methods and its research area. Dates and roles are in the project details. Select a node to trace the related paths. Line width does not indicate time, importance or proficiency.</p><p><a href="#map-projects">Project and publication details</a> · <a href="#map-background">Training, authorization and CV skills</a></p>
 <div class="map-frame" data-map-ui hidden>
 <div class="map-bar"><label>Research area <select data-map-filter><option value="">All areas</option></select></label><label>Contribution <select data-map-project><option value="">All contributions</option></select></label><label>Evidence <select data-map-evidence><option value="">All evidence types</option></select></label><button type="button" data-map-clear>Clear selection</button><span data-map-summary role="status"></span></div>
 <div class="map-views" role="group" aria-label="Map view"><button type="button" data-map-view="diagram" aria-controls="map-flow">Flow diagram</button><button type="button" data-map-view="paths" aria-controls="map-paths">Project paths</button> <a href="#map-card-results">Read the matching evidence</a></div>
 <p class="map-note" data-map-focus></p>
-<div id="map-flow" data-map-diagram><p class="map-note">Scroll across the seven layers. Every node can be selected.</p><div class="map-scroll" tabindex="0" aria-label="Scrollable seven-layer research diagram"><div class="map-plot" role="group" aria-label="Period, institution, department, role, project or publication, method families and research area"><svg aria-hidden="true" preserveAspectRatio="none"></svg><div class="map-labels" translate="no"></div></div></div></div>
+<div id="map-flow" data-map-diagram><p class="map-note">Scroll across the five layers. Every node can be selected.</p><div class="map-scroll" tabindex="0" aria-label="Scrollable five-layer research diagram"><div class="map-plot" role="group" aria-label="Institution, department, project or publication, method families and research area"><svg aria-hidden="true" preserveAspectRatio="none"></svg><div class="map-labels" translate="no"></div></div></div></div>
 <div id="map-paths" class="map-paths" data-map-paths aria-label="Research contribution paths"></div></div>
 <h3 id="map-projects" class="map-section-title">Project and publication details</h3>
 <div class="map-cards" id="map-card-results" tabindex="-1" data-map-notes>{cards}</div>
 <section class="map-background" id="map-background" aria-labelledby="map-background-title"><h3 id="map-background-title" class="map-section-title">Training, authorization and CV skills</h3><p>These entries provide context. They are separate from the map so they are not mistaken for project work or independently verified procedures.</p>{additional}</section>
-<script type="application/json">{payload}</script><script src="research-map.js?v=6" defer></script></section>"""
+<script type="application/json">{payload}</script><script src="research-map.js?v=7" defer></script></section>"""
 
 for k, page in data.items():
     title = escape(page['title'])

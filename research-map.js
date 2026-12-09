@@ -9,14 +9,15 @@
   const focus = $('[data-map-focus]'), clear = $('[data-map-clear]'), summary = $('[data-map-summary]');
   const project = $('[data-map-project]'), area = $('[data-map-filter]'), evidence = $('[data-map-evidence]');
   const cols = [
-    ['Period', 'period'], ['Institution / collaboration', 'institution'], ['Department / unit', 'unit'],
-    ['Role', 'role'], ['Project / publication', 'project'], ['Method families', 'families'],
+    ['Institution / collaboration', 'institution'], ['Department / unit', 'unit'],
+    ['Project / publication', 'project'], ['Method families', 'families'],
     ['Research area', 'area']
   ];
+  const projectLayer = cols.findIndex(([,key]) => key==='project');
   const areas = [...new Set(records.map(r => r.area))];
   const colors = ['#75c9ee','#f2ae70','#77dcca','#d1a4ed','#f0d778','#94a9ff','#f0a4b4'];
   const nodes = cols.map(() => new Map()), edges = new Map();
-  const H = 56, STEP = 66, Y = 74, BOX = 238, GAP = 44, W = 14 + cols.length*(BOX+GAP) - GAP + 14;
+  const H = 56, STEP = 66, Y = 74, BOX = 238, GAP = 32, W = 14 + cols.length*(BOX+GAP) - GAP + 14;
   const cardResults = [...root.querySelectorAll('[data-map-card]')];
   const views = [...root.querySelectorAll('[data-map-view]')];
   const ns = 'http://www.w3.org/2000/svg';
@@ -105,7 +106,7 @@
     list.append(make('dt','','Evidence'),make('dd','',r.evidence));
     const link=make('a','','Read role, methods and evidence');
     link.href='#map-card-results';
-    link.addEventListener('click',()=>{if(!selected||selected.c!==4||selected.title!==r.project)selectNode(4,r.project)});
+    link.addEventListener('click',()=>{if(!selected||selected.c!==projectLayer||selected.title!==r.project)selectNode(projectLayer,r.project)});
     entry.append(list,link);pathView.append(entry);return entry;
   });
   function render(){
@@ -118,7 +119,7 @@
     }));
     cardResults.forEach((card,i)=>card.hidden=!ids.has(i));
     pathCards.forEach((card,i)=>{card.hidden=!ids.has(i);if(ids.size===1&&ids.has(i))card.open=true;});
-    project.value=selected?.c===4?String(records.findIndex(r=>r.project===selected.title)):'';
+    project.value=selected?.c===projectLayer?String(records.findIndex(r=>r.project===selected.title)):'';
     summary.textContent=ids.size+' of '+records.length+' contributions shown'+(selected?': '+selected.title:'.');
     focus.textContent=selected?'Selected '+cols[selected.c][0].toLowerCase()+': '+selected.title+'.':'Select any node to highlight its connected paths.';
     clear.disabled=!area.value&&!evidence.value&&!selected;
@@ -130,7 +131,7 @@
   views.forEach(b=>b.addEventListener('click',()=>setView(b.dataset.mapView)));
   project.addEventListener('change',()=>{
     const i=project.value;
-    if(i===''){selected=null;render();}else selectNode(4,records[Number(i)].project);
+    if(i===''){selected=null;render();}else selectNode(projectLayer,records[Number(i)].project);
   });
   [area,evidence].forEach(el=>el.addEventListener('change',()=>{selected=null;render();}));
   clear.addEventListener('click',()=>{area.value='';evidence.value='';selected=null;render();});

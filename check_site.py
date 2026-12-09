@@ -49,6 +49,8 @@ assert 'Research methods across projects' not in profile
 assert 'Laboratory animal techniques' not in payload and 'Laboratory animal techniques' in profile
 assert 'map-background' in profile
 assert 'data-map-diagram' in profile and 'data-map-paths' in profile
+assert 'five-layer research diagram' in profile and 'seven-layer research diagram' not in profile
+assert '<strong>Role:</strong>' in profile
 assert all(e.get('unit') and e.get('role') and len(e.get('families',[])) >= 1 and all(e['families']) for e in graph)
 assert all(x not in profile for x in ('105.035714', 'Skills Repository', 'Research methods across projects'))
 assert 'data-research-map' in profile and 'data-map-project' in profile
