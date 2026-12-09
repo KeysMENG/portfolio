@@ -5,20 +5,28 @@
     "blocks": [
       [
         "Hey! I’m (Keys tiger) Hu MENG",
-        "I work across biomaterials, droplet microfluidics, and tissue engineering. My research interests include cell encapsulation, engineered tissue models, and the development of materials that help us study biological systems. This portfolio brings together my research projects, publications, training and technical interests."
+        "I am a biomedical research engineer with an MSc in Biomedical Engineering. My work connects biomaterial formulation, droplet microfluidics, and cell-based assays. <a href=\"profile.html\">Read my profile</a> or <a href=\"profile.html#research-map\">explore the research map</a>."
       ]
     ]
   },
   "profile": {
     "title": "Profile",
-    "lead": "(Keys tiger) Hu MENG",
+    "lead": "Biomedical research engineer",
     "blocks": [
       [
-        "Researcher",
-        "My training spans biomedical engineering and biofunctional materials, with project experience in biomaterial formulation, droplet microfluidics, and fluorescence imaging."
+        "Research profile",
+        "I am a biomedical research engineer with an MSc in Biomedical Engineering. My work connects biomaterial formulation, droplet microfluidics, and cell-based assays. I have contributed to experimental work in Taiwan, Hong Kong, Germany and Switzerland, as well as core-lab work in Beijing."
       ],
       [
-        "Research profiles",
+        "What I have done",
+        "<ul><li><strong>Droplet microfluidics:</strong> helped set up a double-emulsion system for cell encapsulation at CUHK and contributed to single-emulsion droplet stability testing at TU Dresden.</li><li><strong>Biomaterials:</strong> investigated strontium-substituted hydroxyapatite formulations during my MSc and contributed particle-sizing and thermal-characterization data to the follow-on study.</li><li><strong>Cell and tissue readouts:</strong> cultured endothelial cells and podocytes and acquired fluorescence images for a Transwell barrier study; prepared and stained liver tissue in an experimental pathology core lab.</li></ul>"
+      ],
+      [
+        "Current research interests",
+        "Organ-on-chip systems, biomaterial microenvironments, and tissue-engineered models for studying cell behavior. These are research interests, not claims of completed model development."
+      ],
+      [
+        "Public research profiles",
         "<a href=\"https://scholar.google.com/citations?user=ObaZgjgAAAAJ\">Google Scholar</a> · <a href=\"https://orcid.org/0000-0001-8370-3411\">ORCID</a>"
       ]
     ]
@@ -29,11 +37,11 @@
     "blocks": [
       [
         "May 2023 · University of Bern",
-        "Short research placement involving fluorescence images from a dermal-fibroblast proliferation assay."
+        "A short, supervised placement working with fluorescence images from a dermal fibroblast proliferation assay, not an independent skin-model project."
       ],
       [
         "2022 · TU Dresden",
-        "Contributed to droplet-system procurement coordination and stability testing. Co-authored a poster on multi-material two-photon polymerization."
+        "Helped coordinate configuration and procurement of a RayDrop setup and contributed to droplet-stability testing. Co-authored a separate conference contribution on multi-material two-photon polymerization."
       ],
       [
         "2020–2021 · University Hospital Leipzig",
@@ -41,19 +49,19 @@
       ],
       [
         "2018–2020 · The Chinese University of Hong Kong",
-        "Helped set up a droplet microfluidic system for cell encapsulation."
+        "Helped establish and troubleshoot a double-emulsion setup for cell encapsulation with the tissue engineering team."
       ],
       [
         "2016–2017 · Peking University Health Science Center",
-        "Worked in the experimental pathology core lab."
+        "Led the experimental pathology core lab. My work included processing, sectioning, and staining liver biopsies, as well as supporting laboratory workflows and training."
       ],
       [
         "2014–2016 · National Taiwan University",
-        "MSc training in biomedical engineering, with experimental work on strontium-substituted hydroxyapatite."
+        "MSc in Biomedical Engineering. My experimental thesis focused on strontium-substituted hydroxyapatite formulations and particle characterization."
       ],
       [
         "2010–2014 · Beijing University of Chemical Technology",
-        "Undergraduate training in biofunctional materials."
+        "BEng, major in Biofunctional Materials."
       ]
     ]
   },
@@ -62,8 +70,12 @@
     "lead": "Publications and research topics",
     "blocks": [
       [
-        "Publications",
-        "<ul><li><a href=\"https://doi.org/10.1002/jbm.b.70059\">Strontium-substituted hydroxyapatite research</a></li><li><a href=\"https://doi.org/10.1073/pnas.1802361115\">Folding artificial mucosa with cell-laden hydrogels guided by mechanics models</a></li><li><a href=\"https://doi.org/10.2147/BTT.S126725\">The role of microfluidics in protein formulations with pre-programmed functional characteristics</a></li><li><a href=\"https://doi.org/10.6084/m9.figshare.20521869\">High-throughput volumetric two-photon polymerization</a> (poster)</li></ul>"
+        "Peer-reviewed articles and review",
+        "<ul><li><a href=\"https://doi.org/10.1002/jbm.b.70059\">Strontium-Doped Hydroxyapatite Incorporated With Naringin for Osteoporosis Treatment</a> · Journal article, second author. Contributions include data for particle sizing and thermal characterization.</li><li><a href=\"https://doi.org/10.1073/pnas.1802361115\">Folding artificial mucosa with cell-laden hydrogels guided by mechanics models</a> · PNAS journal article, research team co-author.</li><li><a href=\"https://doi.org/10.2147/BTT.S126725\">The role of microfluidics in protein formulations with pre-programmed functional characteristics</a> · Review, co-first author (equal contribution).</li><li><a href=\"https://doi.org/10.12968/hmed.2024.0794\">COX regression analysis and mortality risk prediction in adult secondary hemophagocytic lymphohistiocytosis</a> · Clinical study, second author, indexed as Meng Hu; experimental contribution and manuscript revisions.</li></ul>"
+      ],
+      [
+        "Conference contribution and preprint",
+        "<ul><li><a href=\"https://doi.org/10.6084/m9.figshare.21316407\">Holographic two-photon polymerization for multi-material additive manufacturing</a> · Conference contribution.</li><li><a href=\"https://doi.org/10.6084/m9.figshare.20521869\">High-throughput volumetric two-photon polymerization</a> · Preprint. Neither record is presented here as peer-reviewed prototype-performance evidence.</li></ul>"
       ],
       [
         "Research grants and project context",
@@ -145,11 +157,11 @@
     "blocks": [
       [
         "Cell encapsulation at CUHK",
-        "I helped set up a droplet microfluidic system for cell encapsulation."
+        "I helped set up a double-emulsion microfluidic system for cell encapsulation. This contribution is setup and testing alongside a research team."
       ],
       [
         "Droplet-system testing at TU Dresden",
-        "I contributed to equipment coordination and droplet stability testing."
+        "I helped coordinate the RayDrop setup and contributed to evaluating single-emulsion droplet stability."
       ],
       [
         "Related review",
@@ -162,8 +174,8 @@
     "lead": "Multi-material two-photon polymerization",
     "blocks": [
       [
-        "Research poster",
-        "A poster explored high-throughput volumetric two-photon polymerization for multi-material additive manufacturing. <a href=\"https://doi.org/10.6084/m9.figshare.20521869\">View the poster</a>."
+        "Conference contribution and preprint",
+        "<ul><li><a href=\"https://doi.org/10.6084/m9.figshare.21316407\">Holographic two-photon polymerization for multi-material additive manufacturing</a> · Conference contribution.</li><li><a href=\"https://doi.org/10.6084/m9.figshare.20521869\">High-throughput volumetric two-photon polymerization</a> · Preprint. Neither record is presented here as peer-reviewed prototype-performance evidence.</li></ul>"
       ]
     ]
   },
@@ -173,7 +185,7 @@
     "blocks": [
       [
         "Strontium-substituted hydroxyapatite",
-        "My master’s work investigated biomaterial formulations and particle characterization. <a href=\"https://doi.org/10.1002/jbm.b.70059\">Related article</a>."
+        "My MSc thesis examined strontium-substituted hydroxyapatite formulations. I contributed particle-sizing and thermal-characterization data to the follow-on <a href=\"https://doi.org/10.1002/jbm.b.70059\">journal article</a>."
       ]
     ]
   },
@@ -188,6 +200,10 @@
       [
         "Barrier models",
         "At University Hospital Leipzig, I cultured cells and acquired fluorescence images for a Transwell barrier study."
+      ],
+      [
+        "Supervised skin-tissue research placement",
+        "At Vetsuisse, University of Bern, I worked with fluorescence images for a fibroblast proliferation assay during a short supervised placement."
       ]
     ]
   },
@@ -226,10 +242,6 @@
       [
         "Find me online",
         "<a href=\"https://orcid.org/0000-0001-8370-3411\">ORCID</a> · <a href=\"https://scholar.google.com/citations?user=ObaZgjgAAAAJ\">Google Scholar</a> · <a href=\"https://github.com/KeysMENG\">GitHub</a>"
-      ],
-      [
-        "Original Wix site",
-        "<a href=\"https://keystigerhumeng.wixsite.com/snug\">Open the Wix portfolio</a>. Its contact section is hosted by Wix; this GitHub page does not submit or store form entries."
       ]
     ]
   }
