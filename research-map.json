@@ -4,7 +4,8 @@
     "project": "Pathology core lab",
     "area": "Histology & microscopy",
     "status": "Hands-on",
-    "detail": "Tissue processing and staining in the experimental pathology core lab."
+    "detail": "Tissue processing and staining in the experimental pathology core lab.",
+    "period": "2016–2017"
   },
   {
     "institution": "National Taiwan University",
@@ -12,7 +13,8 @@
     "area": "Biomaterials",
     "status": "Hands-on",
     "detail": "Experimental formulation and particle-size analysis in my biomedical engineering MSc.",
-    "link": "https://doi.org/10.1002/jbm.b.70059"
+    "link": "https://doi.org/10.1002/jbm.b.70059",
+    "period": "2014–2016"
   },
   {
     "institution": "CUHK",
@@ -20,7 +22,8 @@
     "area": "Microfluidics",
     "status": "Hands-on",
     "detail": "Helped set up a droplet microfluidic system for cell encapsulation.",
-    "link": "microfluidics.html"
+    "link": "microfluidics.html",
+    "period": "2018–2020"
   },
   {
     "institution": "University Hospital Leipzig",
@@ -28,7 +31,8 @@
     "area": "Cell-based models",
     "status": "Hands-on",
     "detail": "Cultured mouse glomerular endothelial cells and podocytes and acquired fluorescence images.",
-    "link": "organ-reconstruction.html"
+    "link": "organ-reconstruction.html",
+    "period": "2020–2021"
   },
   {
     "institution": "TU Dresden",
@@ -36,7 +40,8 @@
     "area": "Microfluidics",
     "status": "Team contribution",
     "detail": "Coordinated equipment procurement and contributed to droplet stability testing.",
-    "link": "microfluidics.html"
+    "link": "microfluidics.html",
+    "period": "2022"
   },
   {
     "institution": "TU Dresden",
@@ -44,14 +49,16 @@
     "area": "Additive manufacturing",
     "status": "Research poster",
     "detail": "Co-authored a poster on multi-material additive manufacturing. A poster is not evidence of a built prototype.",
-    "link": "https://doi.org/10.6084/m9.figshare.20521869"
+    "link": "https://doi.org/10.6084/m9.figshare.20521869",
+    "period": "2022"
   },
   {
     "institution": "University of Bern",
     "project": "Dermal fibroblast imaging",
     "area": "Histology & microscopy",
     "status": "Research placement",
-    "detail": "Worked with fluorescence images from a fibroblast proliferation experiment during a short placement."
+    "detail": "Worked with fluorescence images from a fibroblast proliferation experiment during a short placement.",
+    "period": "May 2023"
   },
   {
     "institution": "Collaborative publication",
@@ -59,6 +66,7 @@
     "area": "Cell-based models",
     "status": "Team contribution",
     "detail": "Contributed to a published team study of a cell-laden hydrogel film.",
-    "link": "https://doi.org/10.1073/pnas.1802361115"
+    "link": "https://doi.org/10.1073/pnas.1802361115",
+    "period": "2018"
   }
 ]

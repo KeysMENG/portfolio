@@ -5,7 +5,7 @@
     "blocks": [
       [
         "Hey! I’m (Keys tiger) Hu MENG",
-        "I work across biomaterials, droplet microfluidics, and tissue engineering. My research interests include cell encapsulation, engineered tissue models, and the development of materials that help us study biological systems."
+        "I work across biomaterials, droplet microfluidics, and tissue engineering. My research interests include cell encapsulation, engineered tissue models, and the development of materials that help us study biological systems. This portfolio brings together my research projects, publications, training and technical interests."
       ]
     ]
   },
@@ -28,31 +28,31 @@
     "lead": "Scientific career",
     "blocks": [
       [
-        "University of Bern · May 2023",
+        "May 2023 · University of Bern",
         "Short research placement involving fluorescence images from a dermal-fibroblast proliferation assay."
       ],
       [
-        "TU Dresden",
+        "2022 · TU Dresden",
         "Contributed to droplet-system procurement coordination and stability testing. Co-authored a poster on multi-material two-photon polymerization."
       ],
       [
-        "University Hospital Leipzig",
+        "2020–2021 · University Hospital Leipzig",
         "Cultured mouse glomerular endothelial cells and podocytes and acquired fluorescence images for a Transwell barrier study."
       ],
       [
-        "The Chinese University of Hong Kong",
+        "2018–2020 · The Chinese University of Hong Kong",
         "Helped set up a droplet microfluidic system for cell encapsulation."
       ],
       [
-        "Peking University Health Science Center",
+        "2016–2017 · Peking University Health Science Center",
         "Worked in the experimental pathology core lab."
       ],
       [
-        "National Taiwan University",
+        "2014–2016 · National Taiwan University",
         "MSc training in biomedical engineering, with experimental work on strontium-substituted hydroxyapatite."
       ],
       [
-        "Beijing University of Chemical Technology",
+        "2010–2014 · Beijing University of Chemical Technology",
         "Undergraduate training in biofunctional materials."
       ]
     ]
@@ -64,6 +64,10 @@
       [
         "Publications",
         "<ul><li><a href=\"https://doi.org/10.1002/jbm.b.70059\">Strontium-substituted hydroxyapatite research</a></li><li><a href=\"https://doi.org/10.1073/pnas.1802361115\">Folding artificial mucosa with cell-laden hydrogels guided by mechanics models</a></li><li><a href=\"https://doi.org/10.2147/BTT.S126725\">The role of microfluidics in protein formulations with pre-programmed functional characteristics</a></li><li><a href=\"https://doi.org/10.6084/m9.figshare.20521869\">High-throughput volumetric two-photon polymerization</a> (poster)</li></ul>"
+      ],
+      [
+        "Research grants and project context",
+        "The <a href=\"https://keystigerhumeng.wixsite.com/snug/publications\">original Wix research page</a> records lab and collaborative project funding. These entries describe project context, not personal funding awards."
       ],
       [
         "Research topics",
@@ -86,6 +90,18 @@
       [
         "Research training",
         "See the <a href=\"experience.html\">scientific career</a> page for selected placements and projects."
+      ],
+      [
+        "Teaching, management and service",
+        "Pathological-technique teaching and experimental pathology lab management at Peking University Health Science Center."
+      ],
+      [
+        "Honours and fellowships",
+        "See my <a href=\"experience.html\">scientific career</a> and the <a href=\"https://keystigerhumeng.wixsite.com/snug/qualifications\">original Wix qualifications page</a> for the archived list."
+      ],
+      [
+        "Interdisciplinary training",
+        "Biomedical engineering, materials science and laboratory research."
       ]
     ]
   },
@@ -108,6 +124,18 @@
       [
         "Regenerative Medicine",
         "<a href=\"organ-reconstruction.html\">Tissue engineering and cell-based models</a>"
+      ],
+      [
+        "Laboratory expertise",
+        "Experimental biomaterial formulation and characterization, droplet microfluidics setup, cell culture for barrier models, and fluorescence image acquisition."
+      ],
+      [
+        "Data visualization",
+        "The <a href=\"profile.html#research-map\">research and skills map</a> connects institutions to documented projects and skills."
+      ],
+      [
+        "Language",
+        "English-language and Chinese-language research communication. This section does not list test scores or certificates."
       ]
     ]
   },
@@ -164,26 +192,30 @@
     ]
   },
   "blog": {
-    "title": "News",
-    "lead": "Research updates",
-    "blocks": [
-      [
-        "Recent research outputs",
-        "For articles and posters, see <a href=\"publications.html\">Research</a> or <a href=\"https://orcid.org/0000-0001-8370-3411\">ORCID</a>."
-      ]
-    ]
-  },
-  "blog-1": {
     "title": "Collections",
     "lead": "Research reading and outputs",
     "blocks": [
       [
-        "Publications and posters",
-        "<a href=\"publications.html\">Browse selected research outputs</a>."
+        "Research topics",
+        "<ul><li><a href=\"nanotechnology.html\">Nanotechnology</a></li><li><a href=\"microfluidics.html\">Microfluidics</a></li><li><a href=\"organ-reconstruction.html\">Regenerative Medicine</a></li><li><a href=\"additive-manufacturing.html\">Additive Manufacturing &amp; 3D Printing</a></li></ul>"
       ],
       [
         "Research profiles",
         "<a href=\"https://scholar.google.com/citations?user=ObaZgjgAAAAJ\">Google Scholar</a> · <a href=\"https://orcid.org/0000-0001-8370-3411\">ORCID</a>"
+      ]
+    ]
+  },
+  "blog-1": {
+    "title": "News",
+    "lead": "Paper digests and research themes",
+    "blocks": [
+      [
+        "Research and technology topics",
+        "<ul><li><a href=\"nanotechnology.html\">Nanotechnology</a></li><li><a href=\"microfluidics.html\">Microfluidics</a></li><li><a href=\"organ-reconstruction.html\">Regenerative Medicine</a></li><li><a href=\"additive-manufacturing.html\">Additive Manufacturing &amp; 3D Printing</a></li></ul>"
+      ],
+      [
+        "Research outputs",
+        "Browse the <a href=\"publications.html\">publications and poster</a> for original sources."
       ]
     ]
   },
@@ -194,6 +226,10 @@
       [
         "Find me online",
         "<a href=\"https://orcid.org/0000-0001-8370-3411\">ORCID</a> · <a href=\"https://scholar.google.com/citations?user=ObaZgjgAAAAJ\">Google Scholar</a> · <a href=\"https://github.com/KeysMENG\">GitHub</a>"
+      ],
+      [
+        "Original Wix site",
+        "<a href=\"https://keystigerhumeng.wixsite.com/snug\">Open the Wix portfolio</a>. Its contact section is hosted by Wix; this GitHub page does not submit or store form entries."
       ]
     ]
   }

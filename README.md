@@ -12,3 +12,5 @@ Wix served as the visual reference. The static site does not copy the Wix banner
 ## Research map
 
 Edit `research-map.json` to update the institution, project, research skill, evidence type, and public reference for each path. Run `python build.py` afterward. The color bands indicate links, not numeric weights or proficiency. The map appears under Profile and is linked from Training and Research.
+
+For Wix-to-GitHub differences and page mapping, see [WIX_MIGRATION.md](WIX_MIGRATION.md). Run `python check_site.py` before publishing.

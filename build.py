@@ -5,8 +5,8 @@ import json
 
 root = Path(__file__).resolve().parent
 data = json.loads((root / 'content.json').read_text(encoding='utf-8'))
-main_nav = ['index','profile','experience','publications','qualifications','expertise','blog','contact-8']
-extra = ['microfluidics','additive-manufacturing','nanotechnology','organ-reconstruction','blog-1']
+main_nav = ['index','profile','experience','publications','qualifications','expertise','blog-1','contact-8']
+extra = ['microfluidics','additive-manufacturing','nanotechnology','organ-reconstruction','blog']
 
 def link(k, active):
     text=escape(data[k]['title'])
@@ -32,7 +32,7 @@ def research_map(active):
     cards = []
     for n, item in enumerate(entries):
         title = escape(item['project'])
-        meta = escape(item['institution'] + ' · ' + item['area'])
+        meta = escape(' · '.join(v for v in (item['institution'], item.get('period'), item['area']) if v))
         status = escape(item['status'])
         detail = escape(item['detail'])
         url = item.get('link', '')
@@ -55,7 +55,7 @@ for k, page in data.items():
     lead = escape(page['lead'])
     blocks = ''.join(f'<article><h2>{escape(h)}</h2><div class="copy">{v if v.startswith("<ul>") else "<p>"+v+"</p>"}</div></article>' for h,v in page['blocks'])
     if k=='index':
-        heading='<section class="welcome-hero"><div class="welcome-card"><h1>WELCOME</h1><p>'+lead+'</p><a class="cta" href="profile.html">Start Now</a></div></section>'
+        heading='<section class="welcome-hero"><div class="welcome-card"><h1>WELCOME</h1><p>'+lead+'</p><a class="cta" href="profile.html">Start Now</a> <a class="wix-link" href="https://keystigerhumeng.wixsite.com/snug">Original Wix site ↗</a></div></section>'
         work='<section class="about">'+blocks+wave()+'</section><section class="institutions inner"><h2>Training Supportive Units</h2><ul><li>Beijing University of Chemical Technology</li><li>National Taiwan University</li><li>The Chinese University of Hong Kong</li><li>University Hospital Leipzig</li><li>TU Dresden</li><li>University of Bern</li></ul><a href="experience.html">View training and experience</a></section>'
     else:
         heading=f'<section class="page-title inner"><h1>{title}</h1><p>{lead}</p></section>'
@@ -67,7 +67,7 @@ for k, page in data.items():
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Hu Meng’s academic and research portfolio.">
 <title>{title} | Hu Meng</title>
-<link rel="stylesheet" href="styles.css?v=3">
+<link rel="stylesheet" href="styles.css?v=4">
 </head>
 <body><a class="skip" href="#main">Skip to content</a>
 <header class="site-header"><div class="inner header-inner">
@@ -75,8 +75,25 @@ for k, page in data.items():
 <nav aria-label="Portfolio">{links(k)}</nav>
 </div></header>
 <main id="main">{heading}{work}{research_map(k)}</main>
-<footer class="footer"><div class="inner"><strong>(Keys tiger) Hu MENG</strong><span>Researcher</span><a href="contact-8.html">Contact</a><a href="https://orcid.org/0000-0001-8370-3411">ORCID</a></div></footer>
+<footer class="footer"><div class="inner"><strong>(Keys tiger) Hu MENG</strong><span>Researcher</span><a href="contact-8.html">Contact</a><a href="https://keystigerhumeng.wixsite.com/snug">Original Wix site ↗</a><a href="https://orcid.org/0000-0001-8370-3411">ORCID</a></div></footer>
 </body></html>
 """
     (root/(k+'.html')).write_text(doc,encoding='utf-8',newline='\n')
 print(f'Built {len(data)} static pages.')
+
+# Directory aliases preserve the Wix-style extensionless paths and a plain link fallback.
+for slug, target in {'startsite': 'index', **{k: k for k in data if k != 'index'}}.items():
+    target_file = '../' + target + '.html'
+    alias = root / slug
+    alias.mkdir(exist_ok=True)
+    alias_html = f"""<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="refresh" content="0; url={target_file}">
+<link rel="canonical" href="https://keysmeng.github.io/portfolio/{target}.html">
+<title>{escape(data[target]['title'])} | Hu Meng</title></head>
+<body><p>Continue to <a href="{target_file}">{escape(data[target]['title'])}</a>.</p></body></html>
+"""
+    (alias / 'index.html').write_text(alias_html, encoding='utf-8', newline='\n')
+
+print('Built 13 matching route aliases.')
