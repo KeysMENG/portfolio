@@ -9,6 +9,93 @@ data = json.loads((root / 'content.json').read_text(encoding='utf-8'))
 main_nav = ['index','profile','experience','publications','qualifications','expertise','blog-1','contact-8']
 extra = ['microfluidics','additive-manufacturing','nanotechnology','organ-reconstruction','blog']
 
+SITE = 'https://keysmeng.github.io/portfolio/'
+SEO = {
+    "index": [
+        "Hu Meng | Biomedical Research Engineer",
+        "Research portfolio of Hu Meng, with projects and publications in droplet microfluidics, biomaterials, and cell-based tissue models."
+    ],
+    "profile": [
+        "Hu Meng | Research Profile and Skills Map",
+        "Explore Hu Meng's contributions to microfluidic devices, biomaterials characterization, histology, and cell-based assays."
+    ],
+    "experience": [
+        "Research Training and Experience | Hu Meng",
+        "Research and training at National Taiwan University, Peking University, CUHK, Leipzig, Dresden, and Bern."
+    ],
+    "publications": [
+        "Research Publications and Conference Work | Hu Meng",
+        "Read Hu Meng's journal articles, co-authored reviews, and conference work in biomaterials, microfluidics, and clinical research."
+    ],
+    "qualifications": [
+        "Education and Training | Hu Meng",
+        "Public overview of Hu Meng's biomedical engineering and materials education, research training, and qualifications."
+    ],
+    "expertise": [
+        "Biomedical Engineering Research Skills | Hu Meng",
+        "Browse research skills by topic and open project examples in microfluidics, biomaterials, histology, and cell culture."
+    ],
+    "microfluidics": [
+        "Droplet Microfluidics Research | Hu Meng",
+        "Project examples in cell encapsulation, droplet setup, RayDrop stability testing, and literature on microfluidic protein formulation."
+    ],
+    "additive-manufacturing": [
+        "Two-Photon Polymerization Research | Hu Meng",
+        "Conference work on multi-material two-photon polymerization, with links to the original poster and related abstract."
+    ],
+    "nanotechnology": [
+        "Nanomaterials and Biomaterials Research | Hu Meng",
+        "Explore biomaterials formulation, particle characterization, and materials research in Hu Meng's portfolio."
+    ],
+    "organ-reconstruction": [
+        "Tissue Models and Regenerative Medicine | Hu Meng",
+        "Explore Hu Meng's work related to skin, liver, kidney filtration, bone biomaterials, and engineered mucosa."
+    ],
+    "blog": [
+        "Research Reading Collections | Hu Meng",
+        "Browse curated reading by topic across medicine, regenerative medicine, nanotechnology, and additive manufacturing."
+    ],
+    "blog-1": [
+        "Research News and Reading Guides | Hu Meng",
+        "Browse public research updates and subject guides to biomedical engineering and materials science."
+    ],
+    "contact-8": [
+        "Research and Collaboration Contact | Hu Meng",
+        "Contact biomedical research engineer Hu Meng about research questions or collaborations using the public portfolio form."
+    ],
+    "reading-medicine": [
+        "Medicine Research Reading Guide | Hu Meng",
+        "Selected public reading on clinical research and translational biomedical science."
+    ],
+    "reading-regenerative-medicine": [
+        "Regenerative Medicine Reading Guide | Hu Meng",
+        "Selected public reading on tissue engineering, cell-based models, and regenerative medicine."
+    ],
+    "reading-nanotechnology": [
+        "Nanotechnology Reading Guide | Hu Meng",
+        "Selected public reading on nanomaterials, materials characterization, and biomedical applications."
+    ],
+    "reading-additive-manufacturing-3d-printin": [
+        "3D Printing and Additive Manufacturing Reading Guide | Hu Meng",
+        "Selected public reading on 3D printing, additive manufacturing, and two-photon polymerization."
+    ]
+}
+assert set(SEO) == set(data), 'Add search metadata for every page'
+
+def canonical_url(key):
+    return SITE if key == 'index' else SITE + key + '.html'
+
+def profile_schema(key):
+    if key != 'profile':
+        return ''
+    person = {'@type':'Person','@id':SITE+'profile.html#hu-meng','name':'Hu Meng',
+              'url':canonical_url(key),'jobTitle':'Biomedical research engineer',
+              'sameAs':['https://orcid.org/0000-0001-8370-3411',
+                        'https://scholar.google.com/citations?user=ObaZgjgAAAAJ']}
+    obj = {'@context':'https://schema.org','@type':'ProfilePage',
+           'url':canonical_url(key),'mainEntity':person}
+    return '<script type="application/ld+json">' + json.dumps(obj).replace('<', chr(92)+'u003c') + '</script>'
+
 def link(k, active):
     text=escape(data[k]['title'])
     active_attr=' aria-current="page"' if k == active else ''
@@ -127,9 +214,10 @@ def research_map(active):
 for k, page in data.items():
     title = escape(page['title'])
     lead = escape(page['lead'])
+    search_title, search_description = SEO[k]
     blocks = ''.join(f'<article><h2>{escape(h)}</h2><div class="copy">{v if v.startswith("<ul>") else "<p>"+v+"</p>"}</div></article>' for h,v in page['blocks'])
     if k=='index':
-        heading='<section class="welcome-hero"><div class="welcome-card"><h1>WELCOME</h1><p>'+lead+'</p><a class="cta" href="profile.html">Explore my research</a> <a class="wix-link" href="https://keystigerhumeng.wixsite.com/snug">Original Wix site ↗</a></div></section>'
+        heading='<section class="welcome-hero"><div class="welcome-card"><h1>Hu Meng</h1><p>'+lead+'</p><a class="cta" href="profile.html">Explore my research</a> <a class="wix-link" href="https://keystigerhumeng.wixsite.com/snug">Original Wix site ↗</a></div></section>'
         work='<section class="about">'+blocks+wave()+'</section><section class="institutions inner"><h2>Selected institutions</h2><ul><li>Beijing University of Chemical Technology</li><li>National Taiwan University</li><li>The Chinese University of Hong Kong</li><li>University Hospital Leipzig</li><li>TU Dresden</li><li>University of Bern</li></ul><a href="experience.html">View training and experience</a></section>'
     else:
         heading=f'<section class="page-title inner"><h1>{title}</h1><p>{lead}</p></section>'
@@ -143,8 +231,10 @@ for k, page in data.items():
 <head><meta charset="utf-8">
 {security_meta(bool(contact_markup))}
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Hu Meng’s academic and research portfolio.">
-<title>{title} | Hu Meng</title>
+<meta name="description" content="{escape(search_description, quote=True)}">
+<link rel="canonical" href="{canonical_url(k)}">
+<title>{escape(search_title)}</title>
+{profile_schema(k)}
 <link rel="stylesheet" href="styles.css?v=6">
 {contact_style}{map_style}</head>
 <body><a class="skip" href="#main">Skip to content</a>
@@ -171,10 +261,18 @@ for slug, target in aliases.items():
 {security_meta()}
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="refresh" content="0; url={target_file}">
-<link rel="canonical" href="https://keysmeng.github.io/portfolio/{target}.html">
+<link rel="canonical" href="{canonical_url(target)}">
 <title>{escape(data[target]['title'])} | Hu Meng</title></head>
 <body><p>Continue to <a href="{target_file}">{escape(data[target]['title'])}</a>.</p></body></html>
 """
     (alias / 'index.html').write_text(alias_html, encoding='utf-8', newline='\n')
 
 print(f'Built {len(aliases)} matching route aliases.')
+
+# List canonical public pages only, never the legacy route aliases.
+sitemap = ['<?xml version="1.0" encoding="UTF-8"?>',
+           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+sitemap.extend(f'  <url><loc>{canonical_url(k)}</loc></url>' for k in data)
+sitemap.append('</urlset>')
+(root/'sitemap.xml').write_text(chr(10).join(sitemap)+chr(10), encoding='utf-8', newline=chr(10))
+print(f'Built sitemap for {len(data)} canonical URLs.')

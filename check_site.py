@@ -108,3 +108,23 @@ for f in [*pages,*aliases]:
 organs=(root/'organ-reconstruction.html').read_text(encoding='utf8')
 assert all(heading in organs for heading in ('Skin: fibroblast','Liver: preclinical','Kidney: glomerular','Bone: biomaterials','Mucosa: engineered'))
 assert 'id="project-transwell-barrier-study"' in profile and 'id="project-hydroxyapatite-formulation"' in profile
+
+import re
+from xml.etree import ElementTree
+base='https://keysmeng.github.io/portfolio/'
+expected={base if k=='index' else base+k+'.html' for k in data}
+ns='{http://www.sitemaps.org/schemas/sitemap/0.9}'
+locs=[n.text for n in ElementTree.parse(root/'sitemap.xml').iter(ns+'loc')]
+assert len(locs)==len(expected) and set(locs)==expected
+titles=set()
+descriptions=set()
+for f in pages:
+    body=f.read_text(encoding='utf-8')
+    titles.add(re.search(r'<title>([^<]+)</title>',body).group(1))
+    descriptions.add(re.search(r'<meta name="description" content="([^"]+)">',body).group(1))
+    canonical=base if f.name=='index.html' else base+f.name
+    assert body.count(f'<link rel="canonical" href="{canonical}">')==1, f
+assert len(titles)==len(descriptions)==len(pages)
+schema=json.loads(profile.split('<script type="application/ld+json">',1)[1].split('</script>',1)[0])
+assert schema['mainEntity']['sameAs'][0]=='https://orcid.org/0000-0001-8370-3411'
+print(f'Passed: {len(locs)} canonical sitemap URLs and distinct search metadata.')
