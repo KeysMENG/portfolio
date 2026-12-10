@@ -4,8 +4,8 @@
     "lead": "Selected research in biomaterials, microfluidics, and engineered tissues.",
     "blocks": [
       [
-        "Hu Meng",
-        "Biomedical research engineer with an MSc in Biomedical Engineering. <a href=\"profile.html\">Read my profile</a> or <a href=\"profile.html#research-map\">explore selected projects</a>."
+        "Selected research contributions",
+        "<ul><li><strong><a href=\"microfluidics.html\">Droplet microfluidics:</a></strong> Helped set up and test a double-emulsion system for cell encapsulation at The Chinese University of Hong Kong.</li><li><strong><a href=\"profile.html#project-transwell-barrier-study\">Kidney glomerular barrier:</a></strong> Cultured glomerular endothelial cells and podocytes and acquired fluorescence images for a Transwell study at University Hospital Leipzig.</li><li><strong><a href=\"profile.html#project-hydroxyapatite-and-naringin-study\">Bone biomaterials:</a></strong> Contributed particle and thermal characterization data as second author on a study of strontium-doped hydroxyapatite and naringin.</li></ul>"
       ]
     ]
   },
@@ -75,7 +75,7 @@
     "blocks": [
       [
         "Peer-reviewed articles and review",
-        "<ul><li><strong>2026</strong> · Strontium-doped hydroxyapatite with naringin · Second author; contributed materials characterization data.</li><li><strong>2024</strong> · <a href=\"https://doi.org/10.12968/hmed.2024.0794\">Clinical study of adult secondary hemophagocytic lymphohistiocytosis</a> · Second author; contributed to the research and manuscript.</li><li><strong>2018</strong> · <a href=\"https://dspace.mit.edu/handle/1721.1/120544\">Cell-laden hydrogel mucosal film</a> · PNAS article; contributed research as part of the team.</li><li><strong>2018</strong> · <a href=\"https://doi.org/10.2147/BTT.S126725\">Microfluidics for protein formulations</a> · Review; co-first author (equal contribution).</li></ul>"
+        "<ul><li><strong>2026</strong> · <a href=\"profile.html#project-hydroxyapatite-and-naringin-study\">Strontium-doped hydroxyapatite and naringin study</a> · Second author; contributed materials characterization data.</li><li><strong>2024</strong> · <a href=\"https://doi.org/10.12968/hmed.2024.0794\">Clinical study of adult secondary hemophagocytic lymphohistiocytosis</a> · Second author; contributed to the research and manuscript.</li><li><strong>2018</strong> · <a href=\"https://dspace.mit.edu/handle/1721.1/120544\">Folding artificial mucosa with cell-laden hydrogels guided by mechanics models</a> · PNAS article; contributed research as part of the team.</li><li><strong>2018</strong> · <a href=\"https://doi.org/10.2147/BTT.S126725\">The role of microfluidics in protein formulations with pre-programmed functional characteristics</a> · Review; co-first author (equal contribution).</li></ul>"
       ],
       [
         "Conference poster and related abstract",
@@ -164,16 +164,16 @@
     "lead": "Droplet systems for cell encapsulation",
     "blocks": [
       [
-        "Cell encapsulation at CUHK",
-        "I helped set up and test a double-emulsion system for cell encapsulation."
+        "Cell encapsulation at The Chinese University of Hong Kong",
+        "The project used double-emulsion droplets to encapsulate cells. I helped set up and test the droplet device. <a href=\"profile.html#project-cell-encapsulation-by-droplet-microfluidics\">See the cell encapsulation project</a>."
       ],
       [
-        "Droplet-system testing at TU Dresden",
-        "I helped prepare the droplet system and contributed to stability testing."
+        "RayDrop droplet stability at TU Dresden",
+        "In a separate single-emulsion project, I helped prepare the RayDrop system and contributed to droplet-stability testing. <a href=\"profile.html#project-raydrop-droplet-stability\">See the RayDrop project</a>."
       ],
       [
-        "Related review",
-        "I co-first-authored a <a href=\"https://doi.org/10.2147/BTT.S126725\">review on microfluidics for protein formulations</a>."
+        "Peer-reviewed review on protein formulations",
+        "I co-first-authored <a href=\"https://doi.org/10.2147/BTT.S126725\">The role of microfluidics in protein formulations with pre-programmed functional characteristics</a>. The review synthesizes published work on how microfluidic platforms can shape protein formulation and delivery; it is separate from the device projects above."
       ],
       [
         "Related projects",
