@@ -18,6 +18,16 @@ def links(active):
     first=''.join(link(k,active) for k in main_nav)
     return first + '<details><summary>More</summary><div>' + ''.join(link(k,active) for k in extra) + '</div></details>'
 
+def security_meta(allow_contact=False):
+    # No remote content is needed to read the static site. Only the real
+    # contact page can submit a form. External research links still navigate.
+    target = 'https://formspree.io' if allow_contact else "'none'"
+    policy = ("default-src 'none'; script-src 'self'; style-src 'self'; "
+              "img-src 'self'; font-src 'self'; object-src 'none'; "
+              "base-uri 'none'; form-action " + target)
+    return f'<meta http-equiv="Content-Security-Policy" content="{policy}">'
+
+
 def contact_form(active):
     if active != 'contact-8':
         return ''
@@ -131,6 +141,7 @@ for k, page in data.items():
     doc=f"""<!doctype html>
 <html lang="en">
 <head><meta charset="utf-8">
+{security_meta(bool(contact_markup))}
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Hu Meng’s academic and research portfolio.">
 <title>{title} | Hu Meng</title>
@@ -157,6 +168,7 @@ for slug, target in aliases.items():
     alias.mkdir(parents=True, exist_ok=True)
     alias_html = f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
+{security_meta()}
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="refresh" content="0; url={target_file}">
 <link rel="canonical" href="https://keysmeng.github.io/portfolio/{target}.html">

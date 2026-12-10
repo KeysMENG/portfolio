@@ -10,8 +10,14 @@ class Page(HTMLParser):
         self.links=[]
         self.headings=0
         self.ids=set()
+        self.policies=[]
+        self.actions=[]
     def handle_starttag(self,tag,attrs):
         a=dict(attrs)
+        if tag == 'meta' and a.get('http-equiv','').lower() == 'content-security-policy':
+            self.policies.append(a.get('content',''))
+        if tag == 'form':
+            self.actions.append(a.get('action',''))
         if a.get("id"):self.ids.add(a["id"])
         self.headings += tag == 'h1'
         for k in ('href','src'):
@@ -22,6 +28,15 @@ aliases=[root/k/'index.html' for k in ['startsite',*(k for k in data if k!='inde
 aliases.extend(root/'blog'/'categories'/k.removeprefix('reading-')/'index.html' for k in data if k.startswith('reading-'))
 for f in [*pages,*aliases]:
     p=Page();s=f.read_text(encoding='utf-8');p.feed(s)
+    assert len(p.policies)==1 and s.index('Content-Security-Policy') < s.lower().index('</head>'), f
+    csp=p.policies[0]
+    for rule in ("default-src 'none'", "script-src 'self'", "object-src 'none'", "base-uri 'none'"):
+        assert rule in csp, (f,rule)
+    if f == root/'contact-8.html' and p.actions:
+        assert len(p.actions)==1 and urlsplit(p.actions[0]).netloc=='formspree.io', f
+        assert "form-action https://formspree.io" in csp, f
+    else:
+        assert not p.actions and "form-action 'none'" in csp, f
     if f in pages:
         assert p.headings==1,f
         assert 'https://keystigerhumeng.wixsite.com/snug' in p.links,f
