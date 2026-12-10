@@ -89,6 +89,7 @@ def profile_schema(key):
     if key != 'profile':
         return ''
     person = {'@type':'Person','@id':SITE+'profile.html#hu-meng','name':'Hu Meng',
+              'alternateName':['Meng Hu','Keys Tiger Hu Meng'],
               'url':canonical_url(key),'jobTitle':'Biomedical research engineer',
               'sameAs':['https://orcid.org/0000-0001-8370-3411',
                         'https://scholar.google.com/citations?user=ObaZgjgAAAAJ']}
@@ -212,7 +213,7 @@ def research_map(active):
 <script type="application/json">{payload}</script><script src="research-map.js?v=13" defer></script></section>"""
 
 for k, page in data.items():
-    title = escape(page['title'])
+    title = escape('Hu Meng' if k == 'profile' else page['title'])
     lead = escape(page['lead'])
     search_title, search_description = SEO[k]
     blocks = ''.join(f'<article><h2>{escape(h)}</h2><div class="copy">{v if v.startswith("<ul>") else "<p>"+v+"</p>"}</div></article>' for h,v in page['blocks'])
